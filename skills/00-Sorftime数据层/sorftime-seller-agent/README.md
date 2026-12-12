@@ -1,0 +1,325 @@
+# Sorftime Seller Agent（渠道合作版） — Free AI-Powered Amazon Product Research & Marketplace Intelligence
+
+<p align="center">
+  <img src="assets/hero-extension.png" alt="Sorftime — AI-powered Amazon product research, competitor analysis, keyword research, and marketplace intelligence for 6 platforms" width="100%">
+</p>
+<p align="center"><em>9 years of seller data · 40+ global marketplaces · 160+ data dimensions · Backed by Sorftime's AI data supply chain</em></p>
+
+<p align="center">
+  <img src="assets/platform-logos.png" alt="Amazon · Walmart · TikTok Shop · Shopee · TEMU · 1688" width="100%">
+</p>
+
+> **AI-powered product research, competitor analysis, and keyword intelligence for Amazon, Walmart, TikTok Shop, Shopee, TEMU, and 1688 sellers.**
+>
+> Open source. Free trial. Works with any MCP-compatible AI agent — Claude Code, Codex, Cursor, OpenClaw, and more.
+>
+> **Stop clicking through dashboards. Just talk to your AI.**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
+[![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)]()
+[![MCP](https://img.shields.io/badge/MCP-97%20tools-orange)]()
+[![Free Trial](https://img.shields.io/badge/Trial-Free-brightgreen)]()
+[![Agent-Agnostic](https://img.shields.io/badge/Agent-Claude%20%7C%20Codex%20%7C%20Cursor%20%7C%20OpenClaw-purple)]()
+
+<p align="center">
+  <img src="assets/company-intro.png" alt="Sorftime — The most comprehensive overseas e-commerce data company globally. 97% market segment coverage across global platforms. Real-time consumer trend insights from social media. Core philosophy: marketplace data reflects transactions that already happened, social media reveals demand that is brewing." width="100%">
+</p>
+
+---
+
+## 🆕 What's New (August 10, 2026)
+
+- **🎯 v3.6.0 Instruction Priority — Obey the Seller**: Precise instructions execute **directly** (no routing, no methodology cards, no lens imposition) — ask for "product_search yoga mat sorted by sales, data only" and you get exactly that, unfiltered and unembellished. Ambiguous/exploratory requests still get the guided flow. The Closed-Loop workflow is now an **opt-in reference** (runs only via `/goal`/`/loop` or explicit request); daily queries never enter it.
+- **🔇 Risk folding for pros**: `pro`/`factory`/`brand` profiles collapse the risk table to a footnote + one-line 🔴hard hints (`--show-risks` to expand); `newbie`/`grower` keep full warnings + safe-shortlist. Risk stays advisory — never blocks, never hides.
+- **🛡️ v3.5.0 Advisory Risk Model** — The 4-tier risk system is now **advisory, not blocking**. Products are **never hidden**. Every result carries a risk badge (`🔴hard`/`🟡capital`/`🟠ops`/`⚠️trap`/`🟢safe`) with a specific warning, surfaced AFTER the results. The seller — or an independent review agent — makes the final call. This kills the false-positive blocking other tools suffer from: non-slip yoga mats are no longer "apparel", alcohol wipes are no longer "chemicals", microwave-safe containers are no longer "large appliances". Matches the skill's own "no hard thresholds, full-set ranking" principle.
+- **🧐 Independent Shortlist Review** — New `scripts/review_shortlist.py` runs a deterministic second-opinion (category-relevance, margin sanity, IP/trademark, review anomalies, seasonal windows, compliance red flags) emitting `GO / CAUTION / NO-GO`. SKILL.md §1.1.5 adds a **mandatory post-selection review protocol**: Layer 1 script + Layer 2 fresh-context independent sub-agent red-team. `picker.py --json` wires discovery → review seamlessly.
+- **🔀 mcp SDK 1.x/2.x dual-support** — The local bridge now runs natively on **both** mcp 1.x and 2.x (version-branched Server API, per the official 2.0 migration guide), plus a self-heal guard for unsupported SDK majors. No more "MCP 2.0 not yet supported" errors on any device — the skill self-repairs on first start.
+- **🧪 Agent-level verified** — 3 independent agents exercised the skill end-to-end (beginner blue-ocean, pro competitor teardown, Walmart discovery), surfacing and fixing real doc-vs-code gaps (keyword-pollution false-GO, non-existent `--mode` refs, `product_reviews` pagination).
+- **[Full changelog →](CHANGELOG.md)**
+
+<details>
+<summary>August 4, 2026 updates</summary>
+
+
+- **🔄 Closed-Loop Product Selection Workflow** — The flagship end-to-end pipeline. Covers product discovery → supply chain → financial analysis → risk assessment → **7-member independent AI Seller Review Panel** → Go/No-Go deliverable → post-launch monitoring. Dual-path (HPI Product-First + Market-First with auto-routing). 6 business models, 7 platform adapters. One command: `/goal /sorftime-seller-agent Execute Closed-Loop Product Selection for yoga mats on Amazon US. Seller: beginner, $10000, private-label.` [Wiki](https://github.com/DannylydST/sorftime-seller-agent/wiki/Closed-Loop-Product-Selection-Workflow) · [Case Study](https://github.com/DannylydST/sorftime-seller-agent/wiki/Workflow-Case-Study)
+- **🤖 7-Member Independent Seller Review Panel** — GO/CAUTION/NO-GO verdicts are no longer algorithmic thresholds. 7 independent AI sub-agents, each role-playing a different seller perspective (Peer, Mentor, Conservative, Opportunity, Platform Specialist, Financial Auditor), vote on every product with weighted scoring. Platform Specialist and Financial Auditor hold veto power. Panel may override algorithm. Validated: 20 rounds, 82.7% avg adoption.
+- **💾 Data Persistence** — Every phase auto-saves to `${SORFTIME_OUTPUT_DIR}`. 9 files per run: raw API data, P&L calculations, panel votes, self-contained Markdown deliverable, copy-paste-ready monitoring command. Cross-platform.
+- **📊 product_traffic_terms field trap documented** — The `exposure_position` field ("Organic"/"Ad"/"Ad,Organic") is the correct way to assess organic traffic. The non-existent `organic_searched_percentage` field returns false zeros. Now hard-coded into the skill's gotchas.
+
+<details>
+<summary>August 3, 2026 updates</summary>
+
+- **🧠 HPI 5D Signal Scoring workflow** — Built-in skill workflow. Finds products with low ad dependency, low reviews, stable pricing, growing sales, and climbing BSR. 10 categories tested, 71 verified products.
+- **⚡ 58 Loop & Goal templates** — [Wiki](https://github.com/DannylydST/sorftime-seller-agent/wiki/Loop-Goal-Command-Templates) with ready-to-run commands. HPI verified shortlist, full-market blind scan, category cross-mining.
+
+</details>
+
+<details>
+<summary>July 31, 2026 updates</summary>
+
+- **🛡️ MCP 2.0 compatibility hardened**, **📚 Wiki live**, **1688 factory sourcing**, **Shopee cross-border**, **Amazon + Walmart audit**.
+
+</details>
+
+---
+
+## ⚡ Quick Start
+
+### 1. Create a free account
+[渠道专属注册链接](https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy) — 手机号注册（支持微信扫码登录），新客免费体验，人民币付费。经此链接注册的账号归属合作渠道（功能与价格和官网直连完全一致）；购买 / 续费结算时可填专属优惠码 `686868`。
+
+### 2. Install
+```bash
+git clone https://github.com/DannylydST/sorftime-seller-agent.git
+cd sorftime-seller-agent
+python3 scripts/install.py
+```
+
+### 3. Ask your AI
+```
+"Find blue ocean products in yoga mats on Amazon US for a beginner"
+"Analyze this Amazon competitor: ASIN B07H9PZDQW — traffic keywords, pricing, sales trend"
+"Calculate my Amazon FBA profit: price $29.99, cost $8.50, weight 1.2lb"
+"Pull Shopee MY phone case category Top 20 — who's selling, what prices, brand share"
+"Compare this product's price between Walmart and Amazon"
+```
+
+---
+
+## 👤 Who Is This For
+
+| If you are a… | You can… |
+|---|---|
+| **Amazon FBA seller** | Product discovery, competitor reverse-ASIN, keyword research, profit calculator, listing audit, review mining |
+| **Walmart marketplace seller** | Category scanning, keyword ranking, product trend tracking, cross-platform price gap analysis (Walmart vs Amazon) |
+| **Shopee / TikTok Shop / TEMU seller** | Category research, market analysis, product trend monitoring, shop competitor intelligence |
+| **Dropshipper / arbitrage seller** | Cross-platform price comparison, 1688 factory sourcing, multi-marketplace opportunity scanning |
+| **E-commerce agency / VA** | Batch competitor analysis, keyword library building, automated monitoring for clients |
+
+---
+
+## 🧠 What You Can Do
+
+|     | Use Case | Example Prompt |
+|-----|----------|---------------|
+| 🔍 | **Amazon Product Research** | "Find blue ocean kitchen products under $30 on Amazon US for a beginner seller" |
+| 💎 | **Hidden Profit Index** ⭐ | "Scan the yoga mat category — surface products with high hidden profit potential that other tools miss" |
+| 🎯 | **Competitor Analysis (Reverse ASIN)** | "Break down ASIN B07H9PZDQW — monthly sales, traffic keywords, pricing history, FBA fees" |
+| 🔑 | **Amazon Keyword Research** | "What are the best long-tail keywords for yoga mats? Show search volume and competition" |
+| 💰 | **Amazon FBA Profit Calculator** | "Calculate FBA profit: $29.99 selling price, $8.50 unit cost, 1.2lb weight" |
+| 📊 | **Market & Category Analysis** | "Analyze the blender category on Amazon US — brand monopoly, pricing trends, market gaps" |
+| 🏪 | **Shopee Market Research** | "Pull Shopee MY phone case category Top 20 — brands, pricing bands, shop types, sales distribution" |
+| 🛒 | **Walmart Product Research** | "Find blue ocean products on Walmart US under $25 with low review counts" |
+| 🎬 | **TikTok Shop Intelligence** | "Show me top-selling TikTok Shop US beauty products and their video authors" |
+| 📈 | **Automated Price & Sales Monitoring** | "Watch ASIN B07H9PZDQW and alert me when price drops below $15 or sales spike 50%" |
+| 🌏 | **Cross-Platform Arbitrage** | "Find products priced 30%+ higher on Walmart than Amazon US — low competition on Walmart side" |
+
+---
+
+## 🤔 Why This Exists
+
+Amazon sellers spend **$29–$229/month** on marketplace research tools. You log into dashboards, click through menus, export CSV files, then manually analyze in spreadsheets.
+
+**Worse — most tools only show you what you ask for.** Filter by minimum reviews, filter by minimum price, sort by sales. A product with 13 reviews, 106 units/month, healthy margins, and zero ad competition gets filtered out before you ever see it. That's the product you should be looking at.
+
+**Sorftime Seller Agent replaces that workflow with conversation — and finds the products other tools hide from you.**
+
+```
+Before: Log in → navigate → click → export → analyze manually  (15–30 min)
+After:  "Find blue ocean yoga mat products on Amazon US" → results in 20 seconds
+```
+
+---
+
+## 🆚 How It Compares
+
+| | Traditional Seller Tools | **Sorftime Seller Agent** |
+|---|-------------------------|--------------------------|
+| **Interface** | GUI dashboards | **AI conversation (natural language)** |
+| **Platforms** | Amazon only (typical) | **6 platforms** — Amazon, Walmart, TikTok Shop, Shopee, TEMU, 1688 |
+| **Data depth** | Basic product metrics | **160+ dimensions + 20 proprietary indices** including Hidden Profit Index ⭐, Blue Ocean Finder, and 17+ methodology cards |
+| **AI integration** | None — manual operation | **MCP-native** — any AI agent can query and analyze |
+| **Works with** | Browser only | **Claude Code · Codex · Cursor · OpenClaw · Hermes · Pi · any MCP agent** |
+| **Automation** | Manual workflows | **Agent auto-execution** — scheduled monitoring, batch analysis |
+| **Pricing** | $29–$229/month | **Free trial + usage-based paid tiers** |
+| **Setup** | 20+ minutes | **Under 3 minutes** |
+| **Open source** | Closed source | **MIT license** — inspect, modify, contribute |
+
+---
+
+## 🤖 Agent-Friendly by Design
+
+<p align="center">
+  <img src="assets/agent-friendly-demo.gif" alt="Same skill running in Claude Code, Codex, Cursor, and OpenClaw — one skill, four AI agents, six marketplaces" width="100%">
+</p>
+
+**Not a Claude Code plugin. Not an API wrapper.** A self-contained MCP bridge + intelligence layer that any MCP-compatible AI agent can load and use immediately.
+
+| Agent / IDE | Setup |
+|-------------|-------|
+| **Claude Code** | Auto-detected by `mcporter`, one-command install — under 3 min |
+| **Codex (OpenAI)** | Import as MCP server — under 5 min |
+| **Cursor** | MCP config auto-generated by `install.py` — under 3 min |
+| **OpenClaw** | Native skill directory support — under 3 min |
+| **Hermes / Pi / any MCP agent** | Standard `tools/list` → `tools/call` protocol — under 5 min |
+
+**What makes it agent-agnostic:**
+
+- **MCP-first architecture** — 97 tools, auto-synced with Sorftime server. Pure MCP protocol.
+- **Zero agent-specific code** — No Claude-only prompts. No Cursor-only config.
+- **Auto-detection** — `install.py` detects your environment and outputs the right config snippet.
+- **Self-contained** — Ships with its own Python venv, bridge, cache, and schema store. Python 3.10+ is the only dependency.
+- **Bilingual** — English and Chinese input, auto-routed to the right analysis pipeline.
+
+---
+
+## 💬 Example Conversations
+
+### Hidden Profit Index (Sorftime exclusive ⭐)
+> **You**: "Show me products quietly making money on Amazon US — the ones other tools miss."
+>
+> **Agent**: *[potential_product — Hidden Profit Index scan]*
+> "Found a non-slip yoga mat: $29.99, 4.6 stars, **only 13 reviews, 106 units/month**. Near-zero ad competition. Price stable, category rank climbing. Every other tool filters this out because 'reviews < 50.' Hidden Profit Index: 13.44 — top of the category. Low barriers, healthy margins, real demand. The kind of product most sellers never see."
+
+### Amazon product discovery (blue ocean)
+> **You**: "Find blue ocean products in kitchen storage on Amazon US. Beginner seller, $5K budget."
+>
+> **Agent**: *[category scan + competition filter]*
+> "5 opportunities with low brand concentration, <500 reviews on top listings, healthy margins. #1: Under-sink organizers — 15K monthly searches, only 3 competitors with >100 reviews, estimated margin 35–42%."
+
+### Amazon competitor deep-dive (reverse ASIN)
+> **You**: "Reverse ASIN B07H9PZDQW — traffic keywords, pricing strategy, sales trend."
+>
+> **Agent**: *[ProductDetail + TrafficTerms + CompetitorKeywords]*
+> "Gaiam Yoga Block — 40K monthly sales, 4.7 stars, $18.99. Top traffic keywords: 'yoga block' (52K), 'yoga blocks 2 pack' (28K), 'cork yoga block' (15K). FBA fee: $12.82. Top competitor ASINs: B07XJ5YV8G, B09XMQ5J8W."
+
+### Amazon FBA profitability
+> **You**: "Sourcing yoga mats at $8.50. Selling at $29.99, 1.2lb. Worth it on Amazon FBA?"
+>
+> **Agent**: *[FBA fee estimation + profit calculation]*
+> "Gross margin: 38%. Break-even: 9 units/day. Return rate sensitivity: profit stays positive up to 12% returns. Verdict: viable — proceed."
+
+### Amazon keyword research
+> **You**: "Keyword strategy for a new yoga mat listing on Amazon US."
+>
+> **Agent**: *[KeywordDetail + KeywordExtends + KeywordSearchResults]*
+> "Top opportunities: 'extra thick yoga mat' (147K searches, low competition), 'non slip yoga mat' (98K), 'yoga mat with strap' (52K). Avoid 'yoga mat' (1.4M, saturated — Amazon Basics + Gaiam dominate)."
+
+### Shopee category market analysis
+> **You**: "Shopee Malaysia phone case market — Top 20 products, pricing bands, shop types."
+>
+> **Agent**: *[shopee_category_request]*
+> "20 products, RM2.38–RM102.37. Ugreen Flagship Store leads with 3.5K monthly sales at RM13.90. 13 brands, all regular shops (no flagship in Top 20). 9/20 products under RM5 — low-end dominates."
+
+### Cross-platform arbitrage (Walmart vs Amazon)
+> **You**: "Find products selling 30%+ higher on Walmart than Amazon US."
+>
+> **Agent**: *[Cross-platform gap scan]*
+> "3 products with significant gaps. 'Premium Yoga Block Set' — $34.99 Walmart vs $24.99 Amazon (40% premium). Only 3 Walmart sellers vs 12 on Amazon — low competition entry point."
+
+---
+
+## 🌍 Supported Marketplaces
+
+| Platform | Data Available | Sites |
+|----------|---------------|-------|
+| **Amazon** | Products · Keywords · Categories · Reviews · Traffic · Trends · FBA Profit | 14 sites (US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR) |
+| **Walmart** | Products · Keywords · Categories · Traffic · Trends · Variations | US |
+| **TikTok Shop** | Products · Categories · Authors · Videos · Trends | 8 sites (US, GB, ID, JP, MY, PH, TH, VN) |
+| **Shopee** | Products · Keywords · Categories · Shops · Trends · Shop Intelligence | 8 sites (MY, PH, VN, TH, ID, SG, TW, BR) |
+| **TEMU** | Products · Categories · Shops · Trends | US, EU |
+| **1688** | Products · Variations · Similar items | CN |
+
+---
+
+## 📦 Installation
+
+**Prerequisites**: Python 3.10+ · [Free Sorftime account via channel link](https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy) · Any MCP-compatible AI agent
+
+```bash
+git clone https://github.com/DannylydST/sorftime-seller-agent.git
+cd sorftime-seller-agent
+python3 scripts/install.py     # One-click: venv, deps, MCP config
+python3 scripts/healthcheck.py # Verify
+```
+
+**Platforms**: macOS · Linux · Windows (Python 3.10+)
+
+---
+
+## 🙋 FAQ
+
+**Q: Is this official Sorftime?**
+Yes. Built by [@DannylydST](https://github.com/DannylydST) at Sorftime Data Technology. Connects to Sorftime's official MCP API at [open.sorftime.com](https://open.sorftime.com).
+
+**Q: Is it really free?**
+新账号可**免费体验** — 无需信用卡。高用量卖家/机构可通过人民币购买更高档位。
+
+**Q: Which AI agents can I use?**
+Any MCP-compatible agent: **Claude Code, Codex (OpenAI), Cursor, OpenClaw, Hermes, Pi**, and more. `install.py` auto-detects your environment.
+
+**Q: Where do I get my MCP Key?**
+https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy → 手机号注册（支持微信扫码）→ MCP 服务页（https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy）→ 购买开通（结算页填专属优惠码 `686868`）→ 复制 Account-SK。
+
+**Q: Can I use this without an AI?**
+Yes — all scripts work standalone: `python3 scripts/picker.py --keyword "yoga mat"`. But AI-driven analysis with the 20 methodology cards unlocks the full value.
+
+**Q: What methodology cards are included?**
+**Hidden Profit Index, Blue Ocean Finder, Competitor Deep-Dive, Keyword Strategy, Cross-Platform Price Gap**, and 15 more. Full-ranking models — no hard thresholds that hide borderline opportunities. See `references/methodology-cards/`.
+
+**Q: Does this work for non-US Amazon marketplaces?**
+Yes — all 14 Amazon sites: US, GB, DE, FR, IT, ES, JP, CA, MX, AU, IN, AE, SA, BR. Plus Walmart US, 8 Shopee regions, 8 TikTok regions, TEMU US/EU, and 1688 CN.
+
+---
+
+## 📖 Documentation
+
+- **[Wiki](https://github.com/DannylydST/sorftime-seller-agent/wiki)** — Platform guides, methodology cards, troubleshooting, glossary
+- **[⚡ Loop & Goal Templates](https://github.com/DannylydST/sorftime-seller-agent/wiki/Loop-Goal-Command-Templates)** — 58 automation recipes: daily monitoring, weekly refresh, monthly Hidden Profit Index scans
+- **[SKILL.md](SKILL.md)** — Full skill reference: tools, parameters, gotchas
+- **[CHANGELOG.md](CHANGELOG.md)** — Version history
+- **[CONTRIBUTING.md](CONTRIBUTING.md)** — How to contribute
+- **[SUPPORT.md](SUPPORT.md)** — Getting help
+
+---
+
+## 🔧 Maintenance
+
+### Dependencies
+
+This skill requires **MCP SDK 1.x** (not 2.x — breaking changes). The `requirements.txt` locks to `mcp>=1.0.0,<2.0.0`.
+
+```bash
+# If you hit "MCP 2.x is not yet supported" or AttributeError on startup:
+python3 scripts/install.py --upgrade
+
+# This force-reinstalls all dependencies at the correct versions.
+```
+
+### Updating
+
+```bash
+git pull                        # Pull latest skill updates
+python3 scripts/install.py      # Rebuild venv (if deps changed)
+python3 scripts/healthcheck.py  # Verify everything works
+```
+
+### Troubleshooting
+
+| Symptom | Solution |
+|---------|----------|
+| `AttributeError: 'Server' object has no attribute...` | `python3 scripts/install.py --upgrade` |
+| `MCP 2.x is not yet supported` | `python3 scripts/install.py --upgrade` |
+| `ModuleNotFoundError: mcp` | Run `python3 scripts/install.py` |
+| Connection test fails | Check MCP Key, network, firewall |
+
+---
+
+## 📄 License
+
+MIT © [DannylydST](https://github.com/DannylydST) · Sorftime Data Technology
+
+---
+
+*Built for sellers. By sellers. On 6 platforms.*

@@ -1,0 +1,23 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "745151081263",
+      "price": 25,
+      "currency": "CNY",
+      "moq": 1,
+      "spec": {"dimensions_cm": "27.5x25.5x27.5", "capacity_oz": 220, "pack_count": 1, "material": "ABS", "package_type": "color_box"}
+    },
+    {
+      "candidate_id": "QUOTE-OK-EXAMPLE",
+      "price": 38,
+      "currency": "CNY",
+      "moq": 1,
+      "spec": {"dimensions_cm": "34.8x20.4x20.19", "capacity_oz": 220, "pack_count": 1, "material": "ABS", "package_type": "color_box"}
+    },
+    {
+      "candidate_id": "QUOTE-INCOMPLETE-EXAMPLE",
+      "moq": 1,
+      "spec": {"dimensions_cm": "34.8x20.4x20.19", "capacity_oz": 220, "pack_count": 1, "material": "ABS", "package_type": "color_box"}
+    }
+  ]
+}

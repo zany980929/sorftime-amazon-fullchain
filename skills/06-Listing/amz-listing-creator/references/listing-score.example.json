@@ -1,0 +1,65 @@
+{
+  "listing_id": "B0F8HJH5KN-demo-listing",
+  "asin": "B0F8HJH5KN",
+  "marketplace": "US",
+  "note": "评分脚本样例。产品基础字段取自本地缓存 category-702630011.json（真实 CategoryRequest 响应的 B0F8HJH5KN 条目），文案/图片/政策字段为演示评分规则构造的样例，不是线上 Listing 原文。",
+  "title": "NEROSUN 13Pcs Wooden Christmas Nativity Scene Set, Holy Family Figurines Tabletop Manger Decor",
+  "subtitle": "Christian Indoor Home Mantel Display, Minimalism Boho Christmas Decorations for Living Room",
+  "brand": "NEROSUN",
+  "primary_keyword": "nativity scene set",
+  "target_keywords": [
+    "nativity scene set",
+    "christmas nativity figurines",
+    "holy family figurines",
+    "wooden nativity set",
+    "tabletop manger decor",
+    "christian christmas decorations"
+  ],
+  "bullets": [
+    "COMPLETE 13-PIECE NATIVITY SCENE SET — Includes Holy Family, three wise men, shepherds and stable, so your mantel tells the whole Christmas story without buying extra pieces.",
+    "HAND-CRAFTED WOODEN FIGURINES — Each christmas nativity figurine is sanded smooth and painted by hand, giving the set a warm boho look that suits farmhouse and christian christmas decorations.",
+    "STABLE TABLETOP DISPLAY — The wooden manger measures 12 x 8 x 6 inches, fitting shelves, entryway tables and fireplace mantels while staying stable around kids and pets.",
+    "CHRISTIAN HOLIDAY GIFT READY — Arrives in a gift-ready box for families, church friends and teachers who collect nativity scene set pieces for the holiday season.",
+    "EASY SETUP AND STORAGE — Every holy family figurines piece matches a numbered slot in the foam insert; pack the tabletop manger decor away in under a minute after the Christmas season."
+  ],
+  "description": "Looking for a nativity scene set that feels personal instead of mass-produced? The NEROSUN 13-piece wooden nativity set brings the Christmas story to your mantel with hand-finished figurines and a compact stable. Each holy family figurines piece is sanded and hand-painted, so the wooden nativity set and tabletop manger decor fit farmhouse, boho and christian christmas decorations. The set includes Mary, Joseph, baby Jesus, three wise men, shepherds, sheep and the stable, all sized for shelves and entryway tables. It also makes a thoughtful gift for families, teachers and church friends who collect christmas nativity figurines. Set it up in minutes, then store every piece in the labeled foam insert. Shop now to bring the holy family figurines home for the holidays.",
+  "backend_keywords": "nativity set wood figurines christmas decoration holy family stable wise men manger scene tabletop christian gift",
+  "attributes": {
+    "brand": "NEROSUN",
+    "material": "Wood",
+    "dimensions": "12 x 8 x 6 inches",
+    "color": "Natural wood"
+  },
+  "images": {
+    "available": true,
+    "count": 7,
+    "white_background": true,
+    "infographic": true,
+    "lifestyle": true,
+    "size_reference": true,
+    "video": true
+  },
+  "a_plus": {
+    "present": true,
+    "brand_story": true,
+    "comparison_table": true,
+    "scenario_images": true
+  },
+  "pricing": {
+    "price": 15.99,
+    "category_median_price": 18.99,
+    "coupon_or_deal": false
+  },
+  "reviews": {
+    "rating": 4.6,
+    "review_count": 283,
+    "recent_positive": true
+  },
+  "policy": {
+    "snapshot_status": "FINAL_POLICY_VERIFIED",
+    "age_hours": 12
+  },
+  "compliance": {
+    "status": "PASS"
+  }
+}

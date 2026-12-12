@@ -1,0 +1,63 @@
+{
+  "schema_version": "amz-r653-map-verification-v1",
+  "package_version": "2026-12-05-R6.5.3",
+  "generated_at": "2026-12-05T14:10:00+08:00",
+  "status": "MAP_EDITION_READY",
+  "map": {
+    "html": "Amazon全链路AI作战地图-行为人群社媒版.html",
+    "png": "Amazon全链路AI作战地图-行为人群社媒版.png",
+    "pdf": "Amazon全链路AI作战地图-行为人群社媒版.pdf",
+    "png_size": "1440x3569",
+    "pdf_pages": 5,
+    "pdf_page_size": "A3 portrait",
+    "desktop_overflow": false,
+    "mobile_overflow": false,
+    "old_maps_in_package": false,
+    "old_maps_backup": "outputs/backups/old-maps-before-r653-20261205"
+  },
+  "content": {
+    "action_chain": true,
+    "personas": true,
+    "overseas_social": [
+      "Reddit",
+      "Quora",
+      "YouTube",
+      "TikTok",
+      "Instagram",
+      "forums",
+      "blogs"
+    ],
+    "chinese_social_used": false,
+    "evidence_levels": [
+      "OBSERVED",
+      "DERIVED",
+      "HYPOTHESIS"
+    ],
+    "fullchain_stages": "G0-G9"
+  },
+  "tests": {
+    "test_files": 55,
+    "skill_tests": 308,
+    "root_tests": 9,
+    "offline_tests_total": 317,
+    "sample_suite_passed": 18,
+    "sample_suite_total": 18
+  },
+  "checks": {
+    "full_offline_tests": "PASS_317_OF_317",
+    "sample_suite": "PASS_18_OF_18",
+    "quick_validate": "PASS_19_OF_19",
+    "source_package_verify": "PASS_ISSUES_0",
+    "temporary_install_verify": "PASS_ISSUES_0",
+    "upgrade_overwrite_verify": "PASS_ISSUES_0",
+    "zip_extracted_source_verify": "PASS_ISSUES_0",
+    "zip_install_verify": "PASS_ISSUES_0",
+    "doctor_strict": "READY",
+    "zip_policy": "PASS_NO_CACHE_NO_NESTED_ZIP_UTF8"
+  },
+  "boundaries": [
+    "地图中的动作链是方法示例，不是未经数据验证的销售结论。",
+    "海外社媒热度不能写成销量或购买意愿。",
+    "专利结果是商业风险初筛，不是法律 FTO。"
+  ]
+}

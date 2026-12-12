@@ -1,0 +1,7 @@
+search_term,impressions,clicks,orders,spend,sales,existing_exact,campaign,ad_group
+free calendar app,100,12,0,8,0,false,Discovery,Auto
+family calendar wall,300,20,0,12,0,false,Discovery,Calendar
+family calendar wall for kitchen,200,8,1,5,150,false,Discovery,Calendar
+digital calendar wall mount,400,10,4,12,560,false,Manual,Core
+smart calendar display,1200,50,5,100,700,true,Manual,Core
+calendar,100,5,0,2,0,false,Discovery,Auto

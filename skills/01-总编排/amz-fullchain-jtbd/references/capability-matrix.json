@@ -1,0 +1,62 @@
+{
+  "schema_version": "amz-capability-matrix-v1",
+  "description": "运行时能力矩阵：缺失能力必须进入明确降级模式，不得当作成功。",
+  "capabilities": {
+    "sorftime_mcp": {
+      "label": "Sorftime MCP Key",
+      "required": true,
+      "affects_stages": ["G0.5", "G2", "G3", "G4", "G5", "G6", "G9"],
+      "degrade_mode": "no_live_data",
+      "missing_state": "BLOCKED",
+      "note": "无数据入口且无缓存时，只能 BLOCKED。"
+    },
+    "sorftime_cli": {
+      "label": "Sorftime CLI",
+      "required": false,
+      "affects_stages": ["G2", "G3", "G9"],
+      "degrade_mode": "cli_unavailable",
+      "missing_state": "DEGRADED",
+      "note": "MCP 可用时可不使用 CLI。"
+    },
+    "patent_api": {
+      "label": "专利检索接口",
+      "required": false,
+      "affects_stages": ["G4"],
+      "degrade_mode": "manual_patent_review",
+      "missing_state": "BLOCKED",
+      "note": "G4 是硬闸门；无检索结果不等于无风险。"
+    },
+    "browser": {
+      "label": "官方页面浏览器/抓取工具",
+      "required": false,
+      "affects_stages": ["G7"],
+      "degrade_mode": "no_live_policy_snapshot",
+      "missing_state": "DEGRADED",
+      "note": "无 168 小时内官方政策快照时 Listing 只能是 DRAFT。"
+    },
+    "image_gen": {
+      "label": "生图能力",
+      "required": false,
+      "affects_stages": ["G7"],
+      "degrade_mode": "no_image",
+      "missing_state": "SKIPPED",
+      "note": "无图模式只输出文案、图片脚本和拍摄要求，不伪造商品图。"
+    },
+    "pdf_parser": {
+      "label": "PDF 文本解析库",
+      "required": false,
+      "affects_stages": ["G4"],
+      "degrade_mode": "manual_pdf_review",
+      "missing_state": "SKIPPED",
+      "note": "专利 PDF 权利要求必须人工复核或使用外部解析工具。"
+    },
+    "run_dir_write": {
+      "label": "run 目录可写",
+      "required": true,
+      "affects_stages": ["G0", "G0.5", "G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9"],
+      "degrade_mode": "read_only_run",
+      "missing_state": "BLOCKED",
+      "note": "无法回写状态时不得假装完成。"
+    }
+  }
+}

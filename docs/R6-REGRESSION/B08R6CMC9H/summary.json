@@ -1,0 +1,93 @@
+{
+  "observed_at": "2026-12-02T08:57:50.931889+00:00",
+  "live": true,
+  "rounds": 2,
+  "asins": {
+    "B08R6CMC9H": {
+      "runs": [
+        {
+          "asin": "B08R6CMC9H",
+          "status": "PASS",
+          "observed_at": "2026-12-02T08:57:50.932022+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B08R6CMC9H",
+            "title": "Bentgo Modern Adult Bento Lunch Box with 3-4 Compartments",
+            "brand": "Bentgo",
+            "price": 3799,
+            "rating": 4.2,
+            "review_count": 5598,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Bento Boxes",
+                "2457292011",
+                "7",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 100,
+            "negative_count": 52,
+            "positive_count": 48,
+            "average_star": 3.27,
+            "request_consumed": 25,
+            "payload_sha256": "2d366a2ac99bff67e13e0ea5d0fcec94dbd6bace5bba6ffe4841a029b08c0d57",
+            "observed_at": "2026-12-02T08:57:50.932022+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "296828b8b2f33b3a8f88ee27f987b1ad92cecaf119db51aea6b2e3a1062db4d2",
+            "review_payload_sha256": "2d366a2ac99bff67e13e0ea5d0fcec94dbd6bace5bba6ffe4841a029b08c0d57"
+          }
+        },
+        {
+          "asin": "B08R6CMC9H",
+          "status": "PASS",
+          "observed_at": "2026-12-02T08:58:16.520562+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B08R6CMC9H",
+            "title": "Bentgo Modern Adult Bento Lunch Box with 3-4 Compartments",
+            "brand": "Bentgo",
+            "price": 3799,
+            "rating": 4.2,
+            "review_count": 5598,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Bento Boxes",
+                "2457292011",
+                "7",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 100,
+            "negative_count": 52,
+            "positive_count": 48,
+            "average_star": 3.27,
+            "request_consumed": 25,
+            "payload_sha256": "2483642c59f44ffa11efb548b0939a507c074f6bdf48d35bacfe4e9d68364158",
+            "observed_at": "2026-12-02T08:58:16.520562+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "76e0d4f1f099acd8b8951bd12c4d9daf60941adffc2290a3f5529cd697d25e22",
+            "review_payload_sha256": "2483642c59f44ffa11efb548b0939a507c074f6bdf48d35bacfe4e9d68364158"
+          }
+        }
+      ],
+      "comparison": {
+        "status": "STABLE",
+        "changed_fields": []
+      }
+    }
+  }
+}

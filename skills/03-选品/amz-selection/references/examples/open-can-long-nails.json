@@ -1,0 +1,119 @@
+{
+  "schema_version": "amz-action-graph-v1",
+  "scenario_id": "EX-CAN-001",
+  "scenario": "长美甲女性打开易拉罐",
+  "environment": "办公室/户外",
+  "trigger": "想喝罐装饮料",
+  "personas": [
+    {
+      "persona_id": "P1",
+      "name": "长美甲女性",
+      "constraints": [
+        "长美甲",
+        "手部力量弱",
+        "不方便求助"
+      ],
+      "skill_level": "novice"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_type": "review",
+      "summary": "length and polish make pulling the tab difficult and risky",
+      "url": "https://example.com/tote-review"
+    }
+  ],
+  "nodes": [
+    {
+      "action_id": "A1",
+      "name": "把拉环拉起",
+      "sequence": 1,
+      "category": "opening",
+      "goal": "打开罐口",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [
+        "有拉环",
+        "罐口未开"
+      ],
+      "objects": [
+        "易拉罐",
+        "指甲"
+      ],
+      "persona_refs": [
+        "P1"
+      ],
+      "constraints": [
+        "长美甲"
+      ],
+      "success_condition": "罐口完全打开",
+      "frictions": [
+        {
+          "friction_id": "F1",
+          "type": "physical",
+          "description": "拉环太薄，指甲受力打滑",
+          "persona_refs": [
+            "P1"
+          ],
+          "frequency": 4,
+          "severity": 5,
+          "willingness": 4,
+          "complexity": 2,
+          "clarity": 5,
+          "difference": 4,
+          "cross_platform_evidence": 2,
+          "compliance_risk": 1,
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ],
+          "workarounds": [
+            {
+              "workaround_id": "W1",
+              "description": "用硬币/勺子撬，或请别人帮忙",
+              "evidence_level": "observed",
+              "evidence_refs": [
+                "E1"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "opportunity_id": "O1",
+              "name": "指腹省力开罐器",
+              "mechanism": "把力从指甲转移到指腹",
+              "feature": "防滑指套/杠杆工具",
+              "why_now": "长美甲用户有明确失败动作",
+              "risk": [
+                "需要样品验证"
+              ],
+              "amazon_keywords": [
+                "can opener for long nails",
+                "easy pull can tab"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "材料",
+                "尺寸",
+                "清洁"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "目标人物实测"
+              ],
+              "evidence_level": "observed",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

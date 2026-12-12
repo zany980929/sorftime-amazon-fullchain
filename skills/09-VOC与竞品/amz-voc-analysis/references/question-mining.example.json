@@ -1,0 +1,6 @@
+[
+  {"question_id":"q1","question":"Does it work with Google Calendar?","answer_count":0,"votes":5,"source":"amazon_qa"},
+  {"question_id":"q2","question":"How do I connect it to WiFi?","answer_count":1,"votes":2,"source":"alexa"},
+  {"question_id":"q3","question":"Can it be mounted on the wall?","answer_count":0,"votes":4,"source":"amazon_qa"},
+  {"question_id":"q4","question":"What is the warranty?","answer_count":0,"votes":1,"source":"amazon_qa"}
+]

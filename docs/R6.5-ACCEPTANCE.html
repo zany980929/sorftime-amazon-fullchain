@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon 卖家全链路 Skill · R6.5 验收</title>
+<style>
+:root{--ink:#172033;--muted:#64748b;--line:#dbe4f0;--blue:#2563eb;--green:#16a34a;--amber:#d97706;--red:#dc2626;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#edf6ff 0,#f6f8fc 360px);font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:34px 20px 64px}.hero{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:center;background:#13233a;color:#fff;border-radius:22px;padding:34px;box-shadow:0 20px 60px rgba(19,35,58,.2)}
+.eyebrow{font-size:12px;letter-spacing:.15em;color:#93c5fd;font-weight:800}.hero h1{font-size:36px;line-height:1.25;margin:8px 0 10px}.hero p{margin:0;color:#cbd5e1;max-width:760px}.score{width:184px;height:184px;border-radius:50%;background:conic-gradient(#4ade80 0 94%,#334155 94%);display:grid;place-items:center;position:relative;margin:auto}.score:after{content:"";position:absolute;inset:15px;background:#13233a;border-radius:50%}.score div{position:relative;z-index:2;text-align:center}.score b{font-size:48px;display:block;line-height:1}.score span{font-size:12px;color:#cbd5e1}
+.section{margin-top:26px}.section h2{font-size:22px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi,.card,.tablebox{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 7px 24px rgba(15,23,42,.05)}.kpi{padding:18px}.kpi b{font-size:28px;display:block}.kpi span{font-size:13px;color:var(--muted)}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.card{padding:20px}.card h3{margin:0 0 10px}.badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}.pass{background:#dcfce7;color:#166534}.warn{background:#fef3c7;color:#92400e}.fail{background:#fee2e2;color:#991b1b}.muted{color:var(--muted)}
+.tablebox{overflow:hidden}.tablebox table{width:100%;border-collapse:collapse}.th,.td{padding:12px 14px;border-bottom:1px solid #edf1f6;text-align:left;vertical-align:top}.th{background:#eef4ff;font-size:13px;color:#334155}.bar{height:9px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#22c55e)}.list{padding-left:18px;margin:0}.list li{margin:7px 0}.links{display:flex;flex-wrap:wrap;gap:10px}.links a{color:#1d4ed8;text-decoration:none;background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 12px;font-weight:650}.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;border-radius:6px;padding:1px 5px}.foot{margin-top:26px;font-size:13px;color:var(--muted)}
+@media(max-width:850px){.hero,.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:28px}}@media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{padding:16px 12px 42px}.hero{padding:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Sorftime zany · R6.5 Evidence Replay</div>
+      <h1>Amazon 卖家全链路 Skill<br>调用治理与真实证据回放验收</h1>
+      <p>这版不继续堆 Skill，重点验证：是否只调用必要能力、是否在预算和硬闸门前停止、是否能回放已有真实证据而不重复花 Credits。</p>
+    </div>
+    <div class="score"><div><b>94</b><span>内部自评 / 100</span></div></div>
+  </section>
+
+  <section class="section"><div class="grid">
+    <div class="kpi"><b>296</b><span>离线测试通过</span></div>
+    <div class="kpi"><b>18/18</b><span>随包样例通过</span></div>
+    <div class="kpi"><b>1 → 8</b><span>简单路由 / 完整选品相关 Skill</span></div>
+    <div class="kpi"><b>CAUTION</b><span>真实宠物喂食器回放结论</span></div>
+  </div></section>
+
+  <section class="section two">
+    <div class="tablebox">
+      <table>
+        <tr><th class="th">R6.5 改动</th><th class="th">实际行为</th><th class="th">验证</th></tr>
+        <tr><td class="td"><b>动态路由</b></td><td class="td">简单查询只选 1 个 Skill；完整选品只选相关的 8 个并分阶段；未知任务最小只读路由</td><td class="td"><span class="badge pass">6 条测试</span></td></tr>
+        <tr><td class="td"><b>硬闸门停止</b></td><td class="td">G4 专利高风险后，供应链、利润、关键词、广告、监控停止</td><td class="td"><span class="badge pass">样例通过</span></td></tr>
+        <tr><td class="td"><b>Credits 预算</b></td><td class="td">预算不足在调用前阻断；未知工具启用预算时禁止盲调</td><td class="td"><span class="badge pass">测试通过</span></td></tr>
+        <tr><td class="td"><b>缓存与去重</b></td><td class="td">相同请求第二次命中缓存；并发同请求只执行 1 次；失败不缓存</td><td class="td"><span class="badge pass">压力模拟</span></td></tr>
+        <tr><td class="td"><b>MCP / CLI 一致性</b></td><td class="td">忽略 RequestLeft/Consumed 运营字段，只比较业务 Data；不一致输出 MISMATCH</td><td class="td"><span class="badge pass">测试通过</span></td></tr>
+        <tr><td class="td"><b>真实证据回放</b></td><td class="td">1688 原始响应、专利错误、利润估算、空 STR 一次性回放并记录 8 个文件哈希</td><td class="td"><span class="badge warn">CAUTION</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>评分拆解</h3>
+      <div>全链路覆盖 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+      <div style="margin-top:12px">数据真实性 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+      <div style="margin-top:12px">选品决策 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+      <div style="margin-top:12px">广告系统 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+      <div style="margin-top:12px">供应链利润 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+      <div style="margin-top:12px">工程交付 <b>9/10</b><div class="bar"><i style="width:90%"></i></div></div>
+      <p class="muted">相比外部 93 分，内部只上调 1 分：调用治理和回放能力已补，但真实 STR、真实 MCP 压测、真实专利成功详情仍未完成。</p>
+    </div>
+  </section>
+
+  <section class="section two">
+    <div class="card">
+      <h2 style="margin-top:0">真实回放：宠物喂食器</h2>
+      <ul class="list">
+        <li><b>1688：</b>真实 SKU 尺寸 <span class="code">27.5×25.5×27.5 cm</span> 对目标 <span class="code">34.8×20.4×20.19 cm</span>，输出 <span class="badge fail">NOT_QUALIFIED</span>。</li>
+        <li><b>专利：</b>3 个详情响应均 <span class="code">server_error</span>，输出 <span class="badge warn">DEGRADED</span>，不写“无风险”。</li>
+        <li><b>利润：</b>到岸成本、广告率、退货率等含估算字段，输出 <span class="badge warn">PROVISIONAL</span>。</li>
+        <li><b>广告：</b>Search Term Report 为空，输出 <span class="badge fail">BLOCKED</span>。</li>
+        <li><b>案例：</b><span class="badge warn">CAUTION</span>，<span class="code">can_claim_go=false</span>。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>调用治理压力模拟</h3>
+      <ul class="list">
+        <li>缓存：第 1 次 <b>OK</b>，第 2 次 <b>CACHED</b>，上游仅 1 次。</li>
+        <li>同请求并发：两个结果 <b>OK + CACHED</b>，上游仅 1 次。</li>
+        <li>预算：超额请求 <b>BLOCKED_BUDGET</b>。</li>
+        <li>失败：<b>FAILED</b> 且不缓存，可重试。</li>
+        <li>一致性：相同 Data → <b>MATCH</b>；价格不同 → <b>MISMATCH</b>。</li>
+      </ul>
+      <p class="muted">这是离线模拟，不是付费 MCP 真实压测；文档不把模拟写成线上稳定性证明。</p>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2 style="margin-top:0">下一阶段仍需真实数据</h2>
+    <div class="grid">
+      <div><b>真实 STR</b><p class="muted">没有 Seller Central 报表，广告调价不能正式放行。</p></div>
+      <div><b>小流量 MCP 压测</b><p class="muted">离线并发不代表真实桥接、限流和网络稳定性。</p></div>
+      <div><b>专利成功详情</b><p class="muted">当前真实响应都失败，只能验证降级，不能验证风险结论。</p></div>
+      <div><b>全类目实跑</b><p class="muted">279 槽位是计划，不是 279 个商品已完成。</p></div>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2 style="margin-top:0">验收文件</h2>
+    <div class="links">
+      <a href="R6.5-VERIFICATION/summary.json">验证摘要</a>
+      <a href="R6.5-VERIFICATION/governor-stress.json">治理压力模拟</a>
+      <a href="R6.5-REPLAY/pet-feeder-b0dcfw2lqt/replay-result.json">真实回放结果</a>
+      <a href="R6.5-REPLAY/pet-feeder-b0dcfw2lqt/manifest.json">回放 Manifest</a>
+      <a href="R6.5-DEMO/routing-simple.json">简单路由</a>
+      <a href="R6.5-DEMO/routing-fullchain.json">完整选品路由</a>
+      <a href="R6.5-DEMO/routing-gate-stop.json">硬闸门停止</a>
+      <a href="R6.5-DEMO/routing-budget-stop.json">预算阻断</a>
+    </div>
+  </section>
+
+  <p class="foot">内部自评 94/100，上一轮外部评分 93/100。自评不等于外部审计；OFFLINE PASS 不等于商业 GO。</p>
+  <p class="foot">Sorftime zany——19123091350 · https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,2179 @@
+{
+  "schema_version": "amz-action-graph-v1",
+  "scenario_id": "CATEGORY-APPAREL_WEAR",
+  "scenario": "Clothing, Shoes & Jewelry · 通用动作图谱",
+  "environment": "从类目路由生成，需补充真实场景和证据",
+  "trigger": "用户开始完成该类目任务",
+  "personas": [
+    {
+      "persona_id": "P1",
+      "name": "Clothing, Shoes & Jewelry",
+      "constraints": [],
+      "skill_level": "unknown"
+    }
+  ],
+  "evidence": [],
+  "nodes": [
+    {
+      "action_id": "APPAREL_WEAR-001",
+      "name": "打开/开启",
+      "sequence": 1,
+      "category": "apparel_wear",
+      "goal": "打开容器、包装或设备",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "包装",
+        "容器",
+        "设备"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开容器、包装或设备",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F001",
+          "type": "environmental",
+          "description": "拉环/封口/瓶盖难开",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O001",
+              "name": "打开/开启 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "easy open",
+                "one hand open",
+                "opening tool"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-002",
+      "name": "准备/预处理",
+      "sequence": 2,
+      "category": "apparel_wear",
+      "goal": "把材料或物品处理到可执行状态",
+      "depends_on": [
+        "APPAREL_WEAR-001"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "食材",
+        "材料",
+        "工具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把材料或物品处理到可执行状态",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F002",
+          "type": "environmental",
+          "description": "步骤多",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O002",
+              "name": "准备/预处理 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "prep tool",
+                "organizer",
+                "easy prep"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-003",
+      "name": "清洁/清洗",
+      "sequence": 3,
+      "category": "apparel_wear",
+      "goal": "去除污渍、残留或污染",
+      "depends_on": [
+        "APPAREL_WEAR-002"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "表面",
+        "容器",
+        "工具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除污渍、残留或污染",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F003",
+          "type": "environmental",
+          "description": "角落难洗",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O003",
+              "name": "清洁/清洗 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "easy clean",
+                "no splash",
+                "cleaning tool"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-004",
+      "name": "收纳/保存",
+      "sequence": 4,
+      "category": "apparel_wear",
+      "goal": "让物品可见、可取、保持状态",
+      "depends_on": [
+        "APPAREL_WEAR-003"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "物品",
+        "容器",
+        "空间"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让物品可见、可取、保持状态",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F004",
+          "type": "environmental",
+          "description": "找不到",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O004",
+              "name": "收纳/保存 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "storage organizer",
+                "container",
+                "space saving"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-005",
+      "name": "携带/搬运",
+      "sequence": 5,
+      "category": "apparel_wear",
+      "goal": "安全移动物品并保持身体舒适",
+      "depends_on": [
+        "APPAREL_WEAR-004"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "包",
+        "箱",
+        "物品",
+        "身体"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "安全移动物品并保持身体舒适",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F005",
+          "type": "environmental",
+          "description": "勒肩",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O005",
+              "name": "携带/搬运 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "carry bag",
+                "comfort handle",
+                "portable"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-006",
+      "name": "安装/固定",
+      "sequence": 6,
+      "category": "apparel_wear",
+      "goal": "把物品稳定安装到目标位置",
+      "depends_on": [
+        "APPAREL_WEAR-005"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "墙面",
+        "台面",
+        "工具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把物品稳定安装到目标位置",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F006",
+          "type": "environmental",
+          "description": "打孔受限",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O006",
+              "name": "安装/固定 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "no drill",
+                "easy install",
+                "mount"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-007",
+      "name": "操作/使用",
+      "sequence": 7,
+      "category": "apparel_wear",
+      "goal": "完成核心使用动作并得到结果",
+      "depends_on": [
+        "APPAREL_WEAR-006"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "设备",
+        "工具",
+        "用户"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成核心使用动作并得到结果",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F007",
+          "type": "environmental",
+          "description": "按键太小",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O007",
+              "name": "操作/使用 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "one hand",
+                "easy operate",
+                "ergonomic"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-008",
+      "name": "维护/保养",
+      "sequence": 8,
+      "category": "apparel_wear",
+      "goal": "保持功能和外观",
+      "depends_on": [
+        "APPAREL_WEAR-007"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "设备",
+        "材料",
+        "表面"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "保持功能和外观",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F008",
+          "type": "environmental",
+          "description": "清洁困难",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O008",
+              "name": "维护/保养 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "maintenance kit",
+                "durable",
+                "replacement"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-009",
+      "name": "穿戴/佩戴",
+      "sequence": 9,
+      "category": "apparel_wear",
+      "goal": "稳定贴合身体并完成外观需求",
+      "depends_on": [
+        "APPAREL_WEAR-008"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "衣物",
+        "饰品",
+        "身体"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "稳定贴合身体并完成外观需求",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F009",
+          "type": "environmental",
+          "description": "尺寸不合",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O009",
+              "name": "穿戴/佩戴 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "comfort fit",
+                "adjustable",
+                "skin friendly"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-010",
+      "name": "丢弃/清理废弃物",
+      "sequence": 10,
+      "category": "apparel_wear",
+      "goal": "安全处理剩余物和包装",
+      "depends_on": [
+        "APPAREL_WEAR-009"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "垃圾",
+        "包装",
+        "废弃物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "安全处理剩余物和包装",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F010",
+          "type": "environmental",
+          "description": "异味",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O010",
+              "name": "丢弃/清理废弃物 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "waste disposal",
+                "odor control",
+                "cleanup"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-011",
+      "name": "运输/出行",
+      "sequence": 11,
+      "category": "apparel_wear",
+      "goal": "把物品从一个地点安全带到另一个地点",
+      "depends_on": [
+        "APPAREL_WEAR-010"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "包",
+        "行李箱",
+        "车辆"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把物品从一个地点安全带到另一个地点",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F011",
+          "type": "environmental",
+          "description": "过闸机",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O011",
+              "name": "运输/出行 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "travel organizer",
+                "transport",
+                "portable"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-012",
+      "name": "选择/比较",
+      "sequence": 12,
+      "category": "apparel_wear",
+      "goal": "在多个选项中做出决定",
+      "depends_on": [
+        "APPAREL_WEAR-011"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "商品",
+        "规格",
+        "价格"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "在多个选项中做出决定",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F012",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O012",
+              "name": "选择/比较 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "size guide",
+                "comparison",
+                "buying guide"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-013",
+      "name": "组装/拼接",
+      "sequence": 13,
+      "category": "apparel_wear",
+      "goal": "把部件组合成可用状态",
+      "depends_on": [
+        "APPAREL_WEAR-012"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "零件",
+        "工具",
+        "说明书"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把部件组合成可用状态",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F013",
+          "type": "environmental",
+          "description": "零件小",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O013",
+              "name": "组装/拼接 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "easy assembly",
+                "tool free",
+                "instruction"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-014",
+      "name": "测量/配比",
+      "sequence": 14,
+      "category": "apparel_wear",
+      "goal": "得到正确尺寸、用量或比例",
+      "depends_on": [
+        "APPAREL_WEAR-013"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "量具",
+        "材料",
+        "目标"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "得到正确尺寸、用量或比例",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F014",
+          "type": "environmental",
+          "description": "刻度不清",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O014",
+              "name": "测量/配比 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "measuring tool",
+                "portion control",
+                "size"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-015",
+      "name": "保护/防护",
+      "sequence": 15,
+      "category": "apparel_wear",
+      "goal": "避免损坏、污染或受伤",
+      "depends_on": [
+        "APPAREL_WEAR-014"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [
+        "物品",
+        "身体",
+        "环境"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "避免损坏、污染或受伤",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F015",
+          "type": "environmental",
+          "description": "碰撞",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O015",
+              "name": "保护/防护 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "protective case",
+                "safety",
+                "anti slip"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-016",
+      "name": "closet organizer · 选择/比较",
+      "sequence": 16,
+      "category": "apparel_wear",
+      "goal": "完成 closet organizer · 选择/比较",
+      "depends_on": [
+        "APPAREL_WEAR-015"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 closet organizer · 选择/比较",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F016",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O016",
+              "name": "closet organizer · 选择/比较 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-017",
+      "name": "closet organizer · 准备/收纳",
+      "sequence": 17,
+      "category": "apparel_wear",
+      "goal": "完成 closet organizer · 准备/收纳",
+      "depends_on": [
+        "APPAREL_WEAR-016"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 closet organizer · 准备/收纳",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F017",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O017",
+              "name": "closet organizer · 准备/收纳 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-018",
+      "name": "closet organizer · 使用/维护",
+      "sequence": 18,
+      "category": "apparel_wear",
+      "goal": "完成 closet organizer · 使用/维护",
+      "depends_on": [
+        "APPAREL_WEAR-017"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 closet organizer · 使用/维护",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F018",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O018",
+              "name": "closet organizer · 使用/维护 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-019",
+      "name": "shoe care · 选择/比较",
+      "sequence": 19,
+      "category": "apparel_wear",
+      "goal": "完成 shoe care · 选择/比较",
+      "depends_on": [
+        "APPAREL_WEAR-018"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 shoe care · 选择/比较",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F019",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O019",
+              "name": "shoe care · 选择/比较 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-020",
+      "name": "shoe care · 准备/收纳",
+      "sequence": 20,
+      "category": "apparel_wear",
+      "goal": "完成 shoe care · 准备/收纳",
+      "depends_on": [
+        "APPAREL_WEAR-019"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 shoe care · 准备/收纳",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F020",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O020",
+              "name": "shoe care · 准备/收纳 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-021",
+      "name": "shoe care · 使用/维护",
+      "sequence": 21,
+      "category": "apparel_wear",
+      "goal": "完成 shoe care · 使用/维护",
+      "depends_on": [
+        "APPAREL_WEAR-020"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 shoe care · 使用/维护",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F021",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O021",
+              "name": "shoe care · 使用/维护 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-022",
+      "name": "travel jewelry · 选择/比较",
+      "sequence": 22,
+      "category": "apparel_wear",
+      "goal": "完成 travel jewelry · 选择/比较",
+      "depends_on": [
+        "APPAREL_WEAR-021"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 travel jewelry · 选择/比较",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F022",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O022",
+              "name": "travel jewelry · 选择/比较 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-023",
+      "name": "travel jewelry · 准备/收纳",
+      "sequence": 23,
+      "category": "apparel_wear",
+      "goal": "完成 travel jewelry · 准备/收纳",
+      "depends_on": [
+        "APPAREL_WEAR-022"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 travel jewelry · 准备/收纳",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F023",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O023",
+              "name": "travel jewelry · 准备/收纳 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-024",
+      "name": "travel jewelry · 使用/维护",
+      "sequence": 24,
+      "category": "apparel_wear",
+      "goal": "完成 travel jewelry · 使用/维护",
+      "depends_on": [
+        "APPAREL_WEAR-023"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 travel jewelry · 使用/维护",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F024",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O024",
+              "name": "travel jewelry · 使用/维护 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-025",
+      "name": "closet organizer · 场景动作 25",
+      "sequence": 25,
+      "category": "apparel_wear",
+      "goal": "完成 closet organizer · 场景动作 25",
+      "depends_on": [
+        "APPAREL_WEAR-024"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 closet organizer · 场景动作 25",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F025",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O025",
+              "name": "closet organizer · 场景动作 25 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-026",
+      "name": "shoe care · 场景动作 26",
+      "sequence": 26,
+      "category": "apparel_wear",
+      "goal": "完成 shoe care · 场景动作 26",
+      "depends_on": [
+        "APPAREL_WEAR-025"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 shoe care · 场景动作 26",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F026",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O026",
+              "name": "shoe care · 场景动作 26 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-027",
+      "name": "travel jewelry · 场景动作 27",
+      "sequence": 27,
+      "category": "apparel_wear",
+      "goal": "完成 travel jewelry · 场景动作 27",
+      "depends_on": [
+        "APPAREL_WEAR-026"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 travel jewelry · 场景动作 27",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F027",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O027",
+              "name": "travel jewelry · 场景动作 27 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-028",
+      "name": "closet organizer · 场景动作 28",
+      "sequence": 28,
+      "category": "apparel_wear",
+      "goal": "完成 closet organizer · 场景动作 28",
+      "depends_on": [
+        "APPAREL_WEAR-027"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 closet organizer · 场景动作 28",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F028",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O028",
+              "name": "closet organizer · 场景动作 28 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-029",
+      "name": "shoe care · 场景动作 29",
+      "sequence": 29,
+      "category": "apparel_wear",
+      "goal": "完成 shoe care · 场景动作 29",
+      "depends_on": [
+        "APPAREL_WEAR-028"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 shoe care · 场景动作 29",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F029",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O029",
+              "name": "shoe care · 场景动作 29 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "APPAREL_WEAR-030",
+      "name": "travel jewelry · 场景动作 30",
+      "sequence": 30,
+      "category": "apparel_wear",
+      "goal": "完成 travel jewelry · 场景动作 30",
+      "depends_on": [
+        "APPAREL_WEAR-029"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [],
+      "objects": [],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成 travel jewelry · 场景动作 30",
+      "frictions": [
+        {
+          "friction_id": "APPAREL_WEAR-F030",
+          "type": "environmental",
+          "description": "信息不足",
+          "persona_refs": [],
+          "frequency": 3,
+          "severity": 3,
+          "willingness": 3,
+          "complexity": 3,
+          "clarity": 3,
+          "difference": 3,
+          "cross_platform_evidence": 1,
+          "compliance_risk": 1,
+          "evidence_level": "hypothesis",
+          "evidence_refs": [],
+          "workarounds": [],
+          "opportunities": [
+            {
+              "opportunity_id": "APPAREL_WEAR-O030",
+              "name": "travel jewelry · 场景动作 30 的机会假设",
+              "mechanism": "降低动作摩擦或减少补偿行为",
+              "feature": "待通过评论/访谈/样品验证",
+              "why_now": "类目动作包初始假设，不是已证实需求",
+              "risk": [
+                "需要真实证据"
+              ],
+              "amazon_keywords": [
+                "closet organizer",
+                "shoe care",
+                "travel jewelry"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "尺寸",
+                "材料",
+                "包装"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "动作可用性测试"
+              ],
+              "evidence_level": "hypothesis",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generated_from": "category_pack",
+  "note": "GENERATED_HYPOTHESIS：只有补充 OBSERVED 证据后才可进入 SAMPLE"
+}

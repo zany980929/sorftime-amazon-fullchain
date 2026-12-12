@@ -1,0 +1,68 @@
+[
+  {
+    "opportunity_id": "O1",
+    "scenario": "长美甲女性打开易拉罐",
+    "persona": [
+      {
+        "persona_id": "P1",
+        "name": "长美甲女性",
+        "constraints": [
+          "长美甲",
+          "手部力量弱",
+          "不方便求助"
+        ],
+        "skill_level": "novice"
+      }
+    ],
+    "action_id": "A1",
+    "action_name": "把拉环拉起",
+    "friction_id": "F1",
+    "friction_type": "physical",
+    "friction": "拉环太薄，指甲受力打滑",
+    "workaround": [
+      {
+        "workaround_id": "W1",
+        "description": "用硬币/勺子撬，或请别人帮忙",
+        "evidence_level": "observed",
+        "evidence_refs": [
+          "E1"
+        ]
+      }
+    ],
+    "product_hypothesis": "指腹省力开罐器",
+    "mechanism": "把力从指甲转移到指腹",
+    "feature": "防滑指套/杠杆工具",
+    "why_now": "长美甲用户有明确失败动作",
+    "risk": [
+      "需要样品验证"
+    ],
+    "amazon_keywords": [
+      "can opener for long nails",
+      "easy pull can tab"
+    ],
+    "competitor_asins": [],
+    "supplier_questions": [
+      "材料",
+      "尺寸",
+      "清洁"
+    ],
+    "patent_questions": [
+      "外观",
+      "结构"
+    ],
+    "sample_tests": [
+      "目标人物实测"
+    ],
+    "evidence_level": "observed",
+    "evidence_factor": 1.0,
+    "action_score": 83.0,
+    "opportunity_score": 83.0,
+    "decision": "SAMPLE",
+    "decision_reason": "需要完成 Amazon 需求、供应商、专利和样品验证",
+    "views": {
+      "seller": true,
+      "developer": true,
+      "product_manager": true
+    }
+  }
+]

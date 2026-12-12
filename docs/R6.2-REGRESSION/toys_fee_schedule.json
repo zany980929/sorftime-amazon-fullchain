@@ -1,0 +1,11 @@
+{
+  "status": "RESOLVED",
+  "category": "Toys_and_Games",
+  "rate": 0.15,
+  "minimum_fee": 0.3,
+  "threshold": null,
+  "expected_fee": 6.0,
+  "source_url": "https://sellercentral.amazon.com/help/hub/reference/external/GTG4BAWSY39Z98Z3",
+  "captured_at": "2026-12-04T15:30:00+08:00",
+  "text_sha256": "40a3895323865cf5c2d190c341c939d354561dacb69380ffe1b46ca01fab132b"
+}

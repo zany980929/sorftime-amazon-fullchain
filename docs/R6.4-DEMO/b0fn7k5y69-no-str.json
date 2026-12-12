@@ -1,0 +1,29 @@
+{
+  "schema_version": "amz-ad-calibration-v1",
+  "status": "BLOCKED",
+  "data_status": "DATA_UNAVAILABLE",
+  "source_file": "outputs/B0FN7K5Y69-ad-brief-20260910/raw_data.json",
+  "detected_sections": [
+    "category_report",
+    "customers_say",
+    "keyword_detail",
+    "keyword_extends_1",
+    "keyword_extends_2",
+    "product_detail",
+    "reviews_both",
+    "traffic_pages",
+    "trend_price",
+    "trend_rank",
+    "trend_sales",
+    "variations"
+  ],
+  "search_term_report_present": false,
+  "claim_boundary": "现有 B0FN7K5Y69 数据没有 Search Term Report；不得用 keyword_detail/keyword_extends 替代真实广告搜索词报表，90 条规则不能声称已用真实 STR 校准。",
+  "required_next_inputs": [
+    "Seller Central Search Term Report",
+    "keyword natural-rank snapshots",
+    "placement report",
+    "inventory days",
+    "target/breakeven ACoS"
+  ]
+}

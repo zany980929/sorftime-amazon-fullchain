@@ -1,0 +1,80 @@
+{
+  "schema_version": "amz-patent-filter-v1",
+  "entity": {
+    "requested": "magnetic tiles",
+    "resolved_key": "magnetic-tiles",
+    "label": "磁力片 / 磁力积木",
+    "configured": true
+  },
+  "constraints": {
+    "entity_terms": [
+      "magnetic tile",
+      "magnetic tiles",
+      "magnetic building",
+      "magnetic blocks",
+      "magnetic construction",
+      "building tile",
+      "building tiles",
+      "magnet tile",
+      "magnet tiles",
+      "picassotiles",
+      "magna-tiles"
+    ],
+    "category_terms": [
+      "toys & games",
+      "building sets",
+      "building toys",
+      "toy building",
+      "construction toy",
+      "construction set"
+    ],
+    "loc_classes": [
+      "A63H33/04",
+      "A63H33/26",
+      "A63H33/00",
+      "A63H17/00"
+    ],
+    "cpc_classes": [
+      "A63H33/04",
+      "A63H33/046"
+    ],
+    "exclusion_terms": [
+      "software",
+      "user interface",
+      "graphical user interface",
+      "gui",
+      "computer program",
+      "computer-implemented",
+      "display screen",
+      "mobile application",
+      "mobile app",
+      "application software",
+      "electronic device",
+      "data processing",
+      "image processing",
+      "machine learning",
+      "server",
+      "network device",
+      "database"
+    ]
+  },
+  "input_path": null,
+  "input_sha256": "ba329b4b334737b75002dd9dec88dcd6c1203235e32d33f2c3fd9fcf2c78f331",
+  "counts": {
+    "total": 0,
+    "in_scope": 0,
+    "out_of_scope": 0,
+    "manual_review": 0,
+    "software_drift": 0
+  },
+  "manual_review_required": true,
+  "risk_status": "INSUFFICIENT_DATA",
+  "risk_reason": "专利接口没有返回可解析结果；空结果不等于无侵权风险",
+  "disclaimer": "本过滤只判断检索结果是否属于同一产品语义域，不是侵权判定，也不替代律师 FTO。",
+  "results": [],
+  "raw_response": {
+    "data": "No data available.",
+    "format": "raw_text",
+    "hint": "Response is non-JSON text. Parsed as raw."
+  }
+}

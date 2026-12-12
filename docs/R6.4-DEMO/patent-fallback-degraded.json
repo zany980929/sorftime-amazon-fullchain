@@ -1,0 +1,33 @@
+{
+  "status": "DEGRADED",
+  "data_status": "DATA_UNAVAILABLE",
+  "channel_used": null,
+  "data": null,
+  "attempts": [
+    {
+      "channel": "mcp",
+      "attempt": 1,
+      "status": "RETRYABLE_ERROR",
+      "elapsed_ms": 0.0,
+      "error": "RuntimeError: server_error",
+      "response_code": null
+    },
+    {
+      "channel": "api",
+      "attempt": 1,
+      "status": "RETRYABLE_ERROR",
+      "elapsed_ms": 0.0,
+      "error": "server_error",
+      "response_code": 500
+    },
+    {
+      "channel": "cli",
+      "attempt": 1,
+      "status": "ERROR",
+      "elapsed_ms": 0.0,
+      "error": "empty response for patent_request",
+      "response_code": 0
+    }
+  ],
+  "message": "所有专利调用通道均失败；详情不可用，不得解释为无风险，也不得编造专利详情。"
+}

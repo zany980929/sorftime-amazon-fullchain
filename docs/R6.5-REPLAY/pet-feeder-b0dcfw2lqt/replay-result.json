@@ -1,0 +1,93 @@
+{
+  "schema_version": "amz-evidence-replay-v1",
+  "case_id": "pet-feeder-B0DCFW2LQT-R65",
+  "status": "CAUTION",
+  "can_claim_go": false,
+  "required_sections": [
+    "supply",
+    "patent",
+    "profit"
+  ],
+  "required_statuses": {
+    "supply": "NOT_QUALIFIED",
+    "patent": "DEGRADED",
+    "profit": "PROVISIONAL"
+  },
+  "sections": {
+    "supply": {
+      "status": "NOT_QUALIFIED",
+      "summary": {
+        "candidates": 1,
+        "qualified": 0,
+        "spec_not_qualified": 1,
+        "quote_incomplete": 0,
+        "price_comparable": 0
+      },
+      "ranked_qualified": [],
+      "supplier_questions": [
+        "请确认尺寸：长×宽×高各是多少 cm？现报尺寸与目标不一致。",
+        "请确认包装数量，并提供可验证的规格图/包装图。",
+        "请确认材料，当前报价信息为 UNKNOWN。",
+        "请确认包装形式，当前报价信息为 UNKNOWN。"
+      ],
+      "candidate": "745151081263",
+      "quote_status": "SPEC_NOT_QUALIFIED",
+      "spec_status": "NOT_QUALIFIED"
+    },
+    "patent": {
+      "status": "DEGRADED",
+      "success_count": 0,
+      "total": 3,
+      "details": [
+        {
+          "file": "patent_USD1006343S.json",
+          "status": "DEGRADED",
+          "error": "An error occurred invoking 'patent_request'."
+        },
+        {
+          "file": "patent_USD1094914S.json",
+          "status": "DEGRADED",
+          "error": "An error occurred invoking 'patent_request'."
+        },
+        {
+          "file": "patent_USD822292S.json",
+          "status": "DEGRADED",
+          "error": "An error occurred invoking 'patent_request'."
+        }
+      ],
+      "message": "接口失败或详情为空时不得解释为无风险"
+    },
+    "profit": {
+      "status": "PROVISIONAL",
+      "message": "利润结果含估算字段，只能用于情景测算",
+      "estimated_fields": [
+        "ad_rate",
+        "fixed_monthly",
+        "landed_cost",
+        "referral_rate",
+        "return_processing_fee",
+        "return_rate",
+        "weight"
+      ]
+    },
+    "ad": {
+      "status": "BLOCKED",
+      "calibration_status": "BLOCKED",
+      "data_status": "DATA_UNAVAILABLE",
+      "rows": 0,
+      "can_generate_bid_actions": false,
+      "claim_boundary": "没有真实 Search Term Report；关键词搜索量不能代替搜索词报告。90 条广告规则不能被声称已校准。"
+    }
+  },
+  "source_hashes": {
+    "ad_input.json": "e7e36e1f97adcb3c0c35b53581dde7566f7c956d50e0561fc1ffb985e53e7c98",
+    "ali1688_detail.json": "e0dbcc55f76bfb61ffe27552116bdd74e40159f37108866cc0be055e2d84186c",
+    "ali1688_variations.json": "27a6c65fd3b2a746fe5c535a117e66ffe0e11ce92fb0886a6c10a1768d7cd522",
+    "patent_USD1006343S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "patent_USD1094914S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "patent_USD822292S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "profit_result.json": "8bebc6d10395da3180042fa76e63e21ed5086cd92865ee8011708775ecd12745",
+    "target_spec.json": "0b919df4d524644c6d312b6152f923a7a27d75721be802e3651b77f3c062f5dc"
+  },
+  "claim_boundary": "回放只验证已有证据能否支撑当前结论；不代表已发起新的真实 API 调用，也不把 OFFLINE PASS 当成商业 GO。"
+}

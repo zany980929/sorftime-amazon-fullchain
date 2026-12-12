@@ -1,0 +1,784 @@
+{
+  "schema_version": "amz-action-pack-v1",
+  "category": "commute_travel",
+  "label": "通勤/电脑/旅行",
+  "target_personas": [
+    "通勤女性",
+    "带13-16寸电脑",
+    "公共交通",
+    "旅行者",
+    "新手妈妈"
+  ],
+  "objects": [
+    "托特包",
+    "电脑",
+    "水杯",
+    "钱包",
+    "充电器",
+    "化妆包",
+    "肩带"
+  ],
+  "actions": [
+    {
+      "action_id": "COMMUTE-001",
+      "name": "选择包",
+      "sequence": 1,
+      "category": "出门",
+      "goal": "选一个符合场景的包",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有多个包"
+      ],
+      "objects": [
+        "包",
+        "穿搭"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "选一个符合场景的包"
+    },
+    {
+      "action_id": "COMMUTE-002",
+      "name": "清空旧包",
+      "sequence": 2,
+      "category": "出门",
+      "goal": "移除不必要的物品",
+      "depends_on": [
+        "COMMUTE-001"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有包"
+      ],
+      "objects": [
+        "包",
+        "杂物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "移除不必要的物品"
+    },
+    {
+      "action_id": "COMMUTE-003",
+      "name": "装入电脑",
+      "sequence": 3,
+      "category": "打包",
+      "goal": "安全携带电脑",
+      "depends_on": [
+        "COMMUTE-002"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有电脑",
+        "有电脑隔层"
+      ],
+      "objects": [
+        "电脑",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "安全携带电脑"
+    },
+    {
+      "action_id": "COMMUTE-004",
+      "name": "装入水杯",
+      "sequence": 4,
+      "category": "打包",
+      "goal": "携带饮水",
+      "depends_on": [
+        "COMMUTE-003"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水杯"
+      ],
+      "objects": [
+        "水杯",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带饮水"
+    },
+    {
+      "action_id": "COMMUTE-005",
+      "name": "装入钱包",
+      "sequence": 5,
+      "category": "打包",
+      "goal": "携带支付工具",
+      "depends_on": [
+        "COMMUTE-004"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有钱包"
+      ],
+      "objects": [
+        "钱包",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带支付工具"
+    },
+    {
+      "action_id": "COMMUTE-006",
+      "name": "装入钥匙",
+      "sequence": 6,
+      "category": "打包",
+      "goal": "携带钥匙",
+      "depends_on": [
+        "COMMUTE-005"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有钥匙"
+      ],
+      "objects": [
+        "钥匙",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带钥匙"
+    },
+    {
+      "action_id": "COMMUTE-007",
+      "name": "装入充电器",
+      "sequence": 7,
+      "category": "打包",
+      "goal": "携带充电设备",
+      "depends_on": [
+        "COMMUTE-006"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有充电器"
+      ],
+      "objects": [
+        "充电器",
+        "收纳袋"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带充电设备"
+    },
+    {
+      "action_id": "COMMUTE-008",
+      "name": "装入化妆包",
+      "sequence": 8,
+      "category": "打包",
+      "goal": "携带补妆用品",
+      "depends_on": [
+        "COMMUTE-007"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有化妆包"
+      ],
+      "objects": [
+        "化妆包",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带补妆用品"
+    },
+    {
+      "action_id": "COMMUTE-009",
+      "name": "装入口罩/纸巾",
+      "sequence": 9,
+      "category": "打包",
+      "goal": "携带卫生用品",
+      "depends_on": [
+        "COMMUTE-008"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有卫生用品"
+      ],
+      "objects": [
+        "口罩",
+        "纸巾"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "携带卫生用品"
+    },
+    {
+      "action_id": "COMMUTE-010",
+      "name": "拉上拉链",
+      "sequence": 10,
+      "category": "打包",
+      "goal": "封闭包内物品",
+      "depends_on": [
+        "COMMUTE-009"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "包有拉链"
+      ],
+      "objects": [
+        "拉链",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "封闭包内物品"
+    },
+    {
+      "action_id": "COMMUTE-011",
+      "name": "背上肩带",
+      "sequence": 11,
+      "category": "携带",
+      "goal": "把重量放到肩上",
+      "depends_on": [
+        "COMMUTE-010"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有肩带"
+      ],
+      "objects": [
+        "肩带",
+        "肩膀"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把重量放到肩上"
+    },
+    {
+      "action_id": "COMMUTE-012",
+      "name": "调整肩带",
+      "sequence": 12,
+      "category": "携带",
+      "goal": "让肩带长度适合身体",
+      "depends_on": [
+        "COMMUTE-011"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "肩带可调"
+      ],
+      "objects": [
+        "肩带",
+        "身体"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让肩带长度适合身体"
+    },
+    {
+      "action_id": "COMMUTE-013",
+      "name": "手提包",
+      "sequence": 13,
+      "category": "携带",
+      "goal": "短距离移动",
+      "depends_on": [
+        "COMMUTE-012"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有提手"
+      ],
+      "objects": [
+        "提手",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "短距离移动"
+    },
+    {
+      "action_id": "COMMUTE-014",
+      "name": "过闸机",
+      "sequence": 14,
+      "category": "通勤",
+      "goal": "通过地铁/门禁",
+      "depends_on": [
+        "COMMUTE-013"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有闸机"
+      ],
+      "objects": [
+        "包",
+        "闸机"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "通过地铁/门禁"
+    },
+    {
+      "action_id": "COMMUTE-015",
+      "name": "上楼梯",
+      "sequence": 15,
+      "category": "通勤",
+      "goal": "在不碰撞的情况下移动",
+      "depends_on": [
+        "COMMUTE-014"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有楼梯"
+      ],
+      "objects": [
+        "包",
+        "楼梯"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "在不碰撞的情况下移动"
+    },
+    {
+      "action_id": "COMMUTE-016",
+      "name": "上公交/地铁",
+      "sequence": 16,
+      "category": "通勤",
+      "goal": "在拥挤空间安置包",
+      "depends_on": [
+        "COMMUTE-015"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有公共交通"
+      ],
+      "objects": [
+        "包",
+        "车厢"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "在拥挤空间安置包"
+    },
+    {
+      "action_id": "COMMUTE-017",
+      "name": "把包放到座位/地上",
+      "sequence": 17,
+      "category": "通勤",
+      "goal": "临时放置",
+      "depends_on": [
+        "COMMUTE-016"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有座位/地面"
+      ],
+      "objects": [
+        "包",
+        "座位"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "临时放置"
+    },
+    {
+      "action_id": "COMMUTE-018",
+      "name": "取出电脑",
+      "sequence": 18,
+      "category": "工作",
+      "goal": "到达后取出电脑",
+      "depends_on": [
+        "COMMUTE-017"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有电脑"
+      ],
+      "objects": [
+        "电脑",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "到达后取出电脑"
+    },
+    {
+      "action_id": "COMMUTE-019",
+      "name": "连接电源",
+      "sequence": 19,
+      "category": "工作",
+      "goal": "给电脑供电",
+      "depends_on": [
+        "COMMUTE-018"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有插座/电源"
+      ],
+      "objects": [
+        "电源",
+        "电脑"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "给电脑供电"
+    },
+    {
+      "action_id": "COMMUTE-020",
+      "name": "取出钱包/卡",
+      "sequence": 20,
+      "category": "支付",
+      "goal": "完成支付",
+      "depends_on": [
+        "COMMUTE-019"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有钱包"
+      ],
+      "objects": [
+        "钱包",
+        "收银台"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成支付"
+    },
+    {
+      "action_id": "COMMUTE-021",
+      "name": "取水杯",
+      "sequence": 21,
+      "category": "饮水",
+      "goal": "在不翻包的情况下拿水",
+      "depends_on": [
+        "COMMUTE-020"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水杯"
+      ],
+      "objects": [
+        "水杯",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "在不翻包的情况下拿水"
+    },
+    {
+      "action_id": "COMMUTE-022",
+      "name": "取耳机",
+      "sequence": 22,
+      "category": "工作",
+      "goal": "拿取耳机",
+      "depends_on": [
+        "COMMUTE-021"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有耳机"
+      ],
+      "objects": [
+        "耳机",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "拿取耳机"
+    },
+    {
+      "action_id": "COMMUTE-023",
+      "name": "放回物品",
+      "sequence": 23,
+      "category": "收纳",
+      "goal": "把物品放回包内",
+      "depends_on": [
+        "COMMUTE-022"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有包"
+      ],
+      "objects": [
+        "物品",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把物品放回包内"
+    },
+    {
+      "action_id": "COMMUTE-024",
+      "name": "检查遗漏",
+      "sequence": 24,
+      "category": "出门",
+      "goal": "确认关键物品已带",
+      "depends_on": [
+        "COMMUTE-023"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有清单"
+      ],
+      "objects": [
+        "手机",
+        "钥匙",
+        "钱包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "确认关键物品已带"
+    },
+    {
+      "action_id": "COMMUTE-025",
+      "name": "清洁包面",
+      "sequence": 25,
+      "category": "维护",
+      "goal": "去除污渍",
+      "depends_on": [
+        "COMMUTE-024"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有清洁用品"
+      ],
+      "objects": [
+        "包",
+        "清洁布"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除污渍"
+    },
+    {
+      "action_id": "COMMUTE-026",
+      "name": "检查肩带",
+      "sequence": 26,
+      "category": "维护",
+      "goal": "确认承重点没有磨损",
+      "depends_on": [
+        "COMMUTE-025"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "能观察肩带"
+      ],
+      "objects": [
+        "肩带",
+        "包"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "确认承重点没有磨损"
+    },
+    {
+      "action_id": "COMMUTE-027",
+      "name": "整理内部",
+      "sequence": 27,
+      "category": "维护",
+      "goal": "恢复隔层和口袋秩序",
+      "depends_on": [
+        "COMMUTE-026"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有包"
+      ],
+      "objects": [
+        "包",
+        "收纳袋"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "恢复隔层和口袋秩序"
+    },
+    {
+      "action_id": "COMMUTE-028",
+      "name": "旅行装箱",
+      "sequence": 28,
+      "category": "出行",
+      "goal": "把包作为旅行携带容器",
+      "depends_on": [
+        "COMMUTE-027"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有行李"
+      ],
+      "objects": [
+        "包",
+        "衣物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把包作为旅行携带容器"
+    },
+    {
+      "action_id": "COMMUTE-029",
+      "name": "过安检",
+      "sequence": 29,
+      "category": "出行",
+      "goal": "把包放入安检设备",
+      "depends_on": [
+        "COMMUTE-028"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有安检"
+      ],
+      "objects": [
+        "包",
+        "安检筐"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把包放入安检设备"
+    },
+    {
+      "action_id": "COMMUTE-030",
+      "name": "收纳包",
+      "sequence": 30,
+      "category": "收纳",
+      "goal": "不使用时保持形状",
+      "depends_on": [
+        "COMMUTE-029"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有收纳空间"
+      ],
+      "objects": [
+        "包",
+        "防尘袋"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "不使用时保持形状"
+    }
+  ],
+  "common_frictions": [
+    "肩带勒肩",
+    "包内无隔层",
+    "电脑无保护",
+    "水杯漏液",
+    "找东西翻包",
+    "包太重",
+    "过闸机不便",
+    "包面易脏"
+  ],
+  "opportunity_templates": [
+    "加宽肩带",
+    "电脑隔层",
+    "水杯侧袋",
+    "拉链内袋",
+    "轻量材质",
+    "防泼水",
+    "可拆卸内胆",
+    "行李箱固定带"
+  ],
+  "amazon_keyword_seeds": [
+    "work tote bag for women",
+    "laptop tote bag",
+    "commuter bag",
+    "bag organizer",
+    "tote with compartments"
+  ],
+  "supplier_questions": [
+    "尺寸",
+    "重量",
+    "肩带承重",
+    "里布",
+    "拉链",
+    "包装",
+    "颜色色差"
+  ],
+  "compliance_risks": [
+    "品牌/外观侵权",
+    "材料宣称",
+    "承重宣称"
+  ]
+}

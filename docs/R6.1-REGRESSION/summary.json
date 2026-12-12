@@ -1,0 +1,179 @@
+{
+  "observed_at": "2026-12-02T09:19:55.452796+00:00",
+  "live": true,
+  "rounds": 2,
+  "asins": {
+    "B08R6CMC9H": {
+      "runs": [
+        {
+          "asin": "B08R6CMC9H",
+          "status": "PASS",
+          "observed_at": "2026-12-02T09:19:55.452962+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B08R6CMC9H",
+            "title": "Bentgo Modern Adult Bento Lunch Box with 3-4 Compartments",
+            "brand": "Bentgo",
+            "price": 3799,
+            "rating": 4.2,
+            "review_count": 5598,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Bento Boxes",
+                "2457292011",
+                "7",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 100,
+            "negative_count": 52,
+            "positive_count": 48,
+            "average_star": 3.27,
+            "request_consumed": 25,
+            "payload_sha256": "5d477d865b8780020b75b43f507b35381d8a761b841b42f5df6f7a64a81777ae",
+            "observed_at": "2026-12-02T09:19:55.452962+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "69e75687ceb83ff25e476eeb88c88260b05446cb5654e64df6930f90db906e61",
+            "review_payload_sha256": "5d477d865b8780020b75b43f507b35381d8a761b841b42f5df6f7a64a81777ae"
+          }
+        },
+        {
+          "asin": "B08R6CMC9H",
+          "status": "PASS",
+          "observed_at": "2026-12-02T09:20:02.944474+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B08R6CMC9H",
+            "title": "Bentgo Modern Adult Bento Lunch Box with 3-4 Compartments",
+            "brand": "Bentgo",
+            "price": 3799,
+            "rating": 4.2,
+            "review_count": 5598,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Bento Boxes",
+                "2457292011",
+                "7",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 100,
+            "negative_count": 52,
+            "positive_count": 48,
+            "average_star": 3.27,
+            "request_consumed": 25,
+            "payload_sha256": "d89497ba6b7a0004a321995a9569021e9edf7bd58d86cf917a8045ad2df9ba36",
+            "observed_at": "2026-12-02T09:20:02.944474+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "7efbe325e043d4fa22fa402fa70bf1fd88b40b2d17d417c39ffb7d0e4b9debbf",
+            "review_payload_sha256": "d89497ba6b7a0004a321995a9569021e9edf7bd58d86cf917a8045ad2df9ba36"
+          }
+        }
+      ],
+      "comparison": {
+        "status": "STABLE",
+        "changed_fields": []
+      }
+    },
+    "B0HJ95JL6Z": {
+      "runs": [
+        {
+          "asin": "B0HJ95JL6Z",
+          "status": "PASS",
+          "observed_at": "2026-12-02T09:20:07.506254+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B0HJ95JL6Z",
+            "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green",
+            "brand": "Ember",
+            "price": 9999,
+            "rating": 3.7,
+            "review_count": 97,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Cups & Mugs",
+                "21613422011",
+                "4",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 19,
+            "negative_count": 2,
+            "positive_count": 17,
+            "average_star": 4.47,
+            "request_consumed": 25,
+            "payload_sha256": "b5cb2c3171c221a070eaf983de3835fbf1c2a84970e6670dfe271631c1a8df59",
+            "observed_at": "2026-12-02T09:20:07.506254+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "2c9687527b9b004cd6648944c5575672bc4e4c2a81f39042295d7033e60cc18e",
+            "review_payload_sha256": "b5cb2c3171c221a070eaf983de3835fbf1c2a84970e6670dfe271631c1a8df59"
+          }
+        },
+        {
+          "asin": "B0HJ95JL6Z",
+          "status": "PASS",
+          "observed_at": "2026-12-02T09:20:09.137860+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B0HJ95JL6Z",
+            "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green",
+            "brand": "Ember",
+            "price": 9999,
+            "rating": 3.7,
+            "review_count": 97,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Cups & Mugs",
+                "21613422011",
+                "4",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 19,
+            "negative_count": 2,
+            "positive_count": 17,
+            "average_star": 4.47,
+            "request_consumed": 25,
+            "payload_sha256": "42c8beab5c0dcdf8fbb8ba544c10599a2b5630c030f9fd3ad1f7fd4b5dffb184",
+            "observed_at": "2026-12-02T09:20:09.137860+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "9d10f22efcd0c3c830ac0302ee9061ff877c840e7c1d957d4ffc39c04a1d9ecb",
+            "review_payload_sha256": "42c8beab5c0dcdf8fbb8ba544c10599a2b5630c030f9fd3ad1f7fd4b5dffb184"
+          }
+        }
+      ],
+      "comparison": {
+        "status": "STABLE",
+        "changed_fields": []
+      }
+    }
+  }
+}

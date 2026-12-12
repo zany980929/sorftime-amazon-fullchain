@@ -1,0 +1,74 @@
+{
+  "schema_version": "amz-r651-verification-v1",
+  "package_version": "2026-12-05-R6.5.1",
+  "generated_at": "2026-12-05T02:35:00+08:00",
+  "status": "VERIFIED_WITH_LIVE_DATA_LIMITS",
+  "self_score": {
+    "total": 93,
+    "scale": 100,
+    "previous_external_score": 91,
+    "dimensions": {
+      "fullchain_coverage": {
+        "score": 19,
+        "max": 20
+      },
+      "evidence_truthfulness": {
+        "score": 19,
+        "max": 20
+      },
+      "dynamic_routing": {
+        "score": 18,
+        "max": 20
+      },
+      "ad_calibration": {
+        "score": 14,
+        "max": 15
+      },
+      "supply_profit": {
+        "score": 14,
+        "max": 15
+      },
+      "delivery_engineering": {
+        "score": 9,
+        "max": 10
+      }
+    },
+    "note": "内部自评只恢复到 93 分附近；Credits 账本核心缺陷已修复，但仍没有真实 STR、付费 MCP 小流量压测、专利成功详情和全类目全量实跑。"
+  },
+  "tests": {
+    "test_files": 55,
+    "skill_tests": 296,
+    "root_tests": 9,
+    "offline_tests_total": 305,
+    "sample_suite_passed": 18,
+    "sample_suite_total": 18
+  },
+  "credits_hotfix": {
+    "known_error_consumed_recorded": true,
+    "unknown_cost_reserved": true,
+    "retry_accounting": true,
+    "cross_process_duplicate_suppressed": true,
+    "cross_day_reset": true,
+    "ledger_unknown_rows_visible": true,
+    "regression_file": "docs/R6.5.1-VERIFICATION/credits-accounting.json"
+  },
+  "checks": {
+    "full_offline_tests": "PASS_305_OF_305",
+    "sample_suite": "PASS_18_OF_18",
+    "quick_validate": "PASS_19_OF_19",
+    "source_package_verify": "PASS_ISSUES_0",
+    "temporary_install_verify": "PASS_ISSUES_0",
+    "upgrade_overwrite_verify": "PASS_ISSUES_0",
+    "zip_extracted_source_verify": "PASS_ISSUES_0",
+    "zip_install_verify": "PASS_ISSUES_0",
+    "doctor_strict": "READY",
+    "zip_policy": "PASS_NO_CACHE_NO_NESTED_ZIP_UTF8"
+  },
+  "live_limits": [
+    "未知费用需要在 Sorftime 扣点明细可用后人工核销。",
+    "没有进行真实付费 MCP 小流量压力测试。",
+    "没有真实 Seller Central Search Term Report。",
+    "3 个真实专利详情响应仍为 server_error。",
+    "279 个全类目槽位未全量实跑。"
+  ]
+}

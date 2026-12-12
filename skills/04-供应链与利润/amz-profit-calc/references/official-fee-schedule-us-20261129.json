@@ -1,0 +1,66 @@
+{
+  "marketplace": "US",
+  "captured_at": "2026-12-04T15:30:00+08:00",
+  "source_url": "https://sellercentral.amazon.com/help/hub/reference/external/GTG4BAWSY39Z98Z3",
+  "source_title": "销售佣金",
+  "text_sha256": "40a3895323865cf5c2d190c341c939d354561dacb69380ffe1b46ca01fab132b",
+  "rules": {
+    "Home_and_Kitchen": {
+      "patterns": [
+        "home & kitchen",
+        "home and kitchen",
+        "家居及厨房用品"
+      ],
+      "rate": 0.15,
+      "minimum_fee": 0.3
+    },
+    "Office_Products": {
+      "patterns": [
+        "office products",
+        "office supplies",
+        "办公用品"
+      ],
+      "rate": 0.15,
+      "minimum_fee": 0.3
+    },
+    "Consumer_Electronics": {
+      "patterns": [
+        "consumer electronics",
+        "消费类电子产品"
+      ],
+      "rate": 0.08,
+      "minimum_fee": 0.3
+    },
+    "Small_Appliances": {
+      "patterns": [
+        "small appliance",
+        "小型电器"
+      ],
+      "rate": 0.15,
+      "threshold": 300.0,
+      "above_threshold_rate": 0.08,
+      "minimum_fee": 0.3
+    },
+    "Furniture": {
+      "patterns": [
+        "furniture",
+        "家具"
+      ],
+      "rate": 0.15,
+      "threshold": 200.0,
+      "above_threshold_rate": 0.1,
+      "minimum_fee": 0.3
+    },
+    "Toys_and_Games": {
+      "patterns": [
+        "toys & games",
+        "toys and games",
+        "玩具",
+        "building sets",
+        "building blocks"
+      ],
+      "rate": 0.15,
+      "minimum_fee": 0.3
+    }
+  }
+}

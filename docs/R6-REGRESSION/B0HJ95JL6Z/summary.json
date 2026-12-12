@@ -1,0 +1,93 @@
+{
+  "observed_at": "2026-12-02T08:57:50.931889+00:00",
+  "live": true,
+  "rounds": 2,
+  "asins": {
+    "B0HJ95JL6Z": {
+      "runs": [
+        {
+          "asin": "B0HJ95JL6Z",
+          "status": "PASS",
+          "observed_at": "2026-12-02T08:58:17.840471+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B0HJ95JL6Z",
+            "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green",
+            "brand": "Ember",
+            "price": 9999,
+            "rating": 3.7,
+            "review_count": 97,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Cups & Mugs",
+                "21613422011",
+                "4",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 19,
+            "negative_count": 2,
+            "positive_count": 17,
+            "average_star": 4.47,
+            "request_consumed": 25,
+            "payload_sha256": "9c23e7a90758a7f61c0efd518b339cfb721ebbb1f0782ee78f8139486b767544",
+            "observed_at": "2026-12-02T08:58:17.840471+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "bba1179a6828823b0979ff62eedcf288f72ca76c86b6c9c0142f0ab6efc73b17",
+            "review_payload_sha256": "9c23e7a90758a7f61c0efd518b339cfb721ebbb1f0782ee78f8139486b767544"
+          }
+        },
+        {
+          "asin": "B0HJ95JL6Z",
+          "status": "PASS",
+          "observed_at": "2026-12-02T08:58:19.177030+00:00",
+          "request_consumed": 30,
+          "product": {
+            "asin": "B0HJ95JL6Z",
+            "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green",
+            "brand": "Ember",
+            "price": 9999,
+            "rating": 3.7,
+            "review_count": 97,
+            "category": [
+              "Kitchen & Dining",
+              "kitchen"
+            ],
+            "bsr": [
+              [
+                "Cups & Mugs",
+                "21613422011",
+                "4",
+                "20261202"
+              ]
+            ]
+          },
+          "review_summary": {
+            "review_count": 19,
+            "negative_count": 2,
+            "positive_count": 17,
+            "average_star": 4.47,
+            "request_consumed": 25,
+            "payload_sha256": "90f827e2f5cffb42ead3b110094c6e4f5f2d74a86125a1f086894a5d78bb220d",
+            "observed_at": "2026-12-02T08:58:19.177030+00:00"
+          },
+          "evidence": {
+            "product_payload_sha256": "501a6b2c579ceaa8a9c1bb17b8c9b9788522c276ac71634186ef363adeb7a6e3",
+            "review_payload_sha256": "90f827e2f5cffb42ead3b110094c6e4f5f2d74a86125a1f086894a5d78bb220d"
+          }
+        }
+      ],
+      "comparison": {
+        "status": "STABLE",
+        "changed_fields": []
+      }
+    }
+  }
+}

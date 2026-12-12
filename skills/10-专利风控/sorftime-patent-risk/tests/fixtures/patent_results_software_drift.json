@@ -1,0 +1,41 @@
+{
+  "Code": 0,
+  "Message": "Success",
+  "RequestLeft": 200049,
+  "RequestConsumed": 0,
+  "fixture_note": "SYNTHETIC FIXTURE: shape mirrors a real Sorftime PatentSearchFromKeyword response; titles are constructed to exercise the semantic-drift filter (software/GUI, datacenter, unclassified). Not a live capture.",
+  "Data": [
+    {
+      "PublicationNo": "US11111111B2",
+      "Title": "Magnetic tiles user interface for a mobile application",
+      "Applicant": "SOFTWARE LAB INC",
+      "Abstract": "A graphical user interface rendered by a computer program, the software displaying magnetic tiles on a display screen of an electronic device.",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "US22222222B2",
+      "Title": "Magnetic building tiles toy set",
+      "Applicant": "TOY MAKER LLC",
+      "Abstract": "A magnetic building tiles toy set for children, comprising magnetic construction pieces joined into a toy building model.",
+      "LocClass": "A63H33/04",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "US33333333B2",
+      "Title": "Magnetic blocking tiles for a datacenter facility",
+      "Applicant": "COMPASS DATACENTERS",
+      "Abstract": "Magnetic blocking tiles used in a raised floor of a datacenter server room.",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "US44444444B2",
+      "Title": "Graphical user interface for a magnetic tiles design system",
+      "Applicant": "GUI STUDIO",
+      "Abstract": "A mobile application with a user interface for editing magnetic tiles; computer-implemented method and data processing system.",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "US55555555B2"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "amz-r63-verification-v1",
+  "package_version": "2026-12-05-R6.3",
+  "skills": 19,
+  "action_graph_tests": "PASS",
+  "ad_rule_count": 90,
+  "ad_rule_groups": 9,
+  "ad_catalog_unique": true,
+  "action_pack_counts": {
+    "kitchen": 30,
+    "personal_care": 30,
+    "commute_travel": 30
+  },
+  "sample_cases": 11,
+  "unit_tests": 244,
+  "quick_validate_pass": 19,
+  "quick_validate_fail": 0,
+  "package_issues": 0,
+  "temporary_install_issues": 0,
+  "doctor": "READY",
+  "score": {
+    "total": 97,
+    "out_of": 100,
+    "note": "动作图谱、90条广告规则、角色视图已落地；仍缺真实卖家广告后台STR回归和全类目样本"
+  },
+  "unit_test_files": 47,
+  "unit_tests_fail": 0,
+  "sample_fail": 0,
+  "package_fatal": 0,
+  "package_warnings": 0,
+  "category_registry_categories": 31,
+  "category_registry_pass": 31,
+  "live_case_count": 8,
+  "live_case_pass": 8,
+  "live_case_blocked": 0
+}

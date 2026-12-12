@@ -1,0 +1,77 @@
+{
+  "schema_version": "amz-r64-verification-v1",
+  "package_version": "2026-12-05-R6.4",
+  "generated_at": "2026-12-05T01:40:00+08:00",
+  "status": "VERIFIED_WITH_DATA_LIMITS",
+  "self_score": {
+    "total": 95,
+    "scale": 100,
+    "previous_external_score": 92,
+    "dimensions": {
+      "fullchain_coverage": {
+        "score": 19,
+        "max": 20
+      },
+      "evidence_truthfulness": {
+        "score": 20,
+        "max": 20
+      },
+      "action_selection": {
+        "score": 19,
+        "max": 20
+      },
+      "ad_calibration": {
+        "score": 14,
+        "max": 15
+      },
+      "supply_profit": {
+        "score": 14,
+        "max": 15
+      },
+      "delivery_engineering": {
+        "score": 9,
+        "max": 10
+      }
+    },
+    "note": "内部自评，不等于外部审计。最大剩余扣分来自缺少真实 Seller Central STR、全类目 279 槽位未全量实跑、付费专利详情未实时复测和供应商未逐项确认。"
+  },
+  "tests": {
+    "test_files": 52,
+    "skill_tests": 262,
+    "root_tests": 9,
+    "offline_tests_total": 271,
+    "sample_suite_passed": 15,
+    "sample_suite_total": 15
+  },
+  "coverage": {
+    "skills": 19,
+    "registered_top_categories": 31,
+    "batch_plan_tasks": 279,
+    "ad_rules": 90
+  },
+  "checks": {
+    "full_offline_tests": "PASS_271_OF_271",
+    "sample_suite": "PASS_15_OF_15",
+    "quick_validate": "PASS_19_OF_19",
+    "source_package_verify": "PASS_ISSUES_0",
+    "temporary_install_verify": "PASS_ISSUES_0",
+    "zip_extracted_source_verify": "PASS_ISSUES_0",
+    "zip_install_verify": "PASS_ISSUES_0",
+    "doctor_strict": "READY",
+    "zip_policy": "PASS_NO_CACHE_NO_NESTED_ZIP_UTF8"
+  },
+  "data_limits": [
+    "B0FN7K5Y69 现有数据没有 Search Term Report；已输出 BLOCKED / DATA_UNAVAILABLE，不生成真实广告校准结论。",
+    "31 类目 × 3 子类 × 3 ASIN 是可执行计划，子类槽位尚未全部经真实 Top 词/类目验证。",
+    "专利多通道降级已通过 mock 与单元测试；没有为验证而发起新的付费专利详情调用。",
+    "供应商规格/报价闸门已用宠物喂食器尺寸不匹配样例验证；未完成供应商逐项书面确认。"
+  ],
+  "zip": {
+    "entries": 554,
+    "files": 554,
+    "utf8": true,
+    "nested_zip": 0,
+    "cache_entries": 0,
+    "sha256_file": "outputs/releases/R6.4-SHA256.txt"
+  }
+}

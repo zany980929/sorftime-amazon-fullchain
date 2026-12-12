@@ -1,0 +1,227 @@
+{
+  "schema_version": "amz-multi-category-coverage-v1",
+  "categories": 31,
+  "passed": 31,
+  "failed": 0,
+  "status": "READY",
+  "results": [
+    {
+      "category": "appliances",
+      "route": "home_appliance",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "arts_crafts",
+      "route": "creative_making",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "automotive",
+      "route": "vehicle_care",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "baby",
+      "route": "baby_child",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "beauty",
+      "route": "personal_care",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "books",
+      "route": "media_learning",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "cd_vinyl",
+      "route": "media_learning",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "cell_phones",
+      "route": "mobile_device",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "clothing",
+      "route": "apparel_wear",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "collectibles",
+      "route": "collectible_display",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "computers",
+      "route": "computer_workspace",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "electronics",
+      "route": "electronics_use",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "gift_cards",
+      "route": "digital_goods",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "grocery",
+      "route": "grocery_food",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "health",
+      "route": "health_care",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "home_kitchen",
+      "route": "kitchen_home",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "industrial",
+      "route": "industrial_tools",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "kindle",
+      "route": "digital_goods",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "movies",
+      "route": "media_learning",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "music",
+      "route": "media_learning",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "office",
+      "route": "office_workspace",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "patio",
+      "route": "outdoor_garden",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "pet",
+      "route": "pet_care",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "software",
+      "route": "digital_goods",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "sports",
+      "route": "sport_outdoor",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "tools",
+      "route": "diy_tools",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "toys",
+      "route": "toys_play",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "video_games",
+      "route": "gaming",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "music_instruments",
+      "route": "music_instrument",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "luggage",
+      "route": "commute_travel",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "category": "generic",
+      "route": "generic",
+      "actions": 30,
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "graph_contract": "PASS"
+}

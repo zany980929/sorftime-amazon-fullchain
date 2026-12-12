@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Amazon R6.2 · B0G2KJ8V5R 玩具类目回归</title>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;max-width:1180px;margin:32px auto;padding:0 20px;background:#f6f8fb;color:#172033}h1{font-size:30px;margin-bottom:4px}h2{margin-top:30px;border-left:5px solid #2563eb;padding-left:10px}.sub{color:#64748b}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px}.big{font-size:22px;font-weight:700}.table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}.table th,.table td{padding:10px 12px;border-bottom:1px solid #edf2f7;text-align:left;vertical-align:top}.table th{background:#eef4ff}.pass{color:#15803d;font-weight:700}.warn{color:#a16207;font-weight:700}.fail{color:#b91c1c;font-weight:700}.info{color:#475569}.notice{border-left:5px solid #d97706;background:#fffbeb;padding:14px 16px;border-radius:8px}.muted{color:#64748b}a{color:#2563eb}</style>
+<h1>B0G2KJ8V5R · Amazon US 玩具类目全链路回归</h1><p class="sub">R6.2 Data Guard · 2026-12-04 · 数据只来自本次实际调用；缺数据不补数</p>
+<div class="cards"><div class="card"><div class="muted">样本</div><div class="big">LEGO Snowman</div><div>LEGO Snowman Ornaments 40812 </div></div><div class="card"><div class="muted">月销量（观测）</div><div class="big">104,609</div><div>评论 302</div></div><div class="card"><div class="muted">TOP3 商品销量份额</div><div class="big">96.92%</div><div>Amazon 自营 80.74%</div></div><div class="card"><div class="muted">结论</div><div class="big fail">CAUTION</div><div>不可给 GO</div></div></div>
+<div class="notice"><b>关键事实：</b>B0G2 的 <code>price=0</code>、<code>fba_fee=-1</code>，因此任何净利、盈亏平衡或入场 GO/NO-GO 都必须阻断。Toys 15% 费率是用独立 $39.99 规则测试输入验证，不是 B0G2 实际利润。</div>
+<h2>回归闸门</h2><table class="table"><tr><th>检查</th><th>证据</th><th>状态</th></tr><tr><td>product_search 相关性</td><td><code>PASS · 20 条 · 禁用词命中 0</code></td><td class="pass">PASS</td></tr><tr><td>potential_product 字段守卫</td><td><code>DATA_UNAVAILABLE · 0/20 条有 potential_index</code></td><td class="warn">WARN</td></tr><tr><td>VOC 样本</td><td><code>DEGRADED_NEIGHBOR_SAMPLES / NO_REVIEWS_FOR_SAMPLE · 300 条邻居评论</code></td><td class="warn">WARN</td></tr><tr><td>专利词搜</td><td><code>INSUFFICIENT_DATA · 手动复核=True</code></td><td class="warn">WARN</td></tr><tr><td>1688 规格匹配</td><td><code>NOT_QUALIFIED · 阻断 7 项</code></td><td class="fail">FAIL</td></tr><tr><td>关键词分类</td><td><code>DEGRADED · 核心/长尾/场景/痛点={&#x27;核心词&#x27;: 5, &#x27;长尾词&#x27;: 13, &#x27;场景词&#x27;: 2}</code></td><td class="warn">WARN</td></tr><tr><td>Toys 费率</td><td><code>RESOLVED · 15% · 测试价 $39.99 → $6.00</code></td><td class="pass">PASS</td></tr><tr><td>B0G2 利润</td><td><code>BLOCKED_DATA_MISSING</code></td><td class="fail">FAIL</td></tr></table>
+<h2>搜索相关性证据</h2><table class="table"><tr><th>ASIN</th><th>品牌</th><th>标题</th></tr><tr><td>B0G2KJ8V5R</td><td>LEGO</td><td>LEGO Snowman Ornaments 40812 </td></tr><tr><td>B00AU56C5W</td><td>PicassoTiles</td><td>PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+</td></tr><tr><td>B0CX4RLCXW</td><td>MAGNA-TILES</td><td>MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set – Bold Colors, The Original Magnetic Building Brand</td></tr><tr><td>B07WJJF8PB</td><td>LEGO</td><td>LEGO DUPLO Brick Box 10913</td></tr><tr><td>B0F6CSQPH1</td><td>luckdoor</td><td>Silicone Magnetic Balls Fidget Toys for Adults &amp; Teens,4PCS Stress Relief Sensory Toys for Autism ADHD Anxiety,Fun Textures Gadgets,Office Desk Toy,Stocking Stuffers for Men Women Teen Gifts</td></tr><tr><td>B0BLJ4FDT4</td><td>LEGO</td><td>LEGO Creator 3 in 1 Space Shuttle Toys - Space Toys Building Set for Boys &amp; Girls, Ages 6+ - Option to Build 2 Spaceships or Astronaut - Educational Gift for Kids Birthday &amp; Holidays - 31134</td></tr><tr><td>B0G2STSGW3</td><td>LEGO</td><td>LEGO Star Wars Gingerbread AT-AT Walker 40806 </td></tr><tr><td>B0CHJTD1FS</td><td>Pairez Toys</td><td>Magnetic Building Blocks Large, 1.65 inch Stacking Cubes for Toddlers</td></tr><tr><td>B000CBSNKQ</td><td>MAGNA-TILES</td><td>MAGNA-TILES Classic 32-Piece Magnetic Construction Set, The Original Magnetic Building Brand</td></tr><tr><td>B0D8BK5YSQ</td><td>Skillmatics</td><td>Skillmatics I Can Write – Disney Princess, Christmas Gift for Kids</td></tr></table>
+<p class="muted">验收条件：搜索 <code>magnetic tiles</code> 返回 LEGO / PicassoTiles / MAGNA-TILES，且不得出现 Bounty、Scott、Kleenex、Monster 等纸巾/饮料结果。</p>
+<h2>类目观测</h2><table class="table"><tr><th>指标</th><th>值</th></tr><tr><td>top100_monthly_sales_volume</td><td>1886603</td></tr><tr><td>top100_monthly_sales_amount</td><td>34334413.16</td></tr><tr><td>top3_product_sales_volume_share</td><td>96.92</td></tr><tr><td>top3_brand_sales_volume_share</td><td>96.92</td></tr><tr><td>top3_seller_sales_volume_share</td><td>83.18</td></tr><tr><td>amazon_owned_sales_volume_share</td><td>80.74</td></tr><tr><td>category_product_number</td><td>77442</td></tr><tr><td>average_ratings_count</td><td>3313</td></tr><tr><td>average_star</td><td>4.82</td></tr><tr><td>return_rate</td><td>2.17</td></tr><tr><td>conversion_rate</td><td>3.0</td></tr></table>
+<h2>VOC 与邻居降级</h2><pre>## VOC 样本状态
+
+- 样本 ASIN：`B0G2KJ8V5R`
+- nodeId：`166099011`
+- status：`DEGRADED_NEIGHBOR_SAMPLES`
+- data_status：`NO_REVIEWS_FOR_SAMPLE`
+- 评论数：300
+- 数据来源：sorftime_category_products_neighbor_reviews
+
+### 降级来源
+
+- 原样本：`B0G2KJ8V5R`（NO_REVIEWS_FOR_SAMPLE）
+- 原因：sample_returned_zero_reviews
+- 邻居样本 ASIN：`B00NHQFA1I`, `B09JKVKC47`, `B00NHQF6MG`
+
+### 邻居样本明细（同类目参考，不并入目标 ASIN 统计）
+
+| ASIN | RatingsCount | 取得评论数 | data_status |
+|---|---|---|---|
+| B00NHQFA1I | 58536 | 100 | READY |
+| B09JKVKC47 | 34400 | 100 | READY |
+| B00NHQF6MG | 32857 | 100 | READY |
+
+### 限制
+
+- sample_no_reviews
+- neighbour_sample_substitution_not_same_asin
+
+&gt; 已用同 nodeId 邻居样本降级；邻居评论只作同类目参考，不代表目标 ASIN 的 VOC。
+</pre>
+<h2>开发 / 选品 / 运营复盘</h2><table class="table"><tr><th>角色</th><th>本轮结论</th><th>下一步</th></tr>
+<tr><td>开发</td><td>B0G2 是 LEGO 授权/品牌产品，玩具结构与包装规格尚未取得；1688 首个候选缺尺寸、材质、年龄、包装等字段，不能进入利润模型。</td><td>先做非授权替代结构、零件安全性、年龄标识和包装方案；补齐 1688 规格后再复算。</td></tr>
+<tr><td>选品</td><td>类目 TOP3 商品销量份额 96.92%，Amazon 自营 80.74%，不适合作为“蓝海分散市场”结论。</td><td>把类目当作高集中度红海样本；继续找细分子场景，不因月销量高直接进入。</td></tr>
+<tr><td>运营</td><td>搜索词已正确落到 LEGO/PicassoTiles/MAGNA-TILES；potential_product 无 potential_index，已阻断 HPI 结论；VOC 采用同 nodeId Top3 邻居参考。</td><td>补真实价格/FBA、Amazon 评论采集任务和 1688 报价；无数据前只能输出 DRAFT/CAUTION。</td></tr></table>
+<h2>原始证据</h2><ul><li><a href="raw/product_detail.json">product_detail</a></li><li><a href="raw/product_search_magnetic.json">product_search</a></li><li><a href="raw/category_report.json">category_report</a></li><li><a href="raw/keyword_extends.json">keyword_extends</a></li><li><a href="raw/ali1688_similar_product.json">ali1688_similar_product</a></li><li><a href="voc_collect.json">voc_collect</a></li><li><a href="patent_filtered.json">patent_filtered</a></li></ul>
+<p class="muted">本报告是商业风险与数据质量复盘，不是法律意见、采购承诺或投资建议。</p>
+</html>

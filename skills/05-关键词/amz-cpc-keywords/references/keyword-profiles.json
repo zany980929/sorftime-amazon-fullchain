@@ -1,0 +1,54 @@
+{
+  "generic": {
+    "pain_terms": [
+      "leak-proof",
+      "non-slip",
+      "easy-clean",
+      "no-spill",
+      "durable"
+    ],
+    "scene_terms": [
+      "for",
+      "office",
+      "travel",
+      "home",
+      "kids",
+      "adults",
+      "outdoor",
+      "gift"
+    ],
+    "category_terms": []
+  },
+  "toys": {
+    "pain_terms": [
+      "safe",
+      "non-toxic",
+      "choking",
+      "durable",
+      "storage",
+      "easy-clean",
+      "travel",
+      "stem",
+      "bpa-free"
+    ],
+    "scene_terms": [
+      "for toddlers",
+      "for kids",
+      "for boys",
+      "for girls",
+      "classroom",
+      "travel",
+      "gift",
+      "ages"
+    ],
+    "category_terms": [
+      "magnetic tiles",
+      "building blocks",
+      "building set",
+      "lego",
+      "magnatiles",
+      "picassotiles",
+      "stem toy"
+    ]
+  }
+}

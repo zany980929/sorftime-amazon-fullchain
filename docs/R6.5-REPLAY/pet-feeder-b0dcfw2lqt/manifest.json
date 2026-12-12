@@ -1,0 +1,21 @@
+{
+  "case_id": "pet-feeder-B0DCFW2LQT-R65",
+  "required_sections": ["supply", "patent", "profit"],
+  "sections": {
+    "supply": {
+      "target": "target_spec.json",
+      "detail_raw": "ali1688_detail.json",
+      "variations_raw": "ali1688_variations.json",
+      "profile": "general"
+    },
+    "patent": {
+      "responses": ["patent_USD1006343S.json", "patent_USD1094914S.json", "patent_USD822292S.json"]
+    },
+    "profit": {
+      "input": "profit_result.json"
+    },
+    "ad": {
+      "input": "ad_input.json"
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": "amz-action-graph-v1",
+  "scenario_id": "EX-TOTE-001",
+  "scenario": "女士通勤携带电脑和日常物",
+  "environment": "办公室/公共交通",
+  "trigger": "出门上班",
+  "personas": [
+    {
+      "persona_id": "P1",
+      "name": "通勤女性",
+      "constraints": [
+        "携带16寸电脑",
+        "肩背",
+        "每天使用"
+      ],
+      "skill_level": "intermediate"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_type": "amazon_review",
+      "summary": "strap narrow and no real compartments",
+      "url": "https://www.amazon.com/dp/B0CN62WHV4"
+    }
+  ],
+  "nodes": [
+    {
+      "action_id": "A1",
+      "name": "把电脑和水杯放入包",
+      "sequence": 1,
+      "category": "pack",
+      "goal": "一次带齐工作与日常物",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [
+        "有托特包",
+        "有电脑",
+        "有水杯"
+      ],
+      "objects": [
+        "托特包",
+        "电脑",
+        "水杯"
+      ],
+      "persona_refs": [
+        "P1"
+      ],
+      "constraints": [
+        "包内无分隔"
+      ],
+      "success_condition": "物品固定且可取",
+      "frictions": [
+        {
+          "friction_id": "F1",
+          "type": "environmental",
+          "description": "包内无隔层，电脑和水杯互相挤压",
+          "persona_refs": [
+            "P1"
+          ],
+          "frequency": 4,
+          "severity": 5,
+          "willingness": 4,
+          "complexity": 2,
+          "clarity": 5,
+          "difference": 4,
+          "cross_platform_evidence": 2,
+          "compliance_risk": 1,
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ],
+          "workarounds": [
+            {
+              "workaround_id": "W1",
+              "description": "用内胆包和塑料袋分装",
+              "evidence_level": "observed",
+              "evidence_refs": [
+                "E1"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "opportunity_id": "O1",
+              "name": "多隔层通勤托特",
+              "mechanism": "用独立电脑层和侧袋把物品分开",
+              "feature": "加宽肩带+电脑层+侧袋+底托",
+              "why_now": "同款评论和通勤用户都提到组织与肩带问题",
+              "risk": [
+                "需要样品验证"
+              ],
+              "amazon_keywords": [
+                "laptop tote bag for women",
+                "work tote bag with compartments"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "材料",
+                "尺寸",
+                "清洁"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "目标人物实测"
+              ],
+              "evidence_level": "observed",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "A2",
+      "name": "肩背通勤",
+      "sequence": 2,
+      "category": "carry",
+      "goal": "在通勤中稳定携带",
+      "depends_on": [
+        "A1"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "包已装好"
+      ],
+      "objects": [
+        "包",
+        "肩膀"
+      ],
+      "persona_refs": [
+        "P1"
+      ],
+      "constraints": [
+        "肩带窄"
+      ],
+      "success_condition": "肩膀无明显疼痛",
+      "frictions": [
+        {
+          "friction_id": "F2",
+          "type": "physical",
+          "description": "窄肩带勒肩，长时间携带不适",
+          "persona_refs": [
+            "P1"
+          ],
+          "frequency": 4,
+          "severity": 5,
+          "willingness": 4,
+          "complexity": 2,
+          "clarity": 5,
+          "difference": 4,
+          "cross_platform_evidence": 2,
+          "compliance_risk": 1,
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ],
+          "workarounds": [
+            {
+              "workaround_id": "W2",
+              "description": "缩短携带时间或换手提",
+              "evidence_level": "observed",
+              "evidence_refs": [
+                "E1"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "opportunity_id": "O2",
+              "name": "加宽减压肩带",
+              "mechanism": "把重量分散到更大面积",
+              "feature": "可调节宽肩带+回针加固",
+              "why_now": "用户重复抱怨肩带和承重",
+              "risk": [
+                "需要样品验证"
+              ],
+              "amazon_keywords": [
+                "wide strap tote bag",
+                "comfortable work tote"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "材料",
+                "尺寸",
+                "清洁"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "目标人物实测"
+              ],
+              "evidence_level": "observed",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

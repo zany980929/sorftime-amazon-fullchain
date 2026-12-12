@@ -1,0 +1,69 @@
+{
+  "schema_version": "amz-r652-channel-governance-test-v1",
+  "case": "JP1836429S",
+  "channels": {
+    "mcp": {
+      "status": "OK",
+      "channel_used": "mcp",
+      "source_shape": "mcp_snake",
+      "actual_credits": 150.0,
+      "daily_spend": 150.0
+    },
+    "api": {
+      "status": "OK",
+      "channel_used": "api",
+      "source_shape": "api_pascal",
+      "actual_credits": 0.0,
+      "daily_spend": 0.0
+    },
+    "cli": {
+      "status": "OK",
+      "channel_used": "cli",
+      "source_shape": "api_pascal",
+      "actual_credits": 0.0,
+      "daily_spend": 0.0
+    }
+  },
+  "consistency": {
+    "api_vs_cli": {
+      "status": "MATCH",
+      "difference_count": 0,
+      "warning_count": 0,
+      "volatile_fields_ignored": [
+        "DataUpdatedAt",
+        "Photos",
+        "RequestConsumed",
+        "RequestLeft",
+        "SourceShape"
+      ]
+    },
+    "mcp_vs_api": {
+      "status": "MATCH_WITH_WARNINGS",
+      "difference_count": 0,
+      "warning_count": 1,
+      "warnings": [
+        {
+          "path": "$.Data.PdfUrl",
+          "left": {
+            "__present__": true
+          },
+          "right": null,
+          "reason": "missing_key"
+        }
+      ],
+      "volatile_fields_ignored": [
+        "DataUpdatedAt",
+        "PdfUrl",
+        "Photos",
+        "RequestConsumed",
+        "RequestLeft",
+        "SourceShape"
+      ]
+    }
+  },
+  "cli_preflight": {
+    "status": "PASS",
+    "behavior": "LOCAL_CLI_UNAVAILABLE before governor reservation or upstream call when executable missing"
+  },
+  "claim_boundary": "真实专利通道治理测试，不等于法律 FTO；每个测试使用独立预算账本，不应把不同测试的 daily_spend 相加。"
+}

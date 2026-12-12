@@ -1,0 +1,2577 @@
+{
+  "schema_version": "amz-ad-rule-catalog-v1",
+  "version": "2026-12-05",
+  "groups": {
+    "DQ": "数据质量与口径",
+    "STR": "Search Term Report",
+    "NEG": "否词与词根",
+    "BID": "竞价与广告位",
+    "BUD": "预算与现金流",
+    "RANK": "自然位与坑产",
+    "CV": "转化与Listing",
+    "LIFE": "产品生命周期",
+    "BIZ": "精铺/精品"
+  },
+  "priority_order": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "rules": [
+    {
+      "rule_id": "DQ-001",
+      "group": "DQ",
+      "title": "缺少 as_of 无法判断数据时效",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "as_of",
+        "op": "missing"
+      },
+      "action_type": "collect_data",
+      "action": "补齐 as_of 后再判断",
+      "requires": [
+        "as_of"
+      ],
+      "forbidden_when": [
+        "无时间戳推算趋势"
+      ],
+      "stop_condition": "as_of 为空即停止",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-002",
+      "group": "DQ",
+      "title": "缺少 Search Term Report",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "search_term_rows",
+        "op": "missing"
+      },
+      "action_type": "collect_data",
+      "action": "先上传 Search Term Report",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不得用关键词搜索量代替真实搜索词"
+      ],
+      "stop_condition": "无 STR 不生成加价/降价动作",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-003",
+      "group": "DQ",
+      "title": "缺少关键词自然位快照",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "keyword_snapshots",
+        "op": "missing"
+      },
+      "action_type": "collect_rank_data",
+      "action": "补关键词自然位快照",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "无自然位不得判断推词效果"
+      ],
+      "stop_condition": "无自然位快照即停止",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-004",
+      "group": "DQ",
+      "title": "数据超过 7 天",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "data_age_days",
+        "op": "gt",
+        "value": 7
+      },
+      "action_type": "refresh_data",
+      "action": "刷新数据后再判断",
+      "requires": [
+        "as_of"
+      ],
+      "forbidden_when": [
+        "不拿旧数据做本周竞价"
+      ],
+      "stop_condition": "数据新鲜度 <= 7 天才恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-005",
+      "group": "DQ",
+      "title": "Search Term 行数过少",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "search_term_row_count",
+        "op": "lt",
+        "value": 10
+      },
+      "action_type": "collect_data",
+      "action": "扩大 STR 样本或延长统计周期",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "小样本不生成否定词根"
+      ],
+      "stop_condition": "至少 10 行或累积足够点击",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-006",
+      "group": "DQ",
+      "title": "缺少目标 ACoS",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "target_acos",
+        "op": "missing"
+      },
+      "action_type": "set_target_acos",
+      "action": "先设定目标 ACoS",
+      "requires": [
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不得用行业默认值硬套"
+      ],
+      "stop_condition": "目标 ACoS 明确后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-007",
+      "group": "DQ",
+      "title": "缺少盈亏平衡 ACoS",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "breakeven_acos",
+        "op": "missing"
+      },
+      "action_type": "set_breakeven_acos",
+      "action": "补齐盈亏平衡 ACoS",
+      "requires": [
+        "breakeven_acos"
+      ],
+      "forbidden_when": [
+        "不得在盈亏平衡未知时加预算"
+      ],
+      "stop_condition": "盈亏平衡 ACoS 明确后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-008",
+      "group": "DQ",
+      "title": "缺少库存天数",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "inventory_days",
+        "op": "missing"
+      },
+      "action_type": "check_inventory",
+      "action": "先检查库存和补货周期",
+      "requires": [
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "不得对断货风险产品加预算"
+      ],
+      "stop_condition": "库存风险解除后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-009",
+      "group": "DQ",
+      "title": "广告位报告未提供",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "require_placement_data",
+            "op": "truthy"
+          },
+          {
+            "field": "placements",
+            "op": "missing"
+          }
+        ]
+      },
+      "action_type": "collect_placement_data",
+      "action": "补 TOS/ROS/PP 广告位数据",
+      "requires": [
+        "placements"
+      ],
+      "forbidden_when": [
+        "不用单一 CPC 替代广告位判断"
+      ],
+      "stop_condition": "广告位数据可用后恢复",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "DQ-010",
+      "group": "DQ",
+      "title": "指标定义冲突",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "metrics_conflict",
+        "op": "truthy"
+      },
+      "action_type": "resolve_metrics",
+      "action": "统一 PV、点击、销售额、ACoS 口径",
+      "requires": [
+        "metrics_conflict"
+      ],
+      "forbidden_when": [
+        "不把不同接口排名混算"
+      ],
+      "stop_condition": "口径统一后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-001",
+      "group": "STR",
+      "title": "高点击零订单",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.clicks",
+            "op": "gte",
+            "value": 30
+          },
+          {
+            "field": "keyword.orders",
+            "op": "eq",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "negate_exact",
+      "action": "将该搜索词加入 Exact Negative",
+      "requires": [
+        "search_term_rows",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不因单日偶发直接否定"
+      ],
+      "stop_condition": "至少 30 点击且连续 7 天零单",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-002",
+      "group": "STR",
+      "title": "词根高点击低订单",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.root_clicks",
+            "op": "gte",
+            "value": 50
+          },
+          {
+            "field": "keyword.root_orders",
+            "op": "lte",
+            "value": 1
+          }
+        ]
+      },
+      "action_type": "negate_phrase",
+      "action": "将该词根加入 Phrase Negative",
+      "requires": [
+        "search_term_rows",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不把核心词根误否"
+      ],
+      "stop_condition": "词根点击 >= 50 且订单 <= 1",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-003",
+      "group": "STR",
+      "title": "订单和 ACoS 达标可精准收割",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.orders",
+            "op": "gte",
+            "value": 2
+          },
+          {
+            "field": "keyword.acos",
+            "op": "lt",
+            "value": "$target_acos"
+          }
+        ]
+      },
+      "action_type": "harvest_exact",
+      "action": "新建 Exact 广告组收割",
+      "requires": [
+        "search_term_rows",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不在利润不明时加预算"
+      ],
+      "stop_condition": "连续 7 天 ACoS 低于目标",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-004",
+      "group": "STR",
+      "title": "高 CVR 高曝光可推词",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.cvr",
+            "op": "gte",
+            "value": "$baseline_cvr"
+          },
+          {
+            "field": "keyword.impressions",
+            "op": "gte",
+            "value": 1000
+          }
+        ]
+      },
+      "action_type": "raise_bid",
+      "action": "小幅加价并观察自然位",
+      "requires": [
+        "keyword_snapshots",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "库存不足不推"
+      ],
+      "stop_condition": "自然位无改善或 ACoS 超限即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-005",
+      "group": "STR",
+      "title": "高花费零订单",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.spend",
+            "op": "gte",
+            "value": "$target_cpc_x_clicks"
+          },
+          {
+            "field": "keyword.orders",
+            "op": "eq",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "lower_bid",
+      "action": "先降价/收量，不立即否定核心需求",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不拿无样本词直接否定"
+      ],
+      "stop_condition": "花费和点击达到阈值仍无单",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-006",
+      "group": "STR",
+      "title": "搜索词表达混合",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.mixed_intent",
+        "op": "truthy"
+      },
+      "action_type": "isolate_exact",
+      "action": "拆分精准词和泛词分别投放",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不把混合词组直接否掉"
+      ],
+      "stop_condition": "拆分后重跑 7 天",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-007",
+      "group": "STR",
+      "title": "已有 Exact 且 ACoS 超标",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.existing_exact",
+            "op": "truthy"
+          },
+          {
+            "field": "keyword.acos",
+            "op": "gt",
+            "value": "$target_acos"
+          }
+        ]
+      },
+      "action_type": "lower_bid",
+      "action": "降低 Exact 出价或调整广告位",
+      "requires": [
+        "keyword_snapshots",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不先砍自然位核心词"
+      ],
+      "stop_condition": "ACoS 回到目标或自然位被牺牲即复盘",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-008",
+      "group": "STR",
+      "title": "Broad 发现高 CVR 词",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.discovery_source",
+            "op": "eq",
+            "value": "broad"
+          },
+          {
+            "field": "keyword.cvr",
+            "op": "gte",
+            "value": "$baseline_cvr"
+          }
+        ]
+      },
+      "action_type": "harvest_exact",
+      "action": "从 Broad 发现词收割到 Exact",
+      "requires": [
+        "search_term_rows",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不在库存不足时扩张"
+      ],
+      "stop_condition": "样本不足 10 次点击不收割",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-009",
+      "group": "STR",
+      "title": "TOS 低 CVR 高花费",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "placement.TOS.cvr",
+            "op": "lt",
+            "value": "$baseline_cvr"
+          },
+          {
+            "field": "placement.TOS.share",
+            "op": "gt",
+            "value": 0.2
+          }
+        ]
+      },
+      "action_type": "lower_placement",
+      "action": "降低 TOS 加价比例",
+      "requires": [
+        "placements",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不因测试期短直接关 TOS"
+      ],
+      "stop_condition": "TOS CVR 低于基线且花费超阈值",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "STR-010",
+      "group": "STR",
+      "title": "高销售额搜索词有自然承接",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.sales",
+            "op": "gte",
+            "value": "$target_sales"
+          },
+          {
+            "field": "keyword.natural_clicks",
+            "op": "gte",
+            "value": 1
+          }
+        ]
+      },
+      "action_type": "protect_exact",
+      "action": "保留 Exact 并监控自然位",
+      "requires": [
+        "keyword_snapshots",
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不随便暂停有自然承接的词"
+      ],
+      "stop_condition": "自然点击连续下降才复盘",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-001",
+      "group": "NEG",
+      "title": "无订单高点击精确否定",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.clicks",
+            "op": "gte",
+            "value": 20
+          },
+          {
+            "field": "keyword.orders",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "field": "keyword.relevance",
+            "op": "eq",
+            "value": "irrelevant"
+          }
+        ]
+      },
+      "action_type": "negate_exact",
+      "action": "加入 Exact Negative",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不对高相关词执行否定"
+      ],
+      "stop_condition": "确认词义不相关",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-002",
+      "group": "NEG",
+      "title": "无订单高点击词根否定",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.root_clicks",
+            "op": "gte",
+            "value": 40
+          },
+          {
+            "field": "keyword.root_orders",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "field": "keyword.root_relevance",
+            "op": "eq",
+            "value": "irrelevant"
+          }
+        ]
+      },
+      "action_type": "negate_phrase",
+      "action": "加入 Phrase Negative",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不否定核心品类词"
+      ],
+      "stop_condition": "词根与产品语义不匹配",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-003",
+      "group": "NEG",
+      "title": "免费/低价意图噪声",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.free_intent",
+        "op": "truthy"
+      },
+      "action_type": "negate_exact",
+      "action": "加否词 free/cheap 组合",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不误否正常价格比较词"
+      ],
+      "stop_condition": "词义为免费/替代意图",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-004",
+      "group": "NEG",
+      "title": "竞品品牌词截流",
+      "priority": "P3",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.competitor_brand",
+            "op": "truthy"
+          },
+          {
+            "field": "keyword.own_brand",
+            "op": "falsy"
+          }
+        ]
+      },
+      "action_type": "negate_exact",
+      "action": "竞品品牌词不投或单独隔离",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不做未授权品牌联名/混淆"
+      ],
+      "stop_condition": "品牌词 ROI 为负",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-005",
+      "group": "NEG",
+      "title": "儿童误用意图",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.child_misuse",
+        "op": "truthy"
+      },
+      "action_type": "negate_exact",
+      "action": "加入安全负词并检查合规",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不把儿童误用描述当卖点"
+      ],
+      "stop_condition": "合规审核完成",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-006",
+      "group": "NEG",
+      "title": "高花费无订单",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.spend",
+            "op": "gte",
+            "value": "$target_cpc_x_clicks"
+          },
+          {
+            "field": "keyword.orders",
+            "op": "eq",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "lower_bid",
+      "action": "先降价观察，再决定否定",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "无足够点击不否定"
+      ],
+      "stop_condition": "点击达到阈值且连续零单",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-007",
+      "group": "NEG",
+      "title": "长尾词零订单",
+      "priority": "P3",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.clicks",
+            "op": "gte",
+            "value": 20
+          },
+          {
+            "field": "keyword.orders",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "field": "keyword.long_tail",
+            "op": "truthy"
+          }
+        ]
+      },
+      "action_type": "negate_exact",
+      "action": "低相关长尾词 Exact Negative",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不误否高相关长尾"
+      ],
+      "stop_condition": "词义和产品不匹配",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-008",
+      "group": "NEG",
+      "title": "重复词根绩效差",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.root_clicks",
+            "op": "gte",
+            "value": 50
+          },
+          {
+            "field": "keyword.root_orders",
+            "op": "lte",
+            "value": 1
+          }
+        ]
+      },
+      "action_type": "negate_phrase",
+      "action": "词根隔离后观察",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不一次性否定整个品类"
+      ],
+      "stop_condition": "连续 14 天绩效仍差",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-009",
+      "group": "NEG",
+      "title": "意图错配",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.intent_mismatch",
+        "op": "truthy"
+      },
+      "action_type": "negate_exact",
+      "action": "加入不匹配意图词",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "不因单个词关闭整个广告组"
+      ],
+      "stop_condition": "人工确认意图不匹配",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "NEG-010",
+      "group": "NEG",
+      "title": "否定与收割冲突",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "negate_harvest_conflict",
+        "op": "truthy"
+      },
+      "action_type": "hold",
+      "action": "暂停否定动作，人工复核",
+      "requires": [
+        "search_term_rows"
+      ],
+      "forbidden_when": [
+        "同一搜索词不允许既否定又收割"
+      ],
+      "stop_condition": "冲突解除后重新评估",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-001",
+      "group": "BID",
+      "title": "自然位下降且库存安全",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.rank_change",
+            "op": "gt",
+            "value": 0
+          },
+          {
+            "field": "inventory_days",
+            "op": "gte",
+            "value": 14
+          }
+        ]
+      },
+      "action_type": "raise_bid",
+      "action": "小幅加价或提升 TOS/ROS 占比",
+      "requires": [
+        "keyword_snapshots",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "库存风险时不加价",
+        "不因单日波动加价"
+      ],
+      "stop_condition": "自然位连续两周无改善即停",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-002",
+      "group": "BID",
+      "title": "ACoS 超目标",
+      "priority": "P1",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.acos",
+        "op": "gt",
+        "value": "$target_acos"
+      },
+      "action_type": "lower_bid",
+      "action": "降价/降广告位，不直接砍核心词",
+      "requires": [
+        "keyword_snapshots",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不因 ACoS 高于目标就否定核心词"
+      ],
+      "stop_condition": "ACoS 回到目标或利润边界改善",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-003",
+      "group": "BID",
+      "title": "自然位上升",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_change",
+        "op": "lt",
+        "value": 0
+      },
+      "action_type": "hold",
+      "action": "保持竞价观察 7 天",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不因短期上升立即大幅降预算"
+      ],
+      "stop_condition": "自然位和自然点击连续上升",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-004",
+      "group": "BID",
+      "title": "TOS 高转化",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "placement.TOS.cvr",
+            "op": "gte",
+            "value": "$baseline_cvr"
+          },
+          {
+            "field": "placement.TOS.share",
+            "op": "lt",
+            "value": 0.4
+          }
+        ]
+      },
+      "action_type": "raise_placement",
+      "action": "提高 TOS 加价比例",
+      "requires": [
+        "placements",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不在库存不足时抢 TOS"
+      ],
+      "stop_condition": "TOS CVR 保持且 ACoS 达标",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-005",
+      "group": "BID",
+      "title": "ROS 高转化",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "placement.ROS.cvr",
+            "op": "gte",
+            "value": "$baseline_cvr"
+          },
+          {
+            "field": "placement.ROS.share",
+            "op": "lt",
+            "value": 0.7
+          }
+        ]
+      },
+      "action_type": "raise_placement",
+      "action": "提高 ROS 加价比例",
+      "requires": [
+        "placements",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不将 PP 与 ROS 混算"
+      ],
+      "stop_condition": "ROS CVR 和 ACoS 达标",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-006",
+      "group": "BID",
+      "title": "PP 低转化",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "field": "placement.PP.cvr",
+        "op": "lt",
+        "value": "$baseline_cvr"
+      },
+      "action_type": "lower_placement",
+      "action": "降低 PP 加价或仅保留关联流量",
+      "requires": [
+        "placements",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不把 PP 当推自然位的主位"
+      ],
+      "stop_condition": "PP 持续低 CVR 且无关联转化",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-007",
+      "group": "BID",
+      "title": "点击样本不足",
+      "priority": "P3",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.clicks",
+        "op": "lt",
+        "value": 15
+      },
+      "action_type": "hold",
+      "action": "保持出价，不做过早调价",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不在小样本上大动作"
+      ],
+      "stop_condition": "累计至少 15 次点击",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-008",
+      "group": "BID",
+      "title": "CPC 高于盈亏边界",
+      "priority": "P1",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.cpc",
+        "op": "gt",
+        "value": "$max_cpc"
+      },
+      "action_type": "lower_bid",
+      "action": "降低出价或换长尾词",
+      "requires": [
+        "keyword_snapshots",
+        "breakeven_acos"
+      ],
+      "forbidden_when": [
+        "不以亏损 CPC 换无效曝光"
+      ],
+      "stop_condition": "CPC 回到可承受范围",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-009",
+      "group": "BID",
+      "title": "排名波动过大",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_volatility",
+        "op": "gt",
+        "value": 0.5
+      },
+      "action_type": "investigate_rank_drop",
+      "action": "先查竞品/库存/价格，不盲目加价",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不把排名噪声当趋势"
+      ],
+      "stop_condition": "连续 7 天稳定或找到外因",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BID-010",
+      "group": "BID",
+      "title": "无自然位词的硬推",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.current_rank",
+            "op": "missing"
+          },
+          {
+            "field": "keyword.clicks",
+            "op": "gte",
+            "value": 20
+          }
+        ]
+      },
+      "action_type": "investigate_rank_drop",
+      "action": "先优化 Listing 或换词，不硬加价",
+      "requires": [
+        "keyword_snapshots",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不把无自然承接当加价信号"
+      ],
+      "stop_condition": "自然位出现或换词验证完成",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-001",
+      "group": "BUD",
+      "title": "预算消耗过快",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "spend_pacing",
+        "op": "gt",
+        "value": 1.2
+      },
+      "action_type": "decrease_budget",
+      "action": "降低日预算或降低竞价",
+      "requires": [
+        "spend_today",
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "不因超支直接停掉有效词"
+      ],
+      "stop_condition": "ACoS 和日预算回到边界",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-002",
+      "group": "BUD",
+      "title": "预算消耗过慢且转化好",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "spend_pacing",
+            "op": "lt",
+            "value": 0.6
+          },
+          {
+            "field": "blended_cvr",
+            "op": "gte",
+            "value": "$baseline_cvr"
+          }
+        ]
+      },
+      "action_type": "increase_budget",
+      "action": "小步加预算",
+      "requires": [
+        "spend_today",
+        "daily_budget",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不在低转化时加预算"
+      ],
+      "stop_condition": "预算消耗和 ACoS 保持在目标内",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-003",
+      "group": "BUD",
+      "title": "库存低于 7 天",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "inventory_days",
+        "op": "lt",
+        "value": 7
+      },
+      "action_type": "stop_campaign",
+      "action": "暂停放量并检查补货",
+      "requires": [
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "断货风险不允许加预算"
+      ],
+      "stop_condition": "库存恢复到安全线",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-004",
+      "group": "BUD",
+      "title": "库存低于 14 天",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "inventory_days",
+        "op": "lt",
+        "value": 14
+      },
+      "action_type": "decrease_budget",
+      "action": "降预算/降竞价控制消耗",
+      "requires": [
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "不做库存不清的加价"
+      ],
+      "stop_condition": "库存安全或补货确认",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-005",
+      "group": "BUD",
+      "title": "亏损超过上限",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "loss_amount",
+        "op": "gt",
+        "value": "$loss_limit"
+      },
+      "action_type": "stop_campaign",
+      "action": "停止亏损扩张，先修复转化",
+      "requires": [
+        "loss_amount",
+        "loss_limit"
+      ],
+      "forbidden_when": [
+        "不以长期亏损换排名"
+      ],
+      "stop_condition": "单位经济模型恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-006",
+      "group": "BUD",
+      "title": "新品预算未花完",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "new"
+          },
+          {
+            "field": "spend_pacing",
+            "op": "lt",
+            "value": 0.5
+          }
+        ]
+      },
+      "action_type": "investigate_data",
+      "action": "检查曝光/出价/关键词覆盖",
+      "requires": [
+        "product_stage",
+        "spend_today",
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "不盲目加价"
+      ],
+      "stop_condition": "找到曝光瓶颈",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-007",
+      "group": "BUD",
+      "title": "稳定低 ACoS 可加预算",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "rank_stability",
+            "op": "gte",
+            "value": 0.7
+          },
+          {
+            "field": "blended_acos",
+            "op": "lt",
+            "value": "$target_acos"
+          }
+        ]
+      },
+      "action_type": "increase_budget",
+      "action": "小幅加预算",
+      "requires": [
+        "rank_stability",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不在排名波动时扩大亏损"
+      ],
+      "stop_condition": "ACoS 和排名同时稳定",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-008",
+      "group": "BUD",
+      "title": "高 ACoS 且高消耗",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "blended_acos",
+            "op": "gt",
+            "value": "$target_acos"
+          },
+          {
+            "field": "spend_pacing",
+            "op": "gte",
+            "value": 0.8
+          }
+        ]
+      },
+      "action_type": "decrease_budget",
+      "action": "先降价/降预算",
+      "requires": [
+        "target_acos",
+        "spend_today"
+      ],
+      "forbidden_when": [
+        "不先砍自然位核心词"
+      ],
+      "stop_condition": "ACoS 改善后再恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-009",
+      "group": "BUD",
+      "title": "预算与库存不匹配",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "spend_pacing",
+            "op": "gte",
+            "value": 0.8
+          },
+          {
+            "field": "inventory_days",
+            "op": "lt",
+            "value": 14
+          }
+        ]
+      },
+      "action_type": "hold",
+      "action": "先核对库存，暂停新增预算",
+      "requires": [
+        "inventory_days",
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "不做库存风险下的放量"
+      ],
+      "stop_condition": "库存和预算匹配",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BUD-010",
+      "group": "BUD",
+      "title": "预算未设置",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "daily_budget",
+        "op": "missing"
+      },
+      "action_type": "set_budget",
+      "action": "设置日预算和亏损上限",
+      "requires": [
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "不自动给无限预算"
+      ],
+      "stop_condition": "日预算明确后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-001",
+      "group": "RANK",
+      "title": "自然位下降",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_change",
+        "op": "gt",
+        "value": 0
+      },
+      "action_type": "investigate_rank_drop",
+      "action": "检查广告位、竞品、价格和库存",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不直接判定广告无效"
+      ],
+      "stop_condition": "找到排名下降主因",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-002",
+      "group": "RANK",
+      "title": "自然位上升但自然点击未增",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.rank_change",
+            "op": "lt",
+            "value": 0
+          },
+          {
+            "field": "keyword.natural_clicks_change",
+            "op": "lte",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "hold",
+      "action": "保持观察，检查曝光结构",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不把排名上升当成交增长"
+      ],
+      "stop_condition": "自然点击连续两周期确认",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-003",
+      "group": "RANK",
+      "title": "广告依赖度过高",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.ad_share",
+        "op": "gt",
+        "value": 0.8
+      },
+      "action_type": "optimize_listing",
+      "action": "降低广告依赖，补自然承接能力",
+      "requires": [
+        "keyword_snapshots",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不突然撤掉全部广告"
+      ],
+      "stop_condition": "自然点击占比提升",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-004",
+      "group": "RANK",
+      "title": "自然流量占比过低",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.organic_share",
+        "op": "lt",
+        "value": 0.2
+      },
+      "action_type": "optimize_listing",
+      "action": "优化主图/价格/评论/Listing",
+      "requires": [
+        "keyword_snapshots",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不靠继续加价解决转化"
+      ],
+      "stop_condition": "自然点击占比提升",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-005",
+      "group": "RANK",
+      "title": "排名下降且销售下降",
+      "priority": "P1",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.rank_change",
+            "op": "gt",
+            "value": 0
+          },
+          {
+            "field": "keyword.sales_change",
+            "op": "lt",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "raise_bid",
+      "action": "夺回坑产，但先确认库存安全",
+      "requires": [
+        "keyword_snapshots",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "库存不足不加价"
+      ],
+      "stop_condition": "排名和销售恢复或止损",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-006",
+      "group": "RANK",
+      "title": "排名上升且 ACoS 低",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.rank_change",
+            "op": "lt",
+            "value": 0
+          },
+          {
+            "field": "keyword.acos",
+            "op": "lt",
+            "value": "$target_acos"
+          }
+        ]
+      },
+      "action_type": "hold",
+      "action": "保持并观察自然单增量",
+      "requires": [
+        "keyword_snapshots",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不因短期表现好立即大幅扩量"
+      ],
+      "stop_condition": "连续 14 天稳定上升",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-007",
+      "group": "RANK",
+      "title": "排名稳定且订单稳定",
+      "priority": "P3",
+      "scope": "keyword",
+      "condition": {
+        "all": [
+          {
+            "field": "keyword.rank_change",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "field": "keyword.orders_change",
+            "op": "eq",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "hold",
+      "action": "保持出价，观察竞品和价格",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不为了动作而动作"
+      ],
+      "stop_condition": "出现明确变化再调整",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-008",
+      "group": "RANK",
+      "title": "连续两周排名下降",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_down_streak",
+        "op": "gte",
+        "value": 2
+      },
+      "action_type": "raise_bid",
+      "action": "按小步加价抢回坑产",
+      "requires": [
+        "keyword_snapshots",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "不连续加价超过预算"
+      ],
+      "stop_condition": "两周内无改善即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-009",
+      "group": "RANK",
+      "title": "连续两周排名上升",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_up_streak",
+        "op": "gte",
+        "value": 2
+      },
+      "action_type": "increase_budget",
+      "action": "小步扩量承接自然流量",
+      "requires": [
+        "keyword_snapshots",
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "库存不足不扩量"
+      ],
+      "stop_condition": "ACoS 超目标即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "RANK-010",
+      "group": "RANK",
+      "title": "排名波动",
+      "priority": "P2",
+      "scope": "keyword",
+      "condition": {
+        "field": "keyword.rank_volatility",
+        "op": "gt",
+        "value": 0.5
+      },
+      "action_type": "hold",
+      "action": "暂停调价，先确认外部因素",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不把波动当趋势"
+      ],
+      "stop_condition": "连续稳定后再动作",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-001",
+      "group": "CV",
+      "title": "CTR 低",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "field": "listing.ctr",
+        "op": "lt",
+        "value": "$baseline_ctr"
+      },
+      "action_type": "optimize_image",
+      "action": "测试主图和首屏信息",
+      "requires": [
+        "listing_signals",
+        "baseline_ctr"
+      ],
+      "forbidden_when": [
+        "不在低曝光时判主图死刑"
+      ],
+      "stop_condition": "主图 AB 测试完成",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-002",
+      "group": "CV",
+      "title": "CVR 低",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "field": "listing.cvr",
+        "op": "lt",
+        "value": "$baseline_cvr"
+      },
+      "action_type": "optimize_listing",
+      "action": "优化五点/A+/价格/评论信息",
+      "requires": [
+        "listing_signals",
+        "baseline_cvr"
+      ],
+      "forbidden_when": [
+        "不只用加价提升转化"
+      ],
+      "stop_condition": "CVR 恢复到基线",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-003",
+      "group": "CV",
+      "title": "价格高于同类且 CVR 低",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "price_ratio",
+            "op": "gt",
+            "value": 1.15
+          },
+          {
+            "field": "listing.cvr",
+            "op": "lt",
+            "value": "$baseline_cvr"
+          }
+        ]
+      },
+      "action_type": "optimize_price",
+      "action": "评估价格带和优惠策略",
+      "requires": [
+        "price_ratio",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不先牺牲利润保排名"
+      ],
+      "stop_condition": "价格和 CVR 重新测试",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-004",
+      "group": "CV",
+      "title": "评分低于类目均值",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "field": "rating_gap",
+        "op": "lt",
+        "value": -0.2
+      },
+      "action_type": "review_plan",
+      "action": "查质量/退货/差评根因",
+      "requires": [
+        "listing_signals",
+        "rating_gap"
+      ],
+      "forbidden_when": [
+        "不把低评分只归因于广告"
+      ],
+      "stop_condition": "质量问题修复或重新定位",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-005",
+      "group": "CV",
+      "title": "评论壁垒不足",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "field": "listing.review_count",
+        "op": "lt",
+        "value": "$review_floor"
+      },
+      "action_type": "review_plan",
+      "action": "补真实评论和售后体验",
+      "requires": [
+        "listing_signals",
+        "review_floor"
+      ],
+      "forbidden_when": [
+        "不刷评、不伪造评论"
+      ],
+      "stop_condition": "达到验证门槛",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-006",
+      "group": "CV",
+      "title": "A+ 缺失",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "field": "listing.a_plus",
+        "op": "falsy"
+      },
+      "action_type": "build_a_plus",
+      "action": "补 A+ 信息模块",
+      "requires": [
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不在政策未知时标 FINAL"
+      ],
+      "stop_condition": "官方政策快照通过",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-007",
+      "group": "CV",
+      "title": "视频缺失",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "field": "listing.video",
+        "op": "falsy"
+      },
+      "action_type": "add_video",
+      "action": "补产品演示视频",
+      "requires": [
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不用概念视频冒充实物"
+      ],
+      "stop_condition": "实拍视频完成",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-008",
+      "group": "CV",
+      "title": "主图信息不足",
+      "priority": "P3",
+      "scope": "global",
+      "condition": {
+        "field": "listing.main_image_score",
+        "op": "lt",
+        "value": 70
+      },
+      "action_type": "optimize_image",
+      "action": "做关键词对应的主图信息测试",
+      "requires": [
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不违反主图政策"
+      ],
+      "stop_condition": "AB 测试完成",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-009",
+      "group": "CV",
+      "title": "高 CVR 可扩量",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "field": "listing.cvr",
+        "op": "gte",
+        "value": "$baseline_cvr"
+      },
+      "action_type": "scale_campaign",
+      "action": "扩预算前先确认库存和利润",
+      "requires": [
+        "listing_signals",
+        "inventory_days",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "库存不足不扩量"
+      ],
+      "stop_condition": "ACoS/库存/退货任一恶化即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "CV-010",
+      "group": "CV",
+      "title": "高转化但出价过高",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "field": "keyword.cpc",
+        "op": "gt",
+        "value": "$max_cpc"
+      },
+      "action_type": "optimize_listing",
+      "action": "保持转化，降 CPC 或换长尾结构",
+      "requires": [
+        "keyword_snapshots",
+        "breakeven_acos"
+      ],
+      "forbidden_when": [
+        "不因高转化接受长期亏损"
+      ],
+      "stop_condition": "CPC 在盈亏线内",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-001",
+      "group": "LIFE",
+      "title": "新品无自然位",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "new"
+          },
+          {
+            "field": "keyword.current_rank",
+            "op": "missing"
+          }
+        ]
+      },
+      "action_type": "launch_exact",
+      "action": "用 Exact 长尾词获取初始曝光",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不先打泛大词"
+      ],
+      "stop_condition": "获得稳定点击和转化",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-002",
+      "group": "LIFE",
+      "title": "新品评论不足",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "new"
+          },
+          {
+            "field": "listing.review_count",
+            "op": "lt",
+            "value": 20
+          }
+        ]
+      },
+      "action_type": "review_plan",
+      "action": "先建立真实评论和售后体验",
+      "requires": [
+        "product_stage",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不以广告替代产品验证"
+      ],
+      "stop_condition": "达到首轮验证门槛",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-003",
+      "group": "LIFE",
+      "title": "成长期自然位上升",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "growth"
+          },
+          {
+            "field": "keyword.rank_change",
+            "op": "lt",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "increase_budget",
+      "action": "小步扩量承接自然位",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "库存不足不扩量"
+      ],
+      "stop_condition": "排名/ACoS/库存任一恶化即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-004",
+      "group": "LIFE",
+      "title": "成熟期 ACoS 高",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "mature"
+          },
+          {
+            "field": "blended_acos",
+            "op": "gt",
+            "value": "$target_acos"
+          }
+        ]
+      },
+      "action_type": "lower_bid",
+      "action": "优化利润结构，不盲目保排名",
+      "requires": [
+        "product_stage",
+        "target_acos"
+      ],
+      "forbidden_when": [
+        "不因保位长期亏损"
+      ],
+      "stop_condition": "经营贡献恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-005",
+      "group": "LIFE",
+      "title": "成熟期自然流量强",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "mature"
+          },
+          {
+            "field": "keyword.organic_share",
+            "op": "gte",
+            "value": 0.5
+          }
+        ]
+      },
+      "action_type": "optimize_profit",
+      "action": "把广告预算转向利润防守和关联流量",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不做无边界品牌扩张"
+      ],
+      "stop_condition": "利润率和自然位稳定",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-006",
+      "group": "LIFE",
+      "title": "成熟期广告依赖高",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "mature"
+          },
+          {
+            "field": "keyword.ad_share",
+            "op": "gt",
+            "value": 0.8
+          }
+        ]
+      },
+      "action_type": "optimize_listing",
+      "action": "补自然承接，降低广告依赖",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不一刀切停投"
+      ],
+      "stop_condition": "自然流量占比提升",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-007",
+      "group": "LIFE",
+      "title": "新品高花费无订单",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "new"
+          },
+          {
+            "field": "blended_acos",
+            "op": "gt",
+            "value": "$breakeven_acos"
+          }
+        ]
+      },
+      "action_type": "stop_campaign",
+      "action": "暂停亏损测试，先查需求/Listing",
+      "requires": [
+        "product_stage",
+        "breakeven_acos"
+      ],
+      "forbidden_when": [
+        "不把没转化当流量不够"
+      ],
+      "stop_condition": "找到转化瓶颈",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-008",
+      "group": "LIFE",
+      "title": "成长期排名下滑",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "growth"
+          },
+          {
+            "field": "keyword.rank_change",
+            "op": "gt",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "investigate_rank_drop",
+      "action": "查竞品/库存/价格/广告位",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不盲目加价"
+      ],
+      "stop_condition": "找到排名下降主因",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-009",
+      "group": "LIFE",
+      "title": "成熟期排名下滑",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "product_stage",
+            "op": "eq",
+            "value": "mature"
+          },
+          {
+            "field": "keyword.rank_change",
+            "op": "gt",
+            "value": 0
+          }
+        ]
+      },
+      "action_type": "raise_bid",
+      "action": "小步防守核心词，先看库存",
+      "requires": [
+        "product_stage",
+        "keyword_snapshots",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "库存不足不防守放量"
+      ],
+      "stop_condition": "核心词自然位稳定",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "LIFE-010",
+      "group": "LIFE",
+      "title": "阶段缺失",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "product_stage",
+        "op": "missing"
+      },
+      "action_type": "set_stage",
+      "action": "先确认新品/成长期/成熟期",
+      "requires": [
+        "product_stage"
+      ],
+      "forbidden_when": [
+        "不用同一阈值套所有阶段"
+      ],
+      "stop_condition": "阶段明确后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-001",
+      "group": "BIZ",
+      "title": "精铺单 SKU 预算过高",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpu"
+          },
+          {
+            "field": "daily_budget",
+            "op": "gt",
+            "value": 20
+          }
+        ]
+      },
+      "action_type": "decrease_budget",
+      "action": "按精铺 Profile 降预算",
+      "requires": [
+        "business_profile",
+        "daily_budget"
+      ],
+      "forbidden_when": [
+        "不把精品预算套精铺"
+      ],
+      "stop_condition": "预算进入精铺区间",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-002",
+      "group": "BIZ",
+      "title": "精铺测试周期过长",
+      "priority": "P1",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpu"
+          },
+          {
+            "field": "test_days",
+            "op": "gt",
+            "value": 14
+          }
+        ]
+      },
+      "action_type": "stop_campaign",
+      "action": "结束低效测试，换 SKU",
+      "requires": [
+        "business_profile",
+        "test_days"
+      ],
+      "forbidden_when": [
+        "不因沉没成本继续"
+      ],
+      "stop_condition": "测试结论形成",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-003",
+      "group": "BIZ",
+      "title": "精铺库存风险",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpu"
+          },
+          {
+            "field": "inventory_days",
+            "op": "lt",
+            "value": 14
+          }
+        ]
+      },
+      "action_type": "stop_campaign",
+      "action": "控制库存风险，停止扩量",
+      "requires": [
+        "business_profile",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "不清仓式加投"
+      ],
+      "stop_condition": "库存安全",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-004",
+      "group": "BIZ",
+      "title": "精铺低评论快速验证",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpu"
+          },
+          {
+            "field": "listing.review_count",
+            "op": "lt",
+            "value": 30
+          }
+        ]
+      },
+      "action_type": "review_plan",
+      "action": "先验证评论和退货，不重投品牌",
+      "requires": [
+        "business_profile",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不以低评论无限放量"
+      ],
+      "stop_condition": "达到精铺验证门槛",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-005",
+      "group": "BIZ",
+      "title": "精品利润边界内可放大",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpin"
+          },
+          {
+            "field": "blended_acos",
+            "op": "lt",
+            "value": "$breakeven_acos"
+          }
+        ]
+      },
+      "action_type": "scale_campaign",
+      "action": "在利润边界内小步放大",
+      "requires": [
+        "business_profile",
+        "breakeven_acos",
+        "inventory_days"
+      ],
+      "forbidden_when": [
+        "库存不足不放大"
+      ],
+      "stop_condition": "利润率/库存/排名任一恶化即停",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-006",
+      "group": "BIZ",
+      "title": "精品核心词自然位达标",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpin"
+          },
+          {
+            "field": "keyword.organic_share",
+            "op": "gte",
+            "value": 0.4
+          }
+        ]
+      },
+      "action_type": "hold",
+      "action": "保持广告防守，优先优化利润",
+      "requires": [
+        "business_profile",
+        "keyword_snapshots"
+      ],
+      "forbidden_when": [
+        "不盲目继续抢品"
+      ],
+      "stop_condition": "自然位和利润稳定",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-007",
+      "group": "BIZ",
+      "title": "精品广告依赖过高",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpin"
+          },
+          {
+            "field": "keyword.ad_share",
+            "op": "gt",
+            "value": 0.8
+          }
+        ]
+      },
+      "action_type": "optimize_listing",
+      "action": "补品牌/内容/自然承接",
+      "requires": [
+        "business_profile",
+        "keyword_snapshots",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不以高广告长期替代产品力"
+      ],
+      "stop_condition": "自然位与自然点击改善",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-008",
+      "group": "BIZ",
+      "title": "精品预算过小",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpin"
+          },
+          {
+            "field": "daily_budget",
+            "op": "lt",
+            "value": 30
+          }
+        ]
+      },
+      "action_type": "increase_budget",
+      "action": "在利润和库存允许下补足测试预算",
+      "requires": [
+        "business_profile",
+        "daily_budget",
+        "breakeven_acos"
+      ],
+      "forbidden_when": [
+        "不在转化未验证时加预算"
+      ],
+      "stop_condition": "进入精品最小测试预算",
+      "confidence": "medium",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-009",
+      "group": "BIZ",
+      "title": "精品评论资产不足",
+      "priority": "P2",
+      "scope": "global",
+      "condition": {
+        "all": [
+          {
+            "field": "business_profile",
+            "op": "eq",
+            "value": "jingpin"
+          },
+          {
+            "field": "listing.review_count",
+            "op": "lt",
+            "value": 50
+          }
+        ]
+      },
+      "action_type": "review_plan",
+      "action": "补真实评论、UGC、售后资产",
+      "requires": [
+        "business_profile",
+        "listing_signals"
+      ],
+      "forbidden_when": [
+        "不采用虚假评论"
+      ],
+      "stop_condition": "达到精品验证门槛",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    },
+    {
+      "rule_id": "BIZ-010",
+      "group": "BIZ",
+      "title": "商业 Profile 缺失",
+      "priority": "P0",
+      "scope": "global",
+      "condition": {
+        "field": "business_profile",
+        "op": "missing"
+      },
+      "action_type": "set_business_profile",
+      "action": "先定义精铺/精品经营模式",
+      "requires": [
+        "business_profile"
+      ],
+      "forbidden_when": [
+        "不把两套参数混用"
+      ],
+      "stop_condition": "Profile 明确后恢复",
+      "confidence": "high",
+      "evidence_level": "operator_heuristic"
+    }
+  ]
+}

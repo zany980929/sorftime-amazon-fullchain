@@ -1,0 +1,48 @@
+{
+  "asin": "B0HJ95JL6Z",
+  "source": "existing real Reddit+Quora research export",
+  "as_of": "2026-12-02",
+  "lead": {
+    "grade": "B",
+    "metrics": {
+      "total_expressions": 110,
+      "valid_expressions": 110,
+      "commercial_expressions": 0,
+      "commercial_content_pct": 0.0,
+      "independent_authors": 97,
+      "independent_root_discussions": 110,
+      "active_demand_authors": 8,
+      "strong_expressions": 15,
+      "medium_expressions": 12,
+      "max_root_post_contribution_pct": 0.91,
+      "platforms": [
+        "quora",
+        "reddit"
+      ],
+      "discussion_platforms": [
+        "quora",
+        "reddit"
+      ],
+      "non_discussion_platforms": [],
+      "platform_count": 2,
+      "cross_source_confirmed": true,
+      "unknown_author_pct": 9.09,
+      "time_window_30d": 0,
+      "time_window_90d": 11,
+      "time_window_180d": 59,
+      "time_window_360d": 109,
+      "earliest_published_at": "2025-12-05",
+      "latest_published_at": "2026-09-13"
+    },
+    "reasons": [
+      "audit_not_approved_for_A: cap at B until relevance/classification audit passes",
+      "thresholds_passed_after_downgrade"
+    ],
+    "downgrades": [
+      "double_audit_not_approved"
+    ],
+    "audit_status": "rule_based",
+    "cross_source_confirmed": true,
+    "decision_gate": "deep_amazon_and_1688"
+  }
+}

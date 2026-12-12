@@ -1,0 +1,44 @@
+{
+  "schema_version": "amz-credits-accounting-regression-v1",
+  "status": "PASS",
+  "scenarios": {
+    "known_error_consumed_4": {
+      "first_status": "FAILED",
+      "actual_credits": 4.0,
+      "daily_spend": 4.0,
+      "next_status": "BLOCKED_BUDGET",
+      "next_upstream_called": false
+    },
+    "timeout_cost_unknown": {
+      "first_status": "FAILED_COST_UNKNOWN",
+      "actual_credits": null,
+      "reserved_credits": 4.0,
+      "cost_status": "UNKNOWN",
+      "daily_spend": 4.0,
+      "next_status": "BLOCKED_BUDGET"
+    },
+    "known_failure_retry": {
+      "statuses": [
+        "FAILED",
+        "OK"
+      ],
+      "daily_spend": 5.0
+    },
+    "unknown_failure_retry": {
+      "statuses": [
+        "FAILED_COST_UNKNOWN",
+        "OK"
+      ],
+      "daily_spend": 5.0
+    },
+    "cross_day_reset": {
+      "day1_spend": 4.0,
+      "day2_spend": 0.0
+    },
+    "ledger_observability": {
+      "unknown_cost_rows": 1,
+      "latest_cost_status": "UNKNOWN",
+      "latest_charged_credits": 4.0
+    }
+  }
+}

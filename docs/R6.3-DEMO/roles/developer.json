@@ -1,0 +1,174 @@
+{
+  "product_context": {},
+  "product_opportunities": [
+    {
+      "opportunity_id": "O1",
+      "scenario": "女士通勤携带电脑和日常物",
+      "persona": [
+        {
+          "persona_id": "P1",
+          "name": "通勤女性",
+          "constraints": [
+            "携带16寸电脑",
+            "肩背",
+            "每天使用"
+          ],
+          "skill_level": "intermediate"
+        }
+      ],
+      "action_id": "A1",
+      "action_name": "把电脑和水杯放入包",
+      "friction_id": "F1",
+      "friction_type": "environmental",
+      "friction": "包内无隔层，电脑和水杯互相挤压",
+      "workaround": [
+        {
+          "workaround_id": "W1",
+          "description": "用内胆包和塑料袋分装",
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ]
+        }
+      ],
+      "product_hypothesis": "多隔层通勤托特",
+      "mechanism": "用独立电脑层和侧袋把物品分开",
+      "feature": "加宽肩带+电脑层+侧袋+底托",
+      "why_now": "同款评论和通勤用户都提到组织与肩带问题",
+      "risk": [
+        "需要样品验证"
+      ],
+      "amazon_keywords": [
+        "laptop tote bag for women",
+        "work tote bag with compartments"
+      ],
+      "competitor_asins": [],
+      "supplier_questions": [
+        "材料",
+        "尺寸",
+        "清洁"
+      ],
+      "patent_questions": [
+        "外观",
+        "结构"
+      ],
+      "sample_tests": [
+        "目标人物实测"
+      ],
+      "evidence_level": "observed",
+      "evidence_factor": 1.0,
+      "action_score": 83.0,
+      "opportunity_score": 83.0,
+      "decision": "SAMPLE",
+      "decision_reason": "需要完成 Amazon 需求、供应商、专利和样品验证",
+      "views": {
+        "seller": true,
+        "developer": true,
+        "product_manager": true
+      }
+    },
+    {
+      "opportunity_id": "O2",
+      "scenario": "女士通勤携带电脑和日常物",
+      "persona": [
+        {
+          "persona_id": "P1",
+          "name": "通勤女性",
+          "constraints": [
+            "携带16寸电脑",
+            "肩背",
+            "每天使用"
+          ],
+          "skill_level": "intermediate"
+        }
+      ],
+      "action_id": "A2",
+      "action_name": "肩背通勤",
+      "friction_id": "F2",
+      "friction_type": "physical",
+      "friction": "窄肩带勒肩，长时间携带不适",
+      "workaround": [
+        {
+          "workaround_id": "W2",
+          "description": "缩短携带时间或换手提",
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ]
+        }
+      ],
+      "product_hypothesis": "加宽减压肩带",
+      "mechanism": "把重量分散到更大面积",
+      "feature": "可调节宽肩带+回针加固",
+      "why_now": "用户重复抱怨肩带和承重",
+      "risk": [
+        "需要样品验证"
+      ],
+      "amazon_keywords": [
+        "wide strap tote bag",
+        "comfortable work tote"
+      ],
+      "competitor_asins": [],
+      "supplier_questions": [
+        "材料",
+        "尺寸",
+        "清洁"
+      ],
+      "patent_questions": [
+        "外观",
+        "结构"
+      ],
+      "sample_tests": [
+        "目标人物实测"
+      ],
+      "evidence_level": "observed",
+      "evidence_factor": 1.0,
+      "action_score": 83.0,
+      "opportunity_score": 83.0,
+      "decision": "SAMPLE",
+      "decision_reason": "需要完成 Amazon 需求、供应商、专利和样品验证",
+      "views": {
+        "seller": true,
+        "developer": true,
+        "product_manager": true
+      }
+    }
+  ],
+  "validation_queue": [
+    {
+      "opportunity_id": "O1",
+      "feature": "加宽肩带+电脑层+侧袋+底托",
+      "supplier_questions": [
+        "材料",
+        "尺寸",
+        "清洁"
+      ],
+      "patent_questions": [
+        "外观",
+        "结构"
+      ],
+      "sample_tests": [
+        "目标人物实测"
+      ],
+      "evidence_level": "observed"
+    },
+    {
+      "opportunity_id": "O2",
+      "feature": "可调节宽肩带+回针加固",
+      "supplier_questions": [
+        "材料",
+        "尺寸",
+        "清洁"
+      ],
+      "patent_questions": [
+        "外观",
+        "结构"
+      ],
+      "sample_tests": [
+        "目标人物实测"
+      ],
+      "evidence_level": "observed"
+    }
+  ],
+  "rule": "没有 observed 证据、样品和供应链确认，不进入大货"
+}

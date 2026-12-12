@@ -1,0 +1,7 @@
+search_term,expected_bucket
+free calendar app,negative_exact
+family calendar wall,negative_phrase
+family calendar wall for kitchen,negative_phrase
+digital calendar wall mount,exact_harvest
+smart calendar display,hero_scale
+calendar,left_alone

@@ -1,0 +1,179 @@
+{
+  "schema_version": "amz-supplier-quote-batch-v1",
+  "profile": "general",
+  "summary": {
+    "candidates": 3,
+    "qualified": 1,
+    "spec_not_qualified": 1,
+    "quote_incomplete": 1,
+    "price_comparable": 1
+  },
+  "candidates": [
+    {
+      "candidate_id": "745151081263",
+      "spec_status": "NOT_QUALIFIED",
+      "quote_status": "SPEC_NOT_QUALIFIED",
+      "price_comparable": false,
+      "qualified_for_profit_calc": false,
+      "quote": {
+        "price": 25.0,
+        "currency": "CNY",
+        "moq": 1,
+        "price_valid_until": "",
+        "tier": ""
+      },
+      "spec": {
+        "qualified_for_profit_calc": false,
+        "checks": [
+          {
+            "field": "dimensions_cm",
+            "status": "FAIL",
+            "target": "34.8x20.4x20.19",
+            "candidate": "27.5x25.5x27.5",
+            "note": null
+          },
+          {
+            "field": "pack_count",
+            "status": "PASS",
+            "target": 1,
+            "candidate": 1,
+            "note": null
+          },
+          {
+            "field": "material",
+            "status": "PASS",
+            "target": "ABS",
+            "candidate": "ABS",
+            "note": null
+          },
+          {
+            "field": "package_type",
+            "status": "PASS",
+            "target": "color_box",
+            "candidate": "color_box",
+            "note": null
+          }
+        ],
+        "blocking_count": 1,
+        "conclusion": "NOT_QUALIFIED",
+        "note": "A qualified result still requires sample inspection, packaging confirmation and supplier diligence."
+      },
+      "supplier_questions": [
+        "请确认尺寸：长×宽×高各是多少 cm？现报尺寸与目标不一致。"
+      ],
+      "note": "报价低价不等于可进入利润模型；规格、报价、MOQ 和文件必须同时闭合。"
+    },
+    {
+      "candidate_id": "QUOTE-OK-EXAMPLE",
+      "spec_status": "QUALIFIED",
+      "quote_status": "COMPLETE",
+      "price_comparable": true,
+      "qualified_for_profit_calc": true,
+      "quote": {
+        "price": 38.0,
+        "currency": "CNY",
+        "moq": 1,
+        "price_valid_until": "",
+        "tier": ""
+      },
+      "spec": {
+        "qualified_for_profit_calc": true,
+        "checks": [
+          {
+            "field": "dimensions_cm",
+            "status": "PASS",
+            "target": "34.8x20.4x20.19",
+            "candidate": "34.8x20.4x20.19",
+            "note": null
+          },
+          {
+            "field": "pack_count",
+            "status": "PASS",
+            "target": 1,
+            "candidate": 1,
+            "note": null
+          },
+          {
+            "field": "material",
+            "status": "PASS",
+            "target": "ABS",
+            "candidate": "ABS",
+            "note": null
+          },
+          {
+            "field": "package_type",
+            "status": "PASS",
+            "target": "color_box",
+            "candidate": "color_box",
+            "note": null
+          }
+        ],
+        "blocking_count": 0,
+        "conclusion": "QUALIFIED",
+        "note": "A qualified result still requires sample inspection, packaging confirmation and supplier diligence."
+      },
+      "supplier_questions": [],
+      "note": "报价低价不等于可进入利润模型；规格、报价、MOQ 和文件必须同时闭合。",
+      "price_rank": 1
+    },
+    {
+      "candidate_id": "QUOTE-INCOMPLETE-EXAMPLE",
+      "spec_status": "QUALIFIED",
+      "quote_status": "QUOTE_INCOMPLETE",
+      "price_comparable": false,
+      "qualified_for_profit_calc": false,
+      "quote": {
+        "price": null,
+        "currency": "",
+        "moq": 1,
+        "price_valid_until": "",
+        "tier": ""
+      },
+      "spec": {
+        "qualified_for_profit_calc": true,
+        "checks": [
+          {
+            "field": "dimensions_cm",
+            "status": "PASS",
+            "target": "34.8x20.4x20.19",
+            "candidate": "34.8x20.4x20.19",
+            "note": null
+          },
+          {
+            "field": "pack_count",
+            "status": "PASS",
+            "target": 1,
+            "candidate": 1,
+            "note": null
+          },
+          {
+            "field": "material",
+            "status": "PASS",
+            "target": "ABS",
+            "candidate": "ABS",
+            "note": null
+          },
+          {
+            "field": "package_type",
+            "status": "PASS",
+            "target": "color_box",
+            "candidate": "color_box",
+            "note": null
+          }
+        ],
+        "blocking_count": 0,
+        "conclusion": "QUALIFIED",
+        "note": "A qualified result still requires sample inspection, packaging confirmation and supplier diligence."
+      },
+      "supplier_questions": [
+        "请提供含税单价、币种、MOQ 和报价有效期。",
+        "请注明报价币种（CNY/USD）及是否含税。"
+      ],
+      "note": "报价低价不等于可进入利润模型；规格、报价、MOQ 和文件必须同时闭合。"
+    }
+  ],
+  "ranked_qualified": [
+    "QUOTE-OK-EXAMPLE"
+  ],
+  "hard_gate": "只有 qualified_for_profit_calc=true 的候选才允许进入利润测算和 Go/No-Go 成本。"
+}

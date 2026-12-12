@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amazon 全链路 Skill · R6.5.1 Credits Hotfix</title>
+<style>
+:root{--ink:#172033;--muted:#64748b;--line:#dbe4f0;--blue:#2563eb;--green:#16a34a;--amber:#d97706;--red:#dc2626;--card:#fff}*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#edf7ff 0,#f7f9fc 360px);font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}.wrap{max-width:1180px;margin:0 auto;padding:34px 20px 64px}.hero{display:grid;grid-template-columns:1fr 220px;gap:28px;align-items:center;background:#13233a;color:#fff;border-radius:22px;padding:34px;box-shadow:0 20px 60px rgba(19,35,58,.2)}.eyebrow{font-size:12px;letter-spacing:.15em;color:#93c5fd;font-weight:800}.hero h1{font-size:35px;line-height:1.25;margin:8px 0 10px}.hero p{margin:0;color:#cbd5e1;max-width:760px}.score{width:184px;height:184px;border-radius:50%;background:conic-gradient(#4ade80 0 93%,#334155 93%);display:grid;place-items:center;position:relative;margin:auto}.score:after{content:"";position:absolute;inset:15px;background:#13233a;border-radius:50%}.score div{position:relative;z-index:2;text-align:center}.score b{font-size:48px;display:block;line-height:1}.score span{font-size:12px;color:#cbd5e1}.section{margin-top:26px}.section h2{font-size:22px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi,.card,.tablebox{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 7px 24px rgba(15,23,42,.05)}.kpi{padding:18px}.kpi b{font-size:28px;display:block}.kpi span{font-size:13px;color:var(--muted)}.two{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.card{padding:20px}.card h3{margin:0 0 10px}.badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}.pass{background:#dcfce7;color:#166534}.warn{background:#fef3c7;color:#92400e}.fail{background:#fee2e2;color:#991b1b}.muted{color:var(--muted)}.tablebox{overflow:hidden}.tablebox table{width:100%;border-collapse:collapse}.th,.td{padding:12px 14px;border-bottom:1px solid #edf1f6;text-align:left;vertical-align:top}.th{background:#eef4ff;font-size:13px;color:#334155}.bar{height:9px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#22c55e)}.list{padding-left:18px;margin:0}.list li{margin:7px 0}.links{display:flex;flex-wrap:wrap;gap:10px}.links a{color:#1d4ed8;text-decoration:none;background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 12px;font-weight:650}.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;border-radius:6px;padding:1px 5px}.foot{margin-top:26px;font-size:13px;color:var(--muted)}@media(max-width:850px){.hero,.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:28px}}@media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{padding:16px 12px 42px}.hero{padding:24px}}
+</style></head>
+<body><div class="wrap">
+<section class="hero"><div><div class="eyebrow">Sorftime zany · R6.5.1 Credits Accounting Hotfix</div><h1>失败请求也计费<br>未知费用不再按 0 处理</h1><p>本轮只修复 Credits 账本核心问题：错误响应实际扣费、超时费用未知、失败重试计费、跨进程并发和跨日预算重置。</p></div><div class="score"><div><b>93</b><span>内部自评 / 100</span></div></div></section>
+
+<section class="section"><div class="grid">
+<div class="kpi"><b>305</b><span>离线测试通过</span></div>
+<div class="kpi"><b>18/18</b><span>随包样例通过</span></div>
+<div class="kpi"><b>4 → 4</b><span>失败请求实际扣费入账</span></div>
+<div class="kpi"><b>UNKNOWN</b><span>超时费用保留预算占用</span></div>
+</div></section>
+
+<section class="section two">
+<div class="tablebox"><table>
+<tr><th class="th">反向测试</th><th class="th">R6.5.1 结果</th><th class="th">预算影响</th></tr>
+<tr><td class="td"><span class="code">Code=1, RequestConsumed=4</span></td><td class="td"><span class="badge warn">FAILED</span>，actual_credits=4，charged_credits=4</td><td class="td">后续 2 Credits 请求 <span class="badge fail">BLOCKED_BUDGET</span></td></tr>
+<tr><td class="td">超时，无法确认费用</td><td class="td"><span class="badge warn">FAILED_COST_UNKNOWN</span>，actual=null，reserved=估算值</td><td class="td">估算费用继续占用日预算</td></tr>
+<tr><td class="td">失败 4 + 重试成功 1</td><td class="td">两次请求分别入账</td><td class="td">日累计 = 5 Credits</td></tr>
+<tr><td class="td">超时保留 3 + 重试成功 2</td><td class="td">未知占用 3 + 实际 2</td><td class="td">日累计 = 5 Credits</td></tr>
+<tr><td class="td">跨进程并发相同请求</td><td class="td"><span class="badge pass">OK + CACHED</span></td><td class="td">上游只执行 1 次</td></tr>
+<tr><td class="td">跨 UTC 日期</td><td class="td">day1=4，day2=0</td><td class="td">新一天预算正确重置</td></tr>
+</table></div>
+<div class="card"><h3>评分拆解</h3>
+<div>全链路覆盖 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+<div style="margin-top:12px">数据真实性 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+<div style="margin-top:12px">动态路由 <b>18/20</b><div class="bar"><i style="width:90%"></i></div></div>
+<div style="margin-top:12px">广告系统 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+<div style="margin-top:12px">供应链利润 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+<div style="margin-top:12px">工程交付 <b>9/10</b><div class="bar"><i style="width:90%"></i></div></div>
+<p class="muted">上一轮外部评分 91；内部按修复后的工程状态恢复至 93，但不替代外部复测。</p></div>
+</section>
+
+<section class="section two">
+<div class="card"><h2 style="margin-top:0">账本语义</h2><ul class="list">
+<li><b>estimated_credits：</b>调用前预算预留。</li>
+<li><b>actual_credits：</b>上游明确返回的 <span class="code">RequestConsumed</span>。</li>
+<li><b>charged_credits：</b>当前计入预算的金额；未知费用时保留估算值。</li>
+<li><b>cost_status：</b><span class="code">KNOWN / UNKNOWN / RESERVED</span>。</li>
+<li><b>FAILED_COST_UNKNOWN：</b>请求失败不等于免费；待扣点明细对账后人工核销。</li>
+</ul></div>
+<div class="card"><h3>仍未完成</h3><ul class="list">
+<li>未知费用需要 Sorftime 扣点明细人工对账。</li>
+<li>没有真实付费 MCP 小流量压力测试。</li>
+<li>没有真实 Seller Central STR。</li>
+<li>真实专利详情仍全部 server_error。</li>
+<li>279 个类目槽位未全量实跑。</li>
+</ul></div>
+</section>
+
+<section class="section card"><h2 style="margin-top:0">验收文件</h2><div class="links">
+<a href="R6.5.1-VERIFICATION/summary.json">验证摘要</a>
+<a href="R6.5.1-VERIFICATION/credits-accounting.json">Credits 反向测试</a>
+<a href="R6.5-VERIFICATION/governor-stress.json">治理压力模拟</a>
+<a href="R6.5-REPLAY/pet-feeder-b0dcfw2lqt/replay-result.json">真实证据回放</a>
+</div></section>
+<p class="foot">FAILED 是请求状态，UNKNOWN 是费用状态；两者分开记录。OFFLINE PASS 不等于商业 GO。</p>
+<p class="foot">Sorftime zany——19123091350 · https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy</p>
+</div></body></html>

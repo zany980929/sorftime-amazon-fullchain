@@ -1,0 +1,122 @@
+{
+  "schema_version": "quick-validate-v1",
+  "skills": [
+    {
+      "skill": "sorftime-data-cli",
+      "path": "skills/00-Sorftime数据层/sorftime-data-cli",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "sorftime-seller-agent",
+      "path": "skills/00-Sorftime数据层/sorftime-seller-agent",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-fullchain-jtbd",
+      "path": "skills/01-总编排/amz-fullchain-jtbd",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-market-analysis",
+      "path": "skills/02-市场分析/amz-market-analysis",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-selection",
+      "path": "skills/03-选品/amz-selection",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-profit-calc",
+      "path": "skills/04-供应链与利润/amz-profit-calc",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-supply-chain",
+      "path": "skills/04-供应链与利润/amz-supply-chain",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-cpc-keywords",
+      "path": "skills/05-关键词/amz-cpc-keywords",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-listing-creator",
+      "path": "skills/06-Listing/amz-listing-creator",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-image-creator",
+      "path": "skills/07-图片与A+/amz-image-creator",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "ecommerce-visual-copywriting",
+      "path": "skills/07-图片与A+/ecommerce-visual-copywriting",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "product-shots-detail-page",
+      "path": "skills/07-图片与A+/product-shots-detail-page",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "product-shots-image-gen",
+      "path": "skills/07-图片与A+/product-shots-image-gen",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "product-shots-main-image",
+      "path": "skills/07-图片与A+/product-shots-main-image",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-ad-planning",
+      "path": "skills/08-广告/amz-ad-planning",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-competitor-monitor",
+      "path": "skills/09-VOC与竞品/amz-competitor-monitor",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-offplatform-demand-radar",
+      "path": "skills/09-VOC与竞品/amz-offplatform-demand-radar",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "amz-voc-analysis",
+      "path": "skills/09-VOC与竞品/amz-voc-analysis",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "skill": "sorftime-patent-risk",
+      "path": "skills/10-专利风控/sorftime-patent-risk",
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "passed": 19,
+  "failed": 0,
+  "total": 19
+}

@@ -1,0 +1,11 @@
+{
+  "asin": "B0HNF4LWW3",
+  "marketplace": "US",
+  "listing_status": "ACTIVE",
+  "buybox_status": "WON",
+  "in_stock": true,
+  "search_visible": true,
+  "catalog_identity_status": "MATCH",
+  "account_health": {"policy_warnings": 0},
+  "data_sources": ["amazon_frontend", "seller_central_optional"]
+}

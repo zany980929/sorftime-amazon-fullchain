@@ -1,0 +1,109 @@
+{
+  "asin": "B0HJ95JL6Z",
+  "source": "real Reddit + Quora research export",
+  "source_health": {
+    "overall": "DEGRADED",
+    "checked_at": "2026-12-02T09:21:14.800843+00:00",
+    "inputs": [
+      {
+        "path": "/Users/zhanqiuju/Documents/ChatGPT/跨境skill/outputs/B0HJ95JL6Z-fullchain-20261129/data/social/reddit_search.json",
+        "exists": true,
+        "status": "DEGRADED",
+        "rows": 100,
+        "verifiable_rows": 2,
+        "verifiable_ratio": 0.02,
+        "rows_with_url": 2,
+        "search_result_only": false,
+        "platforms": [
+          "reddit"
+        ]
+      },
+      {
+        "path": "/Users/zhanqiuju/Documents/ChatGPT/跨境skill/outputs/B0HJ95JL6Z-fullchain-20261129/data/social/quora_search.json",
+        "exists": true,
+        "status": "DEGRADED",
+        "rows": 10,
+        "verifiable_rows": 0,
+        "verifiable_ratio": 0.0,
+        "rows_with_url": 10,
+        "search_result_only": false,
+        "platforms": [
+          "quora"
+        ],
+        "limitation": "dataset_has_rows_but_not_enough_verifiable_author_url_evidence"
+      }
+    ],
+    "channels": {
+      "sorftime_cli": true,
+      "brave_api_key": false,
+      "scrapecreators_api_key": false,
+      "last30days_cli": false,
+      "video_platforms": "link_or_export_only",
+      "network_checked": false
+    },
+    "reasons": [
+      "insufficient_verifiable_source_ratio"
+    ]
+  },
+  "lead": {
+    "grade": "C",
+    "metrics": {
+      "total_expressions": 110,
+      "valid_expressions": 110,
+      "commercial_expressions": 0,
+      "commercial_content_pct": 0.0,
+      "independent_authors": 97,
+      "independent_root_discussions": 110,
+      "active_demand_authors": 8,
+      "strong_expressions": 15,
+      "medium_expressions": 12,
+      "max_root_post_contribution_pct": 0.91,
+      "platforms": [
+        "quora",
+        "reddit"
+      ],
+      "discussion_platforms": [
+        "reddit"
+      ],
+      "non_discussion_platforms": [],
+      "platform_count": 2,
+      "cross_source_confirmed": false,
+      "unknown_author_pct": 9.09,
+      "time_window_30d": 0,
+      "time_window_90d": 11,
+      "time_window_180d": 59,
+      "time_window_360d": 109,
+      "earliest_published_at": "2025-12-05",
+      "latest_published_at": "2026-09-13",
+      "signal_type_counts": {
+        "other": 60,
+        "complaint": 24,
+        "alternative": 15,
+        "workaround": 7,
+        "buying_intent": 3,
+        "question": 1
+      },
+      "evidence_integrity": {
+        "missing_url_pct": 89.09,
+        "missing_author_pct": 9.09,
+        "missing_root_pct": 89.09,
+        "missing_published_at_pct": 0.0,
+        "unverifiable_pct": 0.0
+      }
+    },
+    "reasons": [
+      "audit_not_approved_for_A: cap at B until relevance/classification audit passes",
+      "source_url_integrity_insufficient",
+      "root_discussion_integrity_insufficient",
+      "thresholds_passed_after_downgrade"
+    ],
+    "downgrades": [
+      "double_audit_not_approved",
+      "source_url_integrity_insufficient",
+      "root_discussion_integrity_insufficient"
+    ],
+    "audit_status": "rule_based",
+    "cross_source_confirmed": false,
+    "decision_gate": "observe_and_sample"
+  }
+}

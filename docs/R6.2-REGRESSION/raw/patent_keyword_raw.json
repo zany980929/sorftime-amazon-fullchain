@@ -1,0 +1,20 @@
+{
+  "tool": "patent_search_from_keyword",
+  "params": {
+    "keyword": "magnetic tiles toy",
+    "country": [
+      "US"
+    ],
+    "patent_type": [
+      4
+    ],
+    "legal_status": [
+      2,
+      3
+    ],
+    "page_index": 1
+  },
+  "returncode": 0,
+  "stdout": "{\"data\": \"No data available.\", \"format\": \"raw_text\", \"hint\": \"Response is non-JSON text. Parsed as raw.\"}\n",
+  "stderr": ""
+}

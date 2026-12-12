@@ -1,0 +1,44 @@
+{
+  "overall": "DEGRADED",
+  "checked_at": "2026-12-02T09:21:14.800843+00:00",
+  "inputs": [
+    {
+      "path": "/Users/zhanqiuju/Documents/ChatGPT/跨境skill/outputs/B0HJ95JL6Z-fullchain-20261129/data/social/reddit_search.json",
+      "exists": true,
+      "status": "DEGRADED",
+      "rows": 100,
+      "verifiable_rows": 2,
+      "verifiable_ratio": 0.02,
+      "rows_with_url": 2,
+      "search_result_only": false,
+      "platforms": [
+        "reddit"
+      ]
+    },
+    {
+      "path": "/Users/zhanqiuju/Documents/ChatGPT/跨境skill/outputs/B0HJ95JL6Z-fullchain-20261129/data/social/quora_search.json",
+      "exists": true,
+      "status": "DEGRADED",
+      "rows": 10,
+      "verifiable_rows": 0,
+      "verifiable_ratio": 0.0,
+      "rows_with_url": 10,
+      "search_result_only": false,
+      "platforms": [
+        "quora"
+      ],
+      "limitation": "dataset_has_rows_but_not_enough_verifiable_author_url_evidence"
+    }
+  ],
+  "channels": {
+    "sorftime_cli": true,
+    "brave_api_key": false,
+    "scrapecreators_api_key": false,
+    "last30days_cli": false,
+    "video_platforms": "link_or_export_only",
+    "network_checked": false
+  },
+  "reasons": [
+    "insufficient_verifiable_source_ratio"
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": "amz-ad-decision-v1",
+  "status": "DEGRADED",
+  "execution_mode": "RECOMMEND_ONLY",
+  "context": {
+    "business_profile": "jingpin",
+    "product_stage": "growth",
+    "target_acos": 0.25,
+    "breakeven_acos": 0.35,
+    "data_age_days": 0,
+    "search_term_row_count": 2,
+    "keyword_count": 1
+  },
+  "actions": [
+    {
+      "rule_id": "CONFLICT-BID",
+      "group": "CONFLICT",
+      "title": "bid 动作冲突",
+      "priority": "P1",
+      "action_type": "hold",
+      "action": "暂停该域动作，人工复盘",
+      "reason": "同一域出现互斥动作：lower_bid, raise_bid",
+      "requires": [
+        "人工复核"
+      ],
+      "stop_condition": "冲突解除后重新评估",
+      "scope": "global",
+      "keyword": null,
+      "conflict_actions": [
+        "STR-004",
+        "BID-001",
+        "BID-002"
+      ]
+    },
+    {
+      "rule_id": "DQ-005",
+      "group": "DQ",
+      "title": "Search Term 行数过少",
+      "priority": "P1",
+      "action_type": "collect_data",
+      "action": "扩大 STR 样本或延长统计周期",
+      "reason": "Search Term 行数过少",
+      "requires": [
+        "search_term_rows"
+      ],
+      "stop_condition": "至少 10 行或累积足够点击",
+      "scope": "global",
+      "keyword": null
+    },
+    {
+      "rule_id": "BIZ-008",
+      "group": "BIZ",
+      "title": "精品预算过小",
+      "priority": "P2",
+      "action_type": "increase_budget",
+      "action": "在利润和库存允许下补足测试预算",
+      "reason": "精品预算过小",
+      "requires": [
+        "business_profile",
+        "daily_budget",
+        "breakeven_acos"
+      ],
+      "stop_condition": "进入精品最小测试预算",
+      "scope": "global",
+      "keyword": null
+    },
+    {
+      "rule_id": "RANK-001",
+      "group": "RANK",
+      "title": "自然位下降",
+      "priority": "P2",
+      "action_type": "investigate_rank_drop",
+      "action": "检查广告位、竞品、价格和库存",
+      "reason": "自然位下降",
+      "requires": [
+        "keyword_snapshots"
+      ],
+      "stop_condition": "找到排名下降主因",
+      "scope": "keyword",
+      "keyword": "tote bag for women"
+    },
+    {
+      "rule_id": "CV-006",
+      "group": "CV",
+      "title": "A+ 缺失",
+      "priority": "P3",
+      "action_type": "build_a_plus",
+      "action": "补 A+ 信息模块",
+      "reason": "A+ 缺失",
+      "requires": [
+        "listing_signals"
+      ],
+      "stop_condition": "官方政策快照通过",
+      "scope": "global",
+      "keyword": null
+    },
+    {
+      "rule_id": "CV-007",
+      "group": "CV",
+      "title": "视频缺失",
+      "priority": "P3",
+      "action_type": "add_video",
+      "action": "补产品演示视频",
+      "reason": "视频缺失",
+      "requires": [
+        "listing_signals"
+      ],
+      "stop_condition": "实拍视频完成",
+      "scope": "global",
+      "keyword": null
+    }
+  ],
+  "rules_triggered": 6,
+  "rules_skipped": 82,
+  "guardrails": [
+    "没有 Search Term Report 和自然位时间序列时不得自动调竞价",
+    "P0 风险优先，任何动作不得造成断货/合规/账号风险",
+    "同一域冲突输出 HOLD，不自动执行",
+    "精铺/精品共用规则，阈值由 business_profile 决定"
+  ],
+  "role_views": {
+    "seller": {
+      "action_queue": [
+        {
+          "rule_id": "CONFLICT-BID",
+          "group": "CONFLICT",
+          "title": "bid 动作冲突",
+          "priority": "P1",
+          "action_type": "hold",
+          "action": "暂停该域动作，人工复盘",
+          "reason": "同一域出现互斥动作：lower_bid, raise_bid",
+          "requires": [
+            "人工复核"
+          ],
+          "stop_condition": "冲突解除后重新评估",
+          "scope": "global",
+          "keyword": null,
+          "conflict_actions": [
+            "STR-004",
+            "BID-001",
+            "BID-002"
+          ]
+        },
+        {
+          "rule_id": "BIZ-008",
+          "group": "BIZ",
+          "title": "精品预算过小",
+          "priority": "P2",
+          "action_type": "increase_budget",
+          "action": "在利润和库存允许下补足测试预算",
+          "reason": "精品预算过小",
+          "requires": [
+            "business_profile",
+            "daily_budget",
+            "breakeven_acos"
+          ],
+          "stop_condition": "进入精品最小测试预算",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "RANK-001",
+          "group": "RANK",
+          "title": "自然位下降",
+          "priority": "P2",
+          "action_type": "investigate_rank_drop",
+          "action": "检查广告位、竞品、价格和库存",
+          "reason": "自然位下降",
+          "requires": [
+            "keyword_snapshots"
+          ],
+          "stop_condition": "找到排名下降主因",
+          "scope": "keyword",
+          "keyword": "tote bag for women"
+        },
+        {
+          "rule_id": "CV-006",
+          "group": "CV",
+          "title": "A+ 缺失",
+          "priority": "P3",
+          "action_type": "build_a_plus",
+          "action": "补 A+ 信息模块",
+          "reason": "A+ 缺失",
+          "requires": [
+            "listing_signals"
+          ],
+          "stop_condition": "官方政策快照通过",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "CV-007",
+          "group": "CV",
+          "title": "视频缺失",
+          "priority": "P3",
+          "action_type": "add_video",
+          "action": "补产品演示视频",
+          "reason": "视频缺失",
+          "requires": [
+            "listing_signals"
+          ],
+          "stop_condition": "实拍视频完成",
+          "scope": "global",
+          "keyword": null
+        }
+      ],
+      "focus": "本周预算/竞价/否词/Listing 动作"
+    },
+    "developer": {
+      "validation_tasks": [
+        {
+          "rule_id": "BIZ-008",
+          "group": "BIZ",
+          "title": "精品预算过小",
+          "priority": "P2",
+          "action_type": "increase_budget",
+          "action": "在利润和库存允许下补足测试预算",
+          "reason": "精品预算过小",
+          "requires": [
+            "business_profile",
+            "daily_budget",
+            "breakeven_acos"
+          ],
+          "stop_condition": "进入精品最小测试预算",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "CV-006",
+          "group": "CV",
+          "title": "A+ 缺失",
+          "priority": "P3",
+          "action_type": "build_a_plus",
+          "action": "补 A+ 信息模块",
+          "reason": "A+ 缺失",
+          "requires": [
+            "listing_signals"
+          ],
+          "stop_condition": "官方政策快照通过",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "CV-007",
+          "group": "CV",
+          "title": "视频缺失",
+          "priority": "P3",
+          "action_type": "add_video",
+          "action": "补产品演示视频",
+          "reason": "视频缺失",
+          "requires": [
+            "listing_signals"
+          ],
+          "stop_condition": "实拍视频完成",
+          "scope": "global",
+          "keyword": null
+        }
+      ],
+      "focus": "动作缺口、Listing/产品验证、样品测试"
+    },
+    "product_manager": {
+      "decision_actions": [
+        {
+          "rule_id": "CONFLICT-BID",
+          "group": "CONFLICT",
+          "title": "bid 动作冲突",
+          "priority": "P1",
+          "action_type": "hold",
+          "action": "暂停该域动作，人工复盘",
+          "reason": "同一域出现互斥动作：lower_bid, raise_bid",
+          "requires": [
+            "人工复核"
+          ],
+          "stop_condition": "冲突解除后重新评估",
+          "scope": "global",
+          "keyword": null,
+          "conflict_actions": [
+            "STR-004",
+            "BID-001",
+            "BID-002"
+          ]
+        },
+        {
+          "rule_id": "DQ-005",
+          "group": "DQ",
+          "title": "Search Term 行数过少",
+          "priority": "P1",
+          "action_type": "collect_data",
+          "action": "扩大 STR 样本或延长统计周期",
+          "reason": "Search Term 行数过少",
+          "requires": [
+            "search_term_rows"
+          ],
+          "stop_condition": "至少 10 行或累积足够点击",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "BIZ-008",
+          "group": "BIZ",
+          "title": "精品预算过小",
+          "priority": "P2",
+          "action_type": "increase_budget",
+          "action": "在利润和库存允许下补足测试预算",
+          "reason": "精品预算过小",
+          "requires": [
+            "business_profile",
+            "daily_budget",
+            "breakeven_acos"
+          ],
+          "stop_condition": "进入精品最小测试预算",
+          "scope": "global",
+          "keyword": null
+        },
+        {
+          "rule_id": "RANK-001",
+          "group": "RANK",
+          "title": "自然位下降",
+          "priority": "P2",
+          "action_type": "investigate_rank_drop",
+          "action": "检查广告位、竞品、价格和库存",
+          "reason": "自然位下降",
+          "requires": [
+            "keyword_snapshots"
+          ],
+          "stop_condition": "找到排名下降主因",
+          "scope": "keyword",
+          "keyword": "tote bag for women"
+        }
+      ],
+      "focus": "机会优先级、风险、Go/No-Go"
+    }
+  }
+}

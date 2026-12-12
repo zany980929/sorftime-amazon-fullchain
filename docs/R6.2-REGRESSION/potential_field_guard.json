@@ -1,0 +1,60 @@
+{
+  "tool": "potential_product",
+  "keyword": "magnetic tiles",
+  "item_count": 20,
+  "indexed_count": 0,
+  "expected_guard": "DATA_UNAVAILABLE",
+  "guard_prefix": "potential_product response has no potential_index/potential_score fields",
+  "items": [
+    {
+      "asin": "B0BFBVHT4R",
+      "title": "Brick Loot Titanic Model Kit Building Toys, Iceberg LED Shelf Decor 319Pc",
+      "potential_index": null
+    },
+    {
+      "asin": "B0BNLNJLY4",
+      "title": "Playbees Fort Building Kit, 140 Piece Indoor Play Set for Kids Ages 4-12",
+      "potential_index": null
+    },
+    {
+      "asin": "B0BW8SQCV1",
+      "title": "City Fire Station Building Blocks Set with Fire Truck , Fire Rescue Helicopter,Drone & Fire Engine Toys,Fire Command Center Playset, Firefighters Roleplay Toy Gifts for Kids Boys Girls Ages 6+(744PCS)",
+      "potential_index": null
+    },
+    {
+      "asin": "B09N7GSYP2",
+      "title": "Dilabnba Fidget Toy Hematite Stone Magnet Ferrite Putty Eggs for Adults, Magnetic Fridge Magnets Oval Rocks for Refrigerator, Home, Office, Gadget, Desk Toy Decoration (24PCS)",
+      "potential_index": null
+    },
+    {
+      "asin": "B09HQH1C14",
+      "title": "Geniteen Building Blocks Set, London Tower Bridge Model Micro Mini Blocks, 3800 PCS Architecture Model Kits",
+      "potential_index": null
+    },
+    {
+      "asin": "B0C65MPCVF",
+      "title": "KAZI Anglerfish Building Blocks Set,227 Pcs Deep Sea STEM Toy for Kids 8-12",
+      "potential_index": null
+    },
+    {
+      "asin": "B0BJ8NVDM2",
+      "title": "CINGCINQ Magnetic Poker Push Card, Metal Fidget Slider, Silent Stress Relief Toy for Men, Anxiety Relief, Cool Office Gift for Dad Teens",
+      "potential_index": null
+    },
+    {
+      "asin": "B09NZG4TY4",
+      "title": "MEGA The Witcher Building Toys Set, Geralt’s Griffin Hunt with 1170 Pieces, 1 Micro Action Figure and Accessories, Adult Collectible",
+      "potential_index": null
+    },
+    {
+      "asin": "B0CJFHSRY7",
+      "title": "Demon Sword Toy Building Set, 788 Pcs Toy Building Set Toy Compatible with Lego Anime, Katana Building Set, Gift for Anime Fans",
+      "potential_index": null
+    },
+    {
+      "asin": "B0CPSRRJLH",
+      "title": "Owl Flower Bouquet Building Set Plants Friend Set Adults Bonsai Tree Party Favors for Kids Animal Building Blocks Set Valentine’s Birthday Gift for Girlfriend Boys Girls Age 6-12+(Owl Garden)",
+      "potential_index": null
+    }
+  ]
+}

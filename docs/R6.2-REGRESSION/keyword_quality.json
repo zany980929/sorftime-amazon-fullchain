@@ -1,0 +1,126 @@
+{
+  "profile": "toys",
+  "effective_profile": "toys",
+  "profile_configured": true,
+  "counts": {
+    "核心词": 5,
+    "长尾词": 13,
+    "场景词": 2
+  },
+  "missing": {
+    "核心词": 195,
+    "长尾词": 187,
+    "场景词": 198,
+    "痛点词": 200
+  },
+  "status": "DEGRADED",
+  "warnings": [
+    "核心词 词数不足：5/200",
+    "长尾词 词数不足：13/200",
+    "场景词 词数不足：2/200",
+    "痛点词 词数不足：0/200"
+  ],
+  "rows": [
+    {
+      "keyword": "magnetic tiles",
+      "category": "核心词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnatiles",
+      "category": "核心词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnet tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "picasso magnetic tiles",
+      "category": "核心词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magna tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "picasso tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetic tile",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magentic tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnet tile",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetic tiles for kids",
+      "category": "场景词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetic building tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "kids magnetic tiles",
+      "category": "核心词",
+      "search_volume": null
+    },
+    {
+      "keyword": "￼magnet tiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magna tile",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetic-tiles",
+      "category": "核心词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnitiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetic building tiles for kids",
+      "category": "场景词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnetiles",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnatile",
+      "category": "长尾词",
+      "search_volume": null
+    },
+    {
+      "keyword": "magnet tikes",
+      "category": "长尾词",
+      "search_volume": null
+    }
+  ],
+  "duplicates_removed": 0
+}

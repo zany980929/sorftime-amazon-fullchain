@@ -1,0 +1,782 @@
+{
+  "schema_version": "amz-action-pack-v1",
+  "category": "personal_care",
+  "label": "个人护理/美甲/出行",
+  "target_personas": [
+    "长美甲女性",
+    "手部力量弱",
+    "敏感肌",
+    "旅行者",
+    "新手化妆者"
+  ],
+  "objects": [
+    "易拉罐",
+    "瓶盖",
+    "软管",
+    "指甲剪",
+    "指甲锉",
+    "化妆刷",
+    "隐形眼镜",
+    "洗漱包"
+  ],
+  "actions": [
+    {
+      "action_id": "PERSONAL-001",
+      "name": "打开易拉罐",
+      "sequence": 1,
+      "category": "开罐",
+      "goal": "打开饮料罐",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有易拉罐"
+      ],
+      "objects": [
+        "易拉罐",
+        "指甲/手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开饮料罐"
+    },
+    {
+      "action_id": "PERSONAL-002",
+      "name": "打开瓶盖",
+      "sequence": 2,
+      "category": "开罐",
+      "goal": "打开饮料/护肤品瓶",
+      "depends_on": [
+        "PERSONAL-001"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有瓶盖"
+      ],
+      "objects": [
+        "瓶子",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开饮料/护肤品瓶"
+    },
+    {
+      "action_id": "PERSONAL-003",
+      "name": "撕开封口",
+      "sequence": 3,
+      "category": "开包装",
+      "goal": "打开密封包装",
+      "depends_on": [
+        "PERSONAL-002"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有封口"
+      ],
+      "objects": [
+        "包装",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开密封包装"
+    },
+    {
+      "action_id": "PERSONAL-004",
+      "name": "挤软管",
+      "sequence": 4,
+      "category": "取用",
+      "goal": "取出膏体/乳液",
+      "depends_on": [
+        "PERSONAL-003"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有软管"
+      ],
+      "objects": [
+        "软管",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "取出膏体/乳液"
+    },
+    {
+      "action_id": "PERSONAL-005",
+      "name": "按压泵头",
+      "sequence": 5,
+      "category": "取用",
+      "goal": "取出液体",
+      "depends_on": [
+        "PERSONAL-004"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有泵头"
+      ],
+      "objects": [
+        "泵头",
+        "瓶子"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "取出液体"
+    },
+    {
+      "action_id": "PERSONAL-006",
+      "name": "倒出内容物",
+      "sequence": 6,
+      "category": "取用",
+      "goal": "控制倒出量",
+      "depends_on": [
+        "PERSONAL-005"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有容器"
+      ],
+      "objects": [
+        "容器",
+        "内容物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "控制倒出量"
+    },
+    {
+      "action_id": "PERSONAL-007",
+      "name": "洗手",
+      "sequence": 7,
+      "category": "准备",
+      "goal": "清洁双手",
+      "depends_on": [
+        "PERSONAL-006"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水/洗手液"
+      ],
+      "objects": [
+        "水",
+        "洗手液"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清洁双手"
+    },
+    {
+      "action_id": "PERSONAL-008",
+      "name": "洗脸",
+      "sequence": 8,
+      "category": "清洁",
+      "goal": "清洁面部",
+      "depends_on": [
+        "PERSONAL-007"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水/洁面"
+      ],
+      "objects": [
+        "洁面",
+        "毛巾"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清洁面部"
+    },
+    {
+      "action_id": "PERSONAL-009",
+      "name": "涂护肤",
+      "sequence": 9,
+      "category": "护理",
+      "goal": "把护肤产品涂开",
+      "depends_on": [
+        "PERSONAL-008"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有产品"
+      ],
+      "objects": [
+        "护肤品",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把护肤产品涂开"
+    },
+    {
+      "action_id": "PERSONAL-010",
+      "name": "涂防晒",
+      "sequence": 10,
+      "category": "护理",
+      "goal": "覆盖暴露皮肤",
+      "depends_on": [
+        "PERSONAL-009"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有防晒"
+      ],
+      "objects": [
+        "防晒",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "覆盖暴露皮肤"
+    },
+    {
+      "action_id": "PERSONAL-011",
+      "name": "涂底妆",
+      "sequence": 11,
+      "category": "化妆",
+      "goal": "均匀底妆",
+      "depends_on": [
+        "PERSONAL-010"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有底妆工具"
+      ],
+      "objects": [
+        "粉底",
+        "海绵"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "均匀底妆"
+    },
+    {
+      "action_id": "PERSONAL-012",
+      "name": "画眼线",
+      "sequence": 12,
+      "category": "化妆",
+      "goal": "完成眼线",
+      "depends_on": [
+        "PERSONAL-011"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有眼线笔",
+        "稳定手部"
+      ],
+      "objects": [
+        "眼线笔",
+        "眼睛"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成眼线"
+    },
+    {
+      "action_id": "PERSONAL-013",
+      "name": "涂口红",
+      "sequence": 13,
+      "category": "化妆",
+      "goal": "完成唇妆",
+      "depends_on": [
+        "PERSONAL-012"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有口红"
+      ],
+      "objects": [
+        "口红",
+        "嘴唇"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成唇妆"
+    },
+    {
+      "action_id": "PERSONAL-014",
+      "name": "卸妆",
+      "sequence": 14,
+      "category": "清洁",
+      "goal": "去除彩妆",
+      "depends_on": [
+        "PERSONAL-013"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有卸妆产品"
+      ],
+      "objects": [
+        "卸妆产品",
+        "化妆棉"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除彩妆"
+    },
+    {
+      "action_id": "PERSONAL-015",
+      "name": "剪指甲",
+      "sequence": 15,
+      "category": "美甲",
+      "goal": "把指甲修到目标长度",
+      "depends_on": [
+        "PERSONAL-014"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有指甲剪"
+      ],
+      "objects": [
+        "指甲剪",
+        "指甲"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把指甲修到目标长度"
+    },
+    {
+      "action_id": "PERSONAL-016",
+      "name": "磨指甲",
+      "sequence": 16,
+      "category": "美甲",
+      "goal": "修整边缘",
+      "depends_on": [
+        "PERSONAL-015"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有指甲锉"
+      ],
+      "objects": [
+        "指甲锉",
+        "指甲"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "修整边缘"
+    },
+    {
+      "action_id": "PERSONAL-017",
+      "name": "涂指甲油",
+      "sequence": 17,
+      "category": "美甲",
+      "goal": "完成甲面颜色",
+      "depends_on": [
+        "PERSONAL-016"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有指甲油"
+      ],
+      "objects": [
+        "指甲油",
+        "指甲"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成甲面颜色"
+    },
+    {
+      "action_id": "PERSONAL-018",
+      "name": "卸指甲油",
+      "sequence": 18,
+      "category": "美甲",
+      "goal": "去除甲面颜色",
+      "depends_on": [
+        "PERSONAL-017"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有卸甲产品"
+      ],
+      "objects": [
+        "卸甲水",
+        "化妆棉"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除甲面颜色"
+    },
+    {
+      "action_id": "PERSONAL-019",
+      "name": "梳头",
+      "sequence": 19,
+      "category": "造型",
+      "goal": "整理发丝",
+      "depends_on": [
+        "PERSONAL-018"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有梳子"
+      ],
+      "objects": [
+        "梳子",
+        "头发"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "整理发丝"
+    },
+    {
+      "action_id": "PERSONAL-020",
+      "name": "吹头发",
+      "sequence": 20,
+      "category": "造型",
+      "goal": "吹干/定型",
+      "depends_on": [
+        "PERSONAL-019"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有吹风机"
+      ],
+      "objects": [
+        "吹风机",
+        "头发"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "吹干/定型"
+    },
+    {
+      "action_id": "PERSONAL-021",
+      "name": "刷牙",
+      "sequence": 21,
+      "category": "清洁",
+      "goal": "清洁牙齿",
+      "depends_on": [
+        "PERSONAL-020"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有牙刷/牙膏"
+      ],
+      "objects": [
+        "牙刷",
+        "牙膏"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清洁牙齿"
+    },
+    {
+      "action_id": "PERSONAL-022",
+      "name": "使用牙线",
+      "sequence": 22,
+      "category": "清洁",
+      "goal": "清洁牙缝",
+      "depends_on": [
+        "PERSONAL-021"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有牙线"
+      ],
+      "objects": [
+        "牙线",
+        "牙齿"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清洁牙缝"
+    },
+    {
+      "action_id": "PERSONAL-023",
+      "name": "剃须",
+      "sequence": 23,
+      "category": "清洁",
+      "goal": "去除面部毛发",
+      "depends_on": [
+        "PERSONAL-022"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有剃须工具"
+      ],
+      "objects": [
+        "剃刀",
+        "剃须泡"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除面部毛发"
+    },
+    {
+      "action_id": "PERSONAL-024",
+      "name": "戴隐形眼镜",
+      "sequence": 24,
+      "category": "护理",
+      "goal": "安全戴上镜片",
+      "depends_on": [
+        "PERSONAL-023"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有镜片",
+        "清洁手部"
+      ],
+      "objects": [
+        "镜片",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "安全戴上镜片"
+    },
+    {
+      "action_id": "PERSONAL-025",
+      "name": "戴首饰",
+      "sequence": 25,
+      "category": "穿搭",
+      "goal": "完成佩戴",
+      "depends_on": [
+        "PERSONAL-024"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有首饰"
+      ],
+      "objects": [
+        "耳环/项链",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "完成佩戴"
+    },
+    {
+      "action_id": "PERSONAL-026",
+      "name": "喷香水",
+      "sequence": 26,
+      "category": "穿搭",
+      "goal": "控制香氛范围",
+      "depends_on": [
+        "PERSONAL-025"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有香水"
+      ],
+      "objects": [
+        "香水",
+        "皮肤"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "控制香氛范围"
+    },
+    {
+      "action_id": "PERSONAL-027",
+      "name": "打包洗漱用品",
+      "sequence": 27,
+      "category": "出行",
+      "goal": "把个护用品带入旅行",
+      "depends_on": [
+        "PERSONAL-026"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有收纳袋"
+      ],
+      "objects": [
+        "洗漱用品",
+        "收纳袋"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把个护用品带入旅行"
+    },
+    {
+      "action_id": "PERSONAL-028",
+      "name": "开药瓶",
+      "sequence": 28,
+      "category": "用药",
+      "goal": "打开安全瓶盖",
+      "depends_on": [
+        "PERSONAL-027"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有药瓶"
+      ],
+      "objects": [
+        "药瓶",
+        "手"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开安全瓶盖"
+    },
+    {
+      "action_id": "PERSONAL-029",
+      "name": "量取液体",
+      "sequence": 29,
+      "category": "取用",
+      "goal": "控制剂量",
+      "depends_on": [
+        "PERSONAL-028"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有量杯/滴管"
+      ],
+      "objects": [
+        "量杯",
+        "液体"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "控制剂量"
+    },
+    {
+      "action_id": "PERSONAL-030",
+      "name": "收纳化妆台",
+      "sequence": 30,
+      "category": "收纳",
+      "goal": "让用品可见可取",
+      "depends_on": [
+        "PERSONAL-029"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有收纳空间"
+      ],
+      "objects": [
+        "收纳盒",
+        "化妆品"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让用品可见可取"
+    }
+  ],
+  "common_frictions": [
+    "指甲受力",
+    "手滑",
+    "握力不足",
+    "看不清",
+    "用量失控",
+    "卫生风险",
+    "旅行漏液",
+    "工具难清洁"
+  ],
+  "opportunity_templates": [
+    "指腹受力",
+    "防滑握把",
+    "单手操作",
+    "定量取用",
+    "防漏旅行收纳",
+    "可清洁结构"
+  ],
+  "amazon_keyword_seeds": [
+    "can opener for long nails",
+    "travel bottle",
+    "makeup organizer",
+    "nail tool",
+    "one hand opener"
+  ],
+  "supplier_questions": [
+    "材料安全性",
+    "清洁方式",
+    "尺寸",
+    "密封性",
+    "包装"
+  ],
+  "compliance_risks": [
+    "化妆品接触",
+    "医疗宣称",
+    "儿童安全",
+    "锋利边缘"
+  ]
+}

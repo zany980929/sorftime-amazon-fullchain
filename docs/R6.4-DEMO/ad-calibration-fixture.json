@@ -1,0 +1,321 @@
+{
+  "schema_version": "amz-ad-calibration-v1",
+  "status": "CALIBRATED",
+  "data_status": "OBSERVED_STR_LOADED",
+  "can_generate_bid_actions": false,
+  "claim_boundary": "本次仅校准可由 STR 验证的词动作；90 条规则中依赖自然位、库存、预算、广告位或 Listing 的规则仍需分别取证，不能声称 90 条全部已真实校准。",
+  "summary": {
+    "rows": 6,
+    "campaigns": 2,
+    "ad_groups": 3,
+    "clicks": 105,
+    "orders": 10,
+    "spend": 139.0,
+    "sales": 1410.0,
+    "target_acos": 0.25,
+    "baseline_cvr": 0.05
+  },
+  "quality": {
+    "input_rows": 6,
+    "valid_rows": 6,
+    "invalid_rows": 0,
+    "duplicate_groups_merged": 0,
+    "missing_by_field": {},
+    "zero_click_rows": 0,
+    "notes": [],
+    "completeness": 1.0
+  },
+  "labels": {
+    "status": "CALIBRATED",
+    "labelled_rows": 6,
+    "accuracy": 1.0,
+    "macro_recall": 1.0,
+    "by_bucket": {
+      "exact_harvest": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "hero_scale": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "left_alone": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "negative_exact": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "negative_phrase": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "confusion": [
+      {
+        "search_term": "calendar",
+        "expected": "left_alone",
+        "actual": "left_alone",
+        "correct": true
+      },
+      {
+        "search_term": "digital calendar wall mount",
+        "expected": "exact_harvest",
+        "actual": "exact_harvest",
+        "correct": true
+      },
+      {
+        "search_term": "family calendar wall",
+        "expected": "negative_phrase",
+        "actual": "negative_phrase",
+        "correct": true
+      },
+      {
+        "search_term": "family calendar wall for kitchen",
+        "expected": "negative_phrase",
+        "actual": "negative_phrase",
+        "correct": true
+      },
+      {
+        "search_term": "free calendar app",
+        "expected": "negative_exact",
+        "actual": "negative_exact",
+        "correct": true
+      },
+      {
+        "search_term": "smart calendar display",
+        "expected": "hero_scale",
+        "actual": "hero_scale",
+        "correct": true
+      }
+    ]
+  },
+  "rule_evidence_coverage": {
+    "rules_total": 90,
+    "evidence_ready": 14,
+    "blocked": 76,
+    "readiness_pct": 15.56,
+    "by_group": {
+      "DQ": {
+        "total": 10,
+        "evidence_ready": 3,
+        "blocked": 7
+      },
+      "STR": {
+        "total": 10,
+        "evidence_ready": 3,
+        "blocked": 7
+      },
+      "NEG": {
+        "total": 10,
+        "evidence_ready": 8,
+        "blocked": 2
+      },
+      "BID": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      },
+      "BUD": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      },
+      "RANK": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      },
+      "CV": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      },
+      "LIFE": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      },
+      "BIZ": {
+        "total": 10,
+        "evidence_ready": 0,
+        "blocked": 10
+      }
+    },
+    "blocked_rule_ids": [
+      "DQ-001",
+      "DQ-003",
+      "DQ-004",
+      "DQ-007",
+      "DQ-008",
+      "DQ-009",
+      "DQ-010",
+      "STR-001",
+      "STR-002",
+      "STR-004",
+      "STR-005",
+      "STR-007",
+      "STR-009",
+      "STR-010",
+      "NEG-004",
+      "NEG-006",
+      "BID-001",
+      "BID-002",
+      "BID-003",
+      "BID-004",
+      "BID-005",
+      "BID-006",
+      "BID-007",
+      "BID-008",
+      "BID-009",
+      "BID-010",
+      "BUD-001",
+      "BUD-002",
+      "BUD-003",
+      "BUD-004",
+      "BUD-005",
+      "BUD-006",
+      "BUD-007",
+      "BUD-008",
+      "BUD-009",
+      "BUD-010",
+      "RANK-001",
+      "RANK-002",
+      "RANK-003",
+      "RANK-004",
+      "RANK-005",
+      "RANK-006",
+      "RANK-007",
+      "RANK-008",
+      "RANK-009",
+      "RANK-010",
+      "CV-001",
+      "CV-002",
+      "CV-003",
+      "CV-004",
+      "CV-005",
+      "CV-006",
+      "CV-007",
+      "CV-008",
+      "CV-009",
+      "CV-010",
+      "LIFE-001",
+      "LIFE-002",
+      "LIFE-003",
+      "LIFE-004",
+      "LIFE-005",
+      "LIFE-006",
+      "LIFE-007",
+      "LIFE-008",
+      "LIFE-009",
+      "LIFE-010",
+      "BIZ-001",
+      "BIZ-002",
+      "BIZ-003",
+      "BIZ-004",
+      "BIZ-005",
+      "BIZ-006",
+      "BIZ-007",
+      "BIZ-008",
+      "BIZ-009",
+      "BIZ-010"
+    ],
+    "definition": "evidence_ready 仅表示输入字段足以评估规则，不表示规则已被真实结果校准"
+  },
+  "optimizer": {
+    "summary": {
+      "rows": 6,
+      "negative_exact": 1,
+      "negative_phrase": 1,
+      "exact_harvest": 1,
+      "hero_scale": 1,
+      "wasted_spend": 8.0,
+      "target_acos": 0.25,
+      "baseline_cvr": 0.05
+    },
+    "negative_exact": [
+      {
+        "search_term": "free calendar app",
+        "impressions": 100,
+        "clicks": 12,
+        "orders": 0,
+        "spend": 8.0,
+        "sales": 0.0,
+        "existing_exact": false,
+        "campaign": "Discovery",
+        "ad_group": "Auto",
+        "acos": null,
+        "cvr": 0.0
+      }
+    ],
+    "negative_phrases": [
+      {
+        "root": "family calendar",
+        "clicks": 28,
+        "orders": 1,
+        "terms": [
+          "family calendar wall",
+          "family calendar wall for kitchen"
+        ]
+      }
+    ],
+    "exact_harvest": [
+      {
+        "search_term": "digital calendar wall mount",
+        "impressions": 400,
+        "clicks": 10,
+        "orders": 4,
+        "spend": 12.0,
+        "sales": 560.0,
+        "existing_exact": false,
+        "campaign": "Manual",
+        "ad_group": "Core",
+        "acos": 0.02142857142857143,
+        "cvr": 0.4
+      }
+    ],
+    "hero_scale": [
+      {
+        "search_term": "smart calendar display",
+        "impressions": 1200,
+        "clicks": 50,
+        "orders": 5,
+        "spend": 100.0,
+        "sales": 700.0,
+        "existing_exact": true,
+        "campaign": "Manual",
+        "ad_group": "Core",
+        "acos": 0.14285714285714285,
+        "cvr": 0.1
+      }
+    ],
+    "left_alone": [
+      {
+        "search_term": "calendar",
+        "impressions": 100,
+        "clicks": 5,
+        "orders": 0,
+        "spend": 2.0,
+        "sales": 0.0,
+        "existing_exact": false,
+        "campaign": "Discovery",
+        "ad_group": "Auto",
+        "acos": null,
+        "cvr": 0.0
+      }
+    ],
+    "cross_module_actions": [
+      "customer_question_mining",
+      "listing_compliance",
+      "marketing_budget"
+    ],
+    "evidence_status": "PROVISIONAL"
+  },
+  "recommended_next_step": "先补齐 keyword_snapshots/placements/库存/盈亏平衡，再用 ad_decision_engine.py 生成动作；本报告不直接改广告。"
+}

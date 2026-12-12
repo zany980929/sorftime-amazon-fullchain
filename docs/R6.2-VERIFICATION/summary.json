@@ -1,0 +1,33 @@
+{
+  "schema_version": "amz-r62-verification-v1",
+  "package_version": "2026-12-04-R6.2",
+  "skills": 19,
+  "quick_validate_pass": 19,
+  "quick_validate_fail": 0,
+  "unit_test_files": 41,
+  "unit_tests": 216,
+  "unit_tests_fail": 0,
+  "sample_cases": 6,
+  "sample_fail": 0,
+  "package_issues": 0,
+  "package_fatal": 0,
+  "package_warnings": 0,
+  "temporary_install_issues": 0,
+  "doctor": "READY",
+  "real_regression": {
+    "asin": "B0G2KJ8V5R",
+    "status": "CAUTION",
+    "can_claim_go": false,
+    "report": "docs/R6.2-REGRESSION/report.html"
+  },
+  "score": {
+    "total": 96,
+    "out_of": 100,
+    "note": "数据正确性20、全链路覆盖19、卖家可用性18、证据可复现19、工程质量20"
+  },
+  "schema_tool_count": 132,
+  "live_search_verified": true,
+  "zip_install_issues": 0,
+  "zip_doctor": "READY",
+  "zip_verify": 0
+}

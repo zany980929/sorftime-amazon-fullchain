@@ -1,0 +1,76 @@
+{
+  "schema_version": "amz-r65-verification-v1",
+  "package_version": "2026-12-05-R6.5",
+  "generated_at": "2026-12-05T02:20:00+08:00",
+  "status": "VERIFIED_WITH_LIVE_DATA_LIMITS",
+  "self_score": {
+    "total": 94,
+    "scale": 100,
+    "previous_external_score": 93,
+    "dimensions": {
+      "fullchain_coverage": {
+        "score": 19,
+        "max": 20
+      },
+      "evidence_truthfulness": {
+        "score": 19,
+        "max": 20
+      },
+      "action_selection": {
+        "score": 19,
+        "max": 20
+      },
+      "ad_calibration": {
+        "score": 14,
+        "max": 15
+      },
+      "supply_profit": {
+        "score": 14,
+        "max": 15
+      },
+      "delivery_engineering": {
+        "score": 9,
+        "max": 10
+      }
+    },
+    "note": "内部自评只增加 1 分，因为 R6.5 完成的是调用治理和真实证据回放，尚未取得真实 STR、真实专利成功详情或全类目全量实跑。"
+  },
+  "tests": {
+    "test_files": 55,
+    "skill_tests": 287,
+    "root_tests": 9,
+    "offline_tests_total": 296,
+    "sample_suite_passed": 18,
+    "sample_suite_total": 18
+  },
+  "r65": {
+    "routing_modes": [
+      "SINGLE",
+      "COMPOSED",
+      "FULLCHAIN_STAGED"
+    ],
+    "governor_pressure_scenarios": 6,
+    "real_replay_case": "pet-feeder-B0DCFW2LQT-R65",
+    "real_replay_status": "CAUTION",
+    "real_replay_can_claim_go": false,
+    "real_replay_input_hashes": 8
+  },
+  "checks": {
+    "full_offline_tests": "PASS_296_OF_296",
+    "sample_suite": "PASS_18_OF_18",
+    "quick_validate": "PASS_19_OF_19",
+    "source_package_verify": "PASS_ISSUES_0",
+    "temporary_install_verify": "PASS_ISSUES_0",
+    "zip_extracted_source_verify": "PASS_ISSUES_0",
+    "zip_install_verify": "PASS_ISSUES_0",
+    "doctor_strict": "READY",
+    "zip_policy": "PASS_NO_CACHE_NO_NESTED_ZIP_UTF8"
+  },
+  "live_limits": [
+    "没有真实 Seller Central Search Term Report，广告回放仍为 BLOCKED。",
+    "MCP 并发/预算/缓存为离线压力模拟，不是真实付费 MCP 压测。",
+    "3 个真实专利详情响应均为 server_error；回放只能 DEGRADED。",
+    "1688 真实详情与 SKU 尺寸不匹配；没有合格供应商报价。",
+    "279 个全类目槽位未全量实跑。"
+  ]
+}

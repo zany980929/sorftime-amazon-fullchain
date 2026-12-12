@@ -1,0 +1,97 @@
+{
+  "schema_version": "amz-patent-entity-constraints-v1",
+  "package_version": "2026-12-04-R6.2",
+  "description": "专利组合词检索的实体约束表。检索时把产品实体、类目词、LOC/CPC 分类写进查询；命中后用实体词/类目/LOC 做语义相关性过滤，避免『磁力片』命中软件 GUI 专利这类语义漂移。未配置实体时走 generic 约束，且结果一律标注需人工复核。",
+  "defaults": {
+    "min_relevance_score": 4,
+    "manual_review_score": 2,
+    "exclusion_penalty": 3,
+    "require_manual_review_when_unclassified": true,
+    "note": "评分只用于筛选检索结果是否属于同一产品语义域，不是侵权判定。"
+  },
+  "entities": {
+    "magnetic-tiles": {
+      "label": "磁力片 / 磁力积木",
+      "aliases": ["磁力片", "磁力积木", "magnetic tiles", "magnetic tile", "magnetic building tiles", "magnetic blocks"],
+      "entity_terms": [
+        "magnetic tile", "magnetic tiles", "magnetic building", "magnetic blocks", "magnetic construction",
+        "building tile", "building tiles", "magnet tile", "magnet tiles", "picassotiles", "magna-tiles"
+      ],
+      "category_terms": ["toys & games", "building sets", "building toys", "toy building", "construction toy", "construction set"],
+      "loc_classes": ["A63H33/04", "A63H33/26", "A63H33/00", "A63H17/00"],
+      "cpc_classes": ["A63H33/04", "A63H33/046"],
+      "exclusion_terms": [
+        "software", "user interface", "graphical user interface", "gui", "computer program", "computer-implemented",
+        "display screen", "mobile application", "mobile app", "application software", "electronic device",
+        "data processing", "image processing", "machine learning", "server", "network device", "database"
+      ],
+      "query_templates": [
+        "magnetic tiles toy",
+        "magnetic building tiles toy",
+        "magnetic construction set building toy"
+      ]
+    },
+    "nativity-scene-figurine": {
+      "label": "圣诞耶稣诞生场景摆件 / 雕像",
+      "aliases": ["圣诞耶稣诞生场景摆件", "耶稣诞生场景", "nativity scene figurine", "nativity scene", "nativity set", "christmas nativity"],
+      "entity_terms": [
+        "nativity", "manger", "holy family", "wise men", "three kings", "christmas scene", "nativity scene",
+        "nativity set", "figurine", "figurines", "statue", "sculpture", "creche", "baby jesus"
+      ],
+      "category_terms": ["home & kitchen", "home decor", "holiday decor", "christmas decoration", "figurine", "sculpture", "collectible"],
+      "loc_classes": ["A47G33/00", "A47G33/08", "A63H3/00", "B44C5/00"],
+      "cpc_classes": ["A47G33/00", "A63H3/00"],
+      "exclusion_terms": [
+        "software", "user interface", "graphical user interface", "gui", "computer program", "computer-implemented",
+        "display screen", "mobile application", "mobile app", "application software", "electronic device",
+        "data processing", "semiconductor", "battery", "lamp", "lighting fixture", "advent calendar"
+      ],
+      "query_templates": [
+        "nativity scene figurine",
+        "christmas nativity set statue",
+        "nativity manger figurine decoration"
+      ]
+    },
+    "bento-lunch-box": {
+      "label": "便当盒 / 分格午餐盒",
+      "aliases": ["便当盒", "bento lunch box", "bento box", "lunch box"],
+      "entity_terms": ["bento", "lunch box", "lunchbox", "food container", "compartment", "meal prep"],
+      "category_terms": ["home & kitchen", "kitchen", "storage", "food container", "lunch"],
+      "loc_classes": ["A45C11/20", "A47G19/00", "B65D"],
+      "cpc_classes": ["A45C11/20", "B65D"],
+      "exclusion_terms": [
+        "software", "user interface", "graphical user interface", "gui", "computer program", "computer-implemented",
+        "display screen", "mobile application", "application software", "electronic device", "data processing"
+      ],
+      "query_templates": ["bento lunch box", "bento lunch box compartment", "leakproof bento food container"]
+    },
+    "corner-shelf": {
+      "label": "转角置物架",
+      "aliases": ["转角架", "corner shelf", "corner shelves"],
+      "entity_terms": ["corner shelf", "corner shelves", "corner storage", "shelf", "shelving", "rack", "stand"],
+      "category_terms": ["home & kitchen", "furniture", "storage", "organization", "home decor"],
+      "loc_classes": ["A47B", "A47F5/00"],
+      "cpc_classes": ["A47B", "A47F5/00"],
+      "exclusion_terms": [
+        "software", "user interface", "graphical user interface", "gui", "computer program", "computer-implemented",
+        "display screen", "mobile application", "application software", "electronic device", "data processing"
+      ],
+      "query_templates": ["corner shelf", "corner shelf metal frame", "corner storage rack stand"]
+    }
+  },
+  "generic": {
+    "label": "通用（未配置实体）",
+    "aliases": [],
+    "entity_terms": [],
+    "category_terms": [],
+    "loc_classes": [],
+    "cpc_classes": [],
+    "exclusion_terms": [
+      "software", "user interface", "graphical user interface", "gui", "computer program", "computer-implemented",
+      "display screen", "mobile application", "mobile app", "application software", "electronic device",
+      "data processing", "image processing", "semiconductor", "server", "database"
+    ],
+    "query_templates": [],
+    "note": "未配置实体：只能按排除词过滤明显语义漂移项；其余命中全部标 manual_review，需人工复核。"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "as_of": "2026-12-05",
+  "business_profile": "jingpin",
+  "product_stage": "new",
+  "target_acos": 0.3,
+  "breakeven_acos": 0.45,
+  "inventory_days": 30,
+  "daily_budget": 25,
+  "spend_today": 0,
+  "search_term_rows": [],
+  "keyword_snapshots": [
+    {
+      "keyword": "automatic cat feeder",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "cat feeder",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "cat food dispenser",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "cat feeder automatic",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "auto cat feeder",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "petlibro",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "automatic cat feeder with camera",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    },
+    {
+      "keyword": "comedero automatico gatos",
+      "impressions": null,
+      "clicks": null,
+      "orders": null,
+      "spend": null,
+      "sales": null,
+      "current_rank": null,
+      "previous_rank": null,
+      "organic_share": 1.0,
+      "ad_share": 0.0
+    }
+  ],
+  "placements": {},
+  "listing_signals": {
+    "ctr": null,
+    "cvr": null,
+    "rating": 4.4,
+    "review_count": 3680,
+    "main_image_score": null,
+    "a_plus": true,
+    "video": false
+  }
+}

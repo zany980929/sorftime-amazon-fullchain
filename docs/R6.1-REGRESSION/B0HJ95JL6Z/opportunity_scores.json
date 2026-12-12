@@ -1,0 +1,32 @@
+[
+  {
+    "job_statement": "在用电脑或通勤时持续喝到温度合适的咖啡，同时减少手机操作、充电和清洁摩擦。",
+    "step_name": "使用中",
+    "outcome_statement": "饮品在整个使用时段保持合适温度",
+    "importance": 10,
+    "satisfaction": 5,
+    "underserved_gap": 5,
+    "opportunity_score": 15,
+    "classification": "critical"
+  },
+  {
+    "job_statement": "在用电脑或通勤时持续喝到温度合适的咖啡，同时减少手机操作、充电和清洁摩擦。",
+    "step_name": "准备饮品",
+    "outcome_statement": "不用频繁操作手机就能设定温度",
+    "importance": 9,
+    "satisfaction": 4,
+    "underserved_gap": 5,
+    "opportunity_score": 14,
+    "classification": "significant"
+  },
+  {
+    "job_statement": "在用电脑或通勤时持续喝到温度合适的咖啡，同时减少手机操作、充电和清洁摩擦。",
+    "step_name": "清洁与充电",
+    "outcome_statement": "杯体和充电底座容易清洁且充电稳定",
+    "importance": 8,
+    "satisfaction": 3,
+    "underserved_gap": 5,
+    "opportunity_score": 13,
+    "classification": "significant"
+  }
+]

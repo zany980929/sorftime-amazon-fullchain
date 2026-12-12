@@ -1,0 +1,291 @@
+{
+  "schema_version": "amz-universal-action-library-v1",
+  "actions": {
+    "open": {
+      "name": "打开/开启",
+      "goal": "打开容器、包装或设备",
+      "objects": [
+        "包装",
+        "容器",
+        "设备"
+      ],
+      "frictions": [
+        "拉环/封口/瓶盖难开",
+        "指甲或握力受限",
+        "内容物外溢"
+      ],
+      "keywords": [
+        "easy open",
+        "one hand open",
+        "opening tool"
+      ]
+    },
+    "prepare": {
+      "name": "准备/预处理",
+      "goal": "把材料或物品处理到可执行状态",
+      "objects": [
+        "食材",
+        "材料",
+        "工具"
+      ],
+      "frictions": [
+        "步骤多",
+        "台面小",
+        "卫生/清洁"
+      ],
+      "keywords": [
+        "prep tool",
+        "organizer",
+        "easy prep"
+      ]
+    },
+    "clean": {
+      "name": "清洁/清洗",
+      "goal": "去除污渍、残留或污染",
+      "objects": [
+        "表面",
+        "容器",
+        "工具"
+      ],
+      "frictions": [
+        "角落难洗",
+        "水花外溅",
+        "手部接触脏污"
+      ],
+      "keywords": [
+        "easy clean",
+        "no splash",
+        "cleaning tool"
+      ]
+    },
+    "store": {
+      "name": "收纳/保存",
+      "goal": "让物品可见、可取、保持状态",
+      "objects": [
+        "物品",
+        "容器",
+        "空间"
+      ],
+      "frictions": [
+        "找不到",
+        "挤压",
+        "受潮/变质"
+      ],
+      "keywords": [
+        "storage organizer",
+        "container",
+        "space saving"
+      ]
+    },
+    "carry": {
+      "name": "携带/搬运",
+      "goal": "安全移动物品并保持身体舒适",
+      "objects": [
+        "包",
+        "箱",
+        "物品",
+        "身体"
+      ],
+      "frictions": [
+        "勒肩",
+        "太重",
+        "滑动/倾倒"
+      ],
+      "keywords": [
+        "carry bag",
+        "comfort handle",
+        "portable"
+      ]
+    },
+    "install": {
+      "name": "安装/固定",
+      "goal": "把物品稳定安装到目标位置",
+      "objects": [
+        "墙面",
+        "台面",
+        "工具"
+      ],
+      "frictions": [
+        "打孔受限",
+        "位置不准",
+        "承重不足"
+      ],
+      "keywords": [
+        "no drill",
+        "easy install",
+        "mount"
+      ]
+    },
+    "operate": {
+      "name": "操作/使用",
+      "goal": "完成核心使用动作并得到结果",
+      "objects": [
+        "设备",
+        "工具",
+        "用户"
+      ],
+      "frictions": [
+        "按键太小",
+        "单手操作",
+        "反馈不清"
+      ],
+      "keywords": [
+        "one hand",
+        "easy operate",
+        "ergonomic"
+      ]
+    },
+    "maintain": {
+      "name": "维护/保养",
+      "goal": "保持功能和外观",
+      "objects": [
+        "设备",
+        "材料",
+        "表面"
+      ],
+      "frictions": [
+        "清洁困难",
+        "易磨损",
+        "备件难找"
+      ],
+      "keywords": [
+        "maintenance kit",
+        "durable",
+        "replacement"
+      ]
+    },
+    "wear": {
+      "name": "穿戴/佩戴",
+      "goal": "稳定贴合身体并完成外观需求",
+      "objects": [
+        "衣物",
+        "饰品",
+        "身体"
+      ],
+      "frictions": [
+        "尺寸不合",
+        "滑落",
+        "皮肤刺激"
+      ],
+      "keywords": [
+        "comfort fit",
+        "adjustable",
+        "skin friendly"
+      ]
+    },
+    "dispose": {
+      "name": "丢弃/清理废弃物",
+      "goal": "安全处理剩余物和包装",
+      "objects": [
+        "垃圾",
+        "包装",
+        "废弃物"
+      ],
+      "frictions": [
+        "异味",
+        "分类不清",
+        "外漏"
+      ],
+      "keywords": [
+        "waste disposal",
+        "odor control",
+        "cleanup"
+      ]
+    },
+    "transport": {
+      "name": "运输/出行",
+      "goal": "把物品从一个地点安全带到另一个地点",
+      "objects": [
+        "包",
+        "行李箱",
+        "车辆"
+      ],
+      "frictions": [
+        "过闸机",
+        "颠簸",
+        "找不到物品"
+      ],
+      "keywords": [
+        "travel organizer",
+        "transport",
+        "portable"
+      ]
+    },
+    "choose": {
+      "name": "选择/比较",
+      "goal": "在多个选项中做出决定",
+      "objects": [
+        "商品",
+        "规格",
+        "价格"
+      ],
+      "frictions": [
+        "信息不足",
+        "尺寸不确定",
+        "评价不一致"
+      ],
+      "keywords": [
+        "size guide",
+        "comparison",
+        "buying guide"
+      ]
+    },
+    "assemble": {
+      "name": "组装/拼接",
+      "goal": "把部件组合成可用状态",
+      "objects": [
+        "零件",
+        "工具",
+        "说明书"
+      ],
+      "frictions": [
+        "零件小",
+        "说明不清",
+        "组装后不稳"
+      ],
+      "keywords": [
+        "easy assembly",
+        "tool free",
+        "instruction"
+      ]
+    },
+    "measure": {
+      "name": "测量/配比",
+      "goal": "得到正确尺寸、用量或比例",
+      "objects": [
+        "量具",
+        "材料",
+        "目标"
+      ],
+      "frictions": [
+        "刻度不清",
+        "单位复杂",
+        "误差大"
+      ],
+      "keywords": [
+        "measuring tool",
+        "portion control",
+        "size"
+      ]
+    },
+    "protect": {
+      "name": "保护/防护",
+      "goal": "避免损坏、污染或受伤",
+      "objects": [
+        "物品",
+        "身体",
+        "环境"
+      ],
+      "frictions": [
+        "碰撞",
+        "渗漏",
+        "边缘锋利"
+      ],
+      "keywords": [
+        "protective case",
+        "safety",
+        "anti slip"
+      ]
+    }
+  }
+}

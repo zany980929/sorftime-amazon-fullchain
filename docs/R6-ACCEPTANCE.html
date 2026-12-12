@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R6.1 Skill 验收与评分</title><style>
+:root{--ink:#172237;--muted:#667085;--paper:#f5f1e8;--card:#fffdf8;--line:#ddd3c5;--accent:#0f766e}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:1080px;margin:auto;padding:30px 20px 70px}h1{font-size:38px;margin:8px 0}h2{font-size:23px;margin:32px 0 12px}.hero{background:#15243b;color:#fff;border-radius:22px;padding:28px}.hero p{color:#d7e3f2}.score{font-size:70px;font-weight:900;line-height:1;color:#8fe0d2}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.good{color:var(--accent);font-weight:800}.warn{color:#a55b16;font-weight:800}table{width:100%;border-collapse:collapse;background:#fff;margin-top:12px}th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:#ece5da}code{background:#ece5da;padding:2px 5px;border-radius:4px}.footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13px}@media(max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:29px}}
+</style></head><body><main>
+<section class="hero"><div>AMAZON SELLER FULL-CHAIN · R6.1 · 验收报告</div><h1>海外需求雷达版验收与评分</h1><div class="score">91 / 100</div><p>内容体系强，证据门禁完整，安装与真实 ASIN 回归通过。剩余扣分主要来自海外视频平台第一版不是全量 API、行为分类仍需人工审计、以及样本覆盖仍有限。</p></section>
+<h2>必须通过的验收项</h2><div class="grid">
+<div class="card"><h3>包完整性</h3><p class="good">skills=19 · issues=0</p><p>Manifest、CHECKSUMS、安装器、doctor 与 verify_installed 使用同一 Skill 清单。</p></div>
+<div class="card"><h3>Skill 规范</h3><p class="good">19/19 PASS</p><p>所有 SKILL.md frontmatter、名称和触发描述通过 quick_validate。</p></div>
+<div class="card"><h3>测试</h3><p class="good">118 个单测通过</p><p>失败套件 0 个；Python 编译 rc=0。</p></div>
+</div>
+<h2>真实 ASIN 回归</h2><table><thead><tr><th>ASIN</th><th>产品</th><th>两轮结果</th><th>RequestConsumed / 轮</th><th>评论摘要</th></tr></thead><tbody>
+<tr><td><b>B08R6CMC9H</b></td><td>Bentgo Modern Adult Bento Lunch Box</td><td class="good">PASS · STABLE</td><td>30</td><td>100 条样本；52 negative / 48 positive</td></tr>
+<tr><td><b>B0HJ95JL6Z</b></td><td>Ember Mug 3 Smart Heated Coffee Mug</td><td class="good">PASS · STABLE</td><td>30</td><td>19 条样本；2 negative / 17 positive</td></tr>
+</tbody></table>
+<h2>真实站外数据验证</h2><div class="card"><p>使用 B0HJ95JL6Z 已有真实 Reddit + Quora 研究导出，导入 110 条记录，按新规则生成日报：</p><p><b>等级：B</b> · 独立作者 97 · 根讨论 110 · Reddit + Quora 跨来源确认 · 决策门：深度验证前继续审计。</p><p><a href="R6-REGRESSION/B0HJ95JL6Z/offplatform-report.html">打开真实站外需求日报</a></p></div>
+<h2>评分明细</h2><table><thead><tr><th>维度</th><th>得分</th><th>判断</th></tr></thead><tbody>
+<tr><td>业务覆盖广度</td><td>24 / 25</td><td>覆盖 G0–G9，新增海外需求雷达；没有做中文社媒采集。</td></tr>
+<tr><td>方法论与证据审计</td><td>23 / 25</td><td>A/B/C/D、作者/根讨论、商业内容、反方证据、B+ 跨来源门完整。</td></tr>
+<tr><td>卖家日常可用性</td><td>18 / 20</td><td>支持按需深挖、watchlist、中文 HTML 日报；视频平台仍偏导入/链接级。</td></tr>
+<tr><td>工程质量</td><td>18 / 20</td><td>包完整性、19/19 quick_validate、118 测试、临时安装、doctor READY 均通过。</td></tr>
+<tr><td>可维护性</td><td>8 / 10</td><td>模块拆分清楚；行为分类规则仍需持续迭代和人工抽检。</td></tr>
+<tr><td><b>合计</b></td><td><b>91 / 100</b></td><td><b>可交付卖家试用版</b></td></tr>
+</tbody></table>
+<h2>明确边界</h2><div class="card"><ul><li>YouTube/TikTok/Instagram 第一版不强承诺全量评论 API，需导入或人工复核。</li><li>规则分类不能替代人工审计；A 级必须通过相关性/分类双审计。</li><li>ASIN 回归只证明数据链路和字段稳定，不证明商业上应该开品。</li><li>Social-Media-Scraper 是外部 GPL-3.0 工具，本包只读取导出，不复制源码。</li><li>中文社媒数据采集模块已从本版移除。</li></ul></div>
+<div class="footer">Sorftime zany · 19123091350（微信同号） · https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy</div>
+</main></body></html>

@@ -1,0 +1,10 @@
+{
+  "tool": "product_variations",
+  "params": {
+    "asin": "B0G2KJ8V5R",
+    "amz_site": "US"
+  },
+  "returncode": 0,
+  "stdout": "{\"data\": \"No data available.\", \"format\": \"raw_text\", \"hint\": \"Response is non-JSON text. Parsed as raw.\"}\n",
+  "stderr": ""
+}

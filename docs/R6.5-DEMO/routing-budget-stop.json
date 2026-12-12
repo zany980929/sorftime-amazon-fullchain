@@ -1,0 +1,17 @@
+{
+  "schema_version": "amz-routing-decision-v1",
+  "task_type": "product_selection",
+  "profile": "product_selection",
+  "mode": "FULLCHAIN_STAGED",
+  "estimated_credits": 90.0,
+  "budget_credits": 10.0,
+  "all_skills_invoked": false,
+  "selected_skills": [],
+  "skills": [],
+  "stages": [],
+  "unselected_package_skills": 11,
+  "can_continue": false,
+  "hard_stop_policy": "任一硬闸门失败时停止该阶段及后续高成本调用；不得为了跑完全链路而跳过闸门。",
+  "status": "BLOCKED_BUDGET",
+  "message": "路由估算 90 Credits，高于可用预算 10；未发起任何调用。"
+}

@@ -1,0 +1,12 @@
+{
+  "asin": "B0HNF4LWW3",
+  "price": 139.99,
+  "expected_referral_rate": 0.15,
+  "expected_fba_fee": 8.67,
+  "actual_referral_fee": 24.00,
+  "actual_fba_fee": 8.67,
+  "inventory_events": [],
+  "reimbursements": [],
+  "fee_report_source": "seller_central_fee_preview",
+  "inventory_report_source": "inventory_ledger"
+}

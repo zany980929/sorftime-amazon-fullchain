@@ -1,0 +1,87 @@
+{
+  "schema_version": "amz-r652-verification-v1",
+  "package_version": "2026-12-05-R6.5.2",
+  "generated_at": "2026-12-05T02:55:00+08:00",
+  "status": "VERIFIED_WITH_LIVE_DATA_LIMITS",
+  "self_score": {
+    "total": 94,
+    "scale": 100,
+    "previous_external_score": 91,
+    "dimensions": {
+      "fullchain_coverage": {
+        "score": 19,
+        "max": 20
+      },
+      "evidence_truthfulness": {
+        "score": 19,
+        "max": 20
+      },
+      "dynamic_routing": {
+        "score": 18,
+        "max": 20
+      },
+      "ad_calibration": {
+        "score": 14,
+        "max": 15
+      },
+      "supply_profit": {
+        "score": 14,
+        "max": 15
+      },
+      "delivery_engineering": {
+        "score": 10,
+        "max": 10
+      }
+    },
+    "note": "内部自评提升主要来自跨通道比较与专利三通道治理；真实 STR、付费 MCP 压测、专利法律 FTO 和 279 槽位全量实跑仍未完成。"
+  },
+  "tests": {
+    "test_files": 55,
+    "skill_tests": 308,
+    "root_tests": 9,
+    "offline_tests_total": 317,
+    "sample_suite_passed": 18,
+    "sample_suite_total": 18
+  },
+  "channel_governance": {
+    "real_case": "JP1836429S",
+    "mcp": {
+      "status": "OK",
+      "source_shape": "mcp_snake",
+      "actual_credits": 150
+    },
+    "api": {
+      "status": "OK",
+      "source_shape": "api_pascal",
+      "actual_credits": 0
+    },
+    "cli": {
+      "status": "OK",
+      "source_shape": "api_pascal",
+      "actual_credits": 0
+    },
+    "api_vs_cli": "MATCH",
+    "mcp_vs_api": "MATCH_WITH_WARNINGS",
+    "warning": "API 未返回可选 PdfUrl；核心业务字段和图片数量一致",
+    "report": "docs/R6.5.2-VERIFICATION/channel-governance.json"
+  },
+  "checks": {
+    "full_offline_tests": "PASS_317_OF_317",
+    "sample_suite": "PASS_18_OF_18",
+    "quick_validate": "PASS_19_OF_19",
+    "source_package_verify": "PASS_ISSUES_0",
+    "temporary_install_verify": "PASS_ISSUES_0",
+    "upgrade_overwrite_verify": "PASS_ISSUES_0",
+    "zip_extracted_source_verify": "PASS_ISSUES_0",
+    "zip_install_verify": "PASS_ISSUES_0",
+    "doctor_strict": "READY",
+    "zip_policy": "PASS_NO_CACHE_NO_NESTED_ZIP_UTF8"
+  },
+  "live_limits": [
+    "专利结果仍是商业风险初筛，不是法律 FTO。",
+    "MCP/API/CLI 的 Credits 测试使用独立账本，不能直接相加为同一天累计。",
+    "没有真实 Seller Central Search Term Report。",
+    "没有真实付费 MCP 并发压力测试。",
+    "279 个全类目槽位未全量实跑。"
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "schema_version": "amz-category-registry-v1",
+  "marketplace": "US",
+  "categories": {
+    "appliances": {
+      "label": "Appliances",
+      "route": "home_appliance",
+      "aliases": [
+        "appliance",
+        "家电"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "clean",
+        "install",
+        "operate",
+        "maintain"
+      ],
+      "keyword_seeds": [
+        "appliance accessory",
+        "easy clean appliance"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "arts_crafts": {
+      "label": "Arts, Crafts & Sewing",
+      "route": "creative_making",
+      "aliases": [
+        "arts crafts sewing",
+        "手工",
+        "缝纫"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "measure",
+        "assemble",
+        "store"
+      ],
+      "keyword_seeds": [
+        "craft storage",
+        "cutting tool",
+        "sewing organizer"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "automotive": {
+      "label": "Automotive",
+      "route": "vehicle_care",
+      "aliases": [
+        "automotive",
+        "car",
+        "汽车"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "clean",
+        "install",
+        "maintain",
+        "transport"
+      ],
+      "keyword_seeds": [
+        "car organizer",
+        "car cleaning",
+        "car accessory"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "baby": {
+      "label": "Baby",
+      "route": "baby_child",
+      "aliases": [
+        "baby",
+        "婴儿",
+        "母婴"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "clean",
+        "feed",
+        "wear",
+        "protect",
+        "store"
+      ],
+      "keyword_seeds": [
+        "baby feeding",
+        "baby organizer",
+        "baby safety"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "beauty": {
+      "label": "Beauty & Personal Care",
+      "route": "personal_care",
+      "aliases": [
+        "beauty personal care",
+        "beauty",
+        "护肤",
+        "美妆",
+        "个护"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "apply",
+        "clean",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "makeup organizer",
+        "skincare tool",
+        "personal care"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "books": {
+      "label": "Books",
+      "route": "media_learning",
+      "aliases": [
+        "books",
+        "图书"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "open",
+        "read",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "book accessory",
+        "reading light",
+        "book storage"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "cd_vinyl": {
+      "label": "CDs & Vinyl",
+      "route": "media_learning",
+      "aliases": [
+        "cds vinyl",
+        "cd",
+        "vinyl",
+        "唱片"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "open",
+        "store",
+        "clean",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "vinyl storage",
+        "cd case",
+        "record cleaning"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "cell_phones": {
+      "label": "Cell Phones & Accessories",
+      "route": "mobile_device",
+      "aliases": [
+        "cell phones accessories",
+        "手机",
+        "手机配件"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "install",
+        "operate",
+        "carry",
+        "protect",
+        "maintain"
+      ],
+      "keyword_seeds": [
+        "phone stand",
+        "phone case",
+        "charging organizer"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "clothing": {
+      "label": "Clothing, Shoes & Jewelry",
+      "route": "apparel_wear",
+      "aliases": [
+        "clothing shoes jewelry",
+        "fashion",
+        "服饰",
+        "鞋",
+        "珠宝"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "choose",
+        "wear",
+        "carry",
+        "clean",
+        "store",
+        "maintain"
+      ],
+      "keyword_seeds": [
+        "closet organizer",
+        "shoe care",
+        "travel jewelry"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "collectibles": {
+      "label": "Collectibles & Fine Art",
+      "route": "collectible_display",
+      "aliases": [
+        "collectibles fine art",
+        "收藏",
+        "艺术品"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "measure",
+        "store",
+        "protect",
+        "display"
+      ],
+      "keyword_seeds": [
+        "display case",
+        "collectible protector",
+        "art storage"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "computers": {
+      "label": "Computers & Accessories",
+      "route": "computer_workspace",
+      "aliases": [
+        "computers accessories",
+        "computer",
+        "电脑",
+        "电脑配件"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "install",
+        "operate",
+        "carry",
+        "store",
+        "maintain"
+      ],
+      "keyword_seeds": [
+        "laptop stand",
+        "cable organizer",
+        "computer accessory"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "electronics": {
+      "label": "Electronics",
+      "route": "electronics_use",
+      "aliases": [
+        "electronics",
+        "电子",
+        "数码"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "install",
+        "operate",
+        "maintain",
+        "protect",
+        "carry"
+      ],
+      "keyword_seeds": [
+        "electronics accessory",
+        "cable management",
+        "device stand"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "gift_cards": {
+      "label": "Gift Cards",
+      "route": "digital_goods",
+      "aliases": [
+        "gift cards",
+        "礼品卡"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "choose",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "gift card holder",
+        "digital delivery"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "grocery": {
+      "label": "Grocery & Gourmet Food",
+      "route": "grocery_food",
+      "aliases": [
+        "grocery gourmet food",
+        "grocery",
+        "食品",
+        "杂货"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "clean",
+        "store",
+        "measure",
+        "dispose"
+      ],
+      "keyword_seeds": [
+        "food storage",
+        "opening tool",
+        "kitchen prep"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "health": {
+      "label": "Health & Household",
+      "route": "health_care",
+      "aliases": [
+        "health household",
+        "health",
+        "健康",
+        "家庭健康"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "measure",
+        "clean",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "health organizer",
+        "pill case",
+        "home health"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "home_kitchen": {
+      "label": "Home & Kitchen",
+      "route": "kitchen_home",
+      "aliases": [
+        "home kitchen",
+        "home",
+        "kitchen",
+        "家居",
+        "厨房"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "clean",
+        "store",
+        "carry",
+        "install",
+        "dispose"
+      ],
+      "keyword_seeds": [
+        "kitchen organizer",
+        "home cleaning",
+        "storage solution"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "industrial": {
+      "label": "Industrial & Scientific",
+      "route": "industrial_tools",
+      "aliases": [
+        "industrial scientific",
+        "industrial",
+        "工业",
+        "科研"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "measure",
+        "assemble",
+        "operate",
+        "clean",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "industrial tool",
+        "lab organizer",
+        "safety equipment"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "kindle": {
+      "label": "Kindle Store",
+      "route": "digital_goods",
+      "aliases": [
+        "kindle store",
+        "kindle"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "choose",
+        "protect",
+        "read"
+      ],
+      "keyword_seeds": [
+        "kindle accessory",
+        "digital reading"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "movies": {
+      "label": "Movies & TV",
+      "route": "media_learning",
+      "aliases": [
+        "movies tv",
+        "电影",
+        "电视"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "open",
+        "store",
+        "protect",
+        "read"
+      ],
+      "keyword_seeds": [
+        "media storage",
+        "disc protector"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "music": {
+      "label": "Music",
+      "route": "media_learning",
+      "aliases": [
+        "music",
+        "音乐"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "open",
+        "store",
+        "protect",
+        "play"
+      ],
+      "keyword_seeds": [
+        "music accessory",
+        "instrument care",
+        "media storage"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "office": {
+      "label": "Office Products",
+      "route": "office_workspace",
+      "aliases": [
+        "office products",
+        "office",
+        "办公"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "measure",
+        "store",
+        "carry",
+        "operate"
+      ],
+      "keyword_seeds": [
+        "desk organizer",
+        "office tool",
+        "paper storage"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "patio": {
+      "label": "Patio, Lawn & Garden",
+      "route": "outdoor_garden",
+      "aliases": [
+        "patio lawn garden",
+        "garden",
+        "户外",
+        "花园"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "install",
+        "clean",
+        "maintain",
+        "store",
+        "transport"
+      ],
+      "keyword_seeds": [
+        "garden tool",
+        "patio storage",
+        "outdoor cleaning"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "pet": {
+      "label": "Pet Supplies",
+      "route": "pet_care",
+      "aliases": [
+        "pet supplies",
+        "pet",
+        "宠物"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "feed",
+        "clean",
+        "carry",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "pet feeding",
+        "pet grooming",
+        "pet travel"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "software": {
+      "label": "Software",
+      "route": "digital_goods",
+      "aliases": [
+        "software",
+        "软件"
+      ],
+      "priority": "digital",
+      "focus_actions": [
+        "choose",
+        "install",
+        "operate",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "digital workflow",
+        "software accessory"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "sports": {
+      "label": "Sports & Outdoors",
+      "route": "sport_outdoor",
+      "aliases": [
+        "sports outdoors",
+        "sports",
+        "运动",
+        "户外"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "wear",
+        "carry",
+        "clean",
+        "maintain",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "sports accessory",
+        "outdoor gear",
+        "fitness tool"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "tools": {
+      "label": "Tools & Home Improvement",
+      "route": "diy_tools",
+      "aliases": [
+        "tools home improvement",
+        "tools",
+        "工具",
+        "家装"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "measure",
+        "install",
+        "assemble",
+        "operate",
+        "maintain",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "hand tool",
+        "home improvement",
+        "tool organizer"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "toys": {
+      "label": "Toys & Games",
+      "route": "toys_play",
+      "aliases": [
+        "toys games",
+        "toys",
+        "玩具"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "assemble",
+        "play",
+        "store",
+        "clean",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "toy storage",
+        "building set",
+        "toy organization"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "video_games": {
+      "label": "Video Games",
+      "route": "gaming",
+      "aliases": [
+        "video games",
+        "gaming",
+        "游戏"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "install",
+        "operate",
+        "store",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "gaming accessory",
+        "controller storage",
+        "console organizer"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "music_instruments": {
+      "label": "Musical Instruments",
+      "route": "music_instrument",
+      "aliases": [
+        "musical instruments",
+        "instrument",
+        "乐器"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "assemble",
+        "wear",
+        "operate",
+        "clean",
+        "maintain",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "instrument accessory",
+        "music stand",
+        "instrument case"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "luggage": {
+      "label": "Luggage & Travel Gear",
+      "route": "commute_travel",
+      "aliases": [
+        "luggage travel gear",
+        "luggage",
+        "行李",
+        "旅行"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "choose",
+        "pack",
+        "carry",
+        "transport",
+        "open",
+        "protect",
+        "clean"
+      ],
+      "keyword_seeds": [
+        "travel organizer",
+        "packing cube",
+        "luggage accessory"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    },
+    "generic": {
+      "label": "generic",
+      "route": "generic",
+      "aliases": [
+        "generic",
+        "其他",
+        "未分类"
+      ],
+      "priority": "physical",
+      "focus_actions": [
+        "open",
+        "prepare",
+        "clean",
+        "store",
+        "carry",
+        "install",
+        "operate",
+        "maintain",
+        "wear",
+        "dispose",
+        "transport",
+        "choose",
+        "assemble",
+        "measure",
+        "protect"
+      ],
+      "keyword_seeds": [
+        "general product",
+        "multi use",
+        "organizer"
+      ],
+      "compliance_risks": [
+        "不得编造认证/功效",
+        "品牌/外观/专利需单独核查"
+      ]
+    }
+  },
+  "routing_note": "category registry maps top-level Amazon categories to action routes; subcategory overrides may add constraints"
+}

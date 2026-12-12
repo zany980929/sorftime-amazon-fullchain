@@ -1,0 +1,29 @@
+{
+  "schema_version": "amz-business-profiles-v1",
+  "profiles": {
+    "jingpu": {
+      "label": "精铺",
+      "daily_budget_cap_usd": [10, 20],
+      "test_days": [7, 14],
+      "min_review_validation": [10, 30],
+      "max_loss_weeks": [2, 4],
+      "rank_monitor": "weekly",
+      "sourcing_depth": "现货/小单",
+      "primary_stop_loss": "现金流与低效SKU",
+      "review_floor": 10,
+      "require_brand_assets": false
+    },
+    "jingpin": {
+      "label": "精品",
+      "daily_budget_cap_usd": [30, 100],
+      "test_days": [21, 45],
+      "min_review_validation": [50, 150],
+      "max_loss_weeks": [8, 12],
+      "rank_monitor": "weekly_and_daily_anomaly",
+      "sourcing_depth": "打样/改模/深度验厂",
+      "primary_stop_loss": "品牌/产品质量/长期利润",
+      "review_floor": 50,
+      "require_brand_assets": true
+    }
+  }
+}

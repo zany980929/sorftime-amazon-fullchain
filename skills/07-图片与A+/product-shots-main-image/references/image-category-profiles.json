@@ -1,0 +1,17 @@
+{
+  "toys": {
+    "patterns": ["toys", "building sets", "building blocks", "magnetic tiles", "lego"],
+    "secondary_types": ["Infographic", "Multi-angle", "Detail Shot", "Size Reference", "Lifestyle"],
+    "variant_module_default": false
+  },
+  "electronics": {
+    "patterns": ["electronics", "appliance", "charger", "heated mug"],
+    "secondary_types": ["Infographic", "Multi-angle", "Detail Shot", "Size Reference", "Lifestyle"],
+    "variant_module_default": true
+  },
+  "general": {
+    "patterns": [],
+    "secondary_types": ["Infographic", "Multi-angle", "Detail Shot", "Lifestyle"],
+    "variant_module_default": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tool": "product_customers_say",
+  "params": {
+    "asin": "B0G2KJ8V5R",
+    "site": "US"
+  },
+  "returncode": 0,
+  "stdout": "{\"data\": \"No relevant data.\", \"format\": \"raw_text\", \"hint\": \"Response is non-JSON text. Parsed as raw.\"}\n",
+  "stderr": ""
+}

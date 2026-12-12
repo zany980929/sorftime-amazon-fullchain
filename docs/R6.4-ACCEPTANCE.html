@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon 卖家全链路 Skill · R6.4 验收</title>
+<style>
+:root{--ink:#162033;--muted:#64748b;--line:#dbe4f0;--bg:#f4f7fb;--card:#fff;--blue:#2563eb;--green:#16a34a;--amber:#d97706;--red:#dc2626}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#eef5ff 0,#f7f9fc 340px);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:34px 20px 60px}.hero{display:grid;grid-template-columns:1fr 230px;gap:28px;align-items:center;background:#14233b;color:#fff;border-radius:22px;padding:34px;box-shadow:0 18px 60px rgba(20,35,59,.2)}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#93c5fd;font-weight:700}.hero h1{margin:8px 0 10px;font-size:36px;line-height:1.25}.hero p{margin:0;color:#cbd5e1;max-width:760px}.score{width:190px;height:190px;border-radius:50%;background:conic-gradient(#4ade80 0 95%,#334155 95% 100%);display:grid;place-items:center;margin:auto;position:relative}.score:after{content:"";position:absolute;inset:15px;background:#14233b;border-radius:50%}.score div{position:relative;z-index:1;text-align:center}.score b{font-size:48px;display:block;line-height:1}.score span{font-size:12px;color:#cbd5e1}.section{margin-top:26px}.section h2{font-size:22px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi,.card,.tablebox{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 6px 24px rgba(15,23,42,.05)}.kpi{padding:18px}.kpi b{font-size:29px;display:block}.kpi span{color:var(--muted);font-size:13px}.two{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.card{padding:20px}.card h3{margin:0 0 10px;font-size:17px}.badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}.pass{background:#dcfce7;color:#166534}.warn{background:#fef3c7;color:#92400e}.fail{background:#fee2e2;color:#991b1b}.muted{color:var(--muted)}table{width:100%;border-collapse:collapse}.tablebox{overflow:hidden}.tablebox table{background:#fff}.th,.td{padding:12px 14px;border-bottom:1px solid #edf1f6;text-align:left;vertical-align:top}.th{background:#eef4ff;font-size:13px;color:#334155}.bar{height:9px;border-radius:99px;background:#e2e8f0;overflow:hidden;margin-top:7px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#22c55e)}.list{margin:0;padding-left:18px}.list li{margin:7px 0}.links{display:flex;flex-wrap:wrap;gap:10px}.links a{color:#1d4ed8;text-decoration:none;background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 12px;font-weight:600}.foot{margin-top:26px;color:var(--muted);font-size:13px}@media(max-width:850px){.hero,.two{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:28px}}@media(max-width:520px){.grid{grid-template-columns:1fr}.wrap{padding:16px 12px 40px}.hero{padding:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Sorftime zany · 2026-12-05</div>
+      <h1>Amazon 卖家全链路 Skill<br>R6.4 Calibration 验收</h1>
+      <p>本轮不是继续增加“看起来完整”的模块，而是修复 R6.3 外部审计的五个扣分项：真实 STR 校准、专利详情降级、全类目批跑、动作证据比例、供应链报价闸门。</p>
+    </div>
+    <div class="score"><div><b>95</b><span>内部自评 / 100</span></div></div>
+  </section>
+
+  <section class="section">
+    <div class="grid">
+      <div class="kpi"><b>271</b><span>离线测试通过</span></div>
+      <div class="kpi"><b>15/15</b><span>随包样例通过</span></div>
+      <div class="kpi"><b>31</b><span>一级类目注册路由</span></div>
+      <div class="kpi"><b>279</b><span>全类目批跑槽位</span></div>
+    </div>
+  </section>
+
+  <section class="section two">
+    <div class="card">
+      <h2 style="margin-top:0">扣分项修复结果</h2>
+      <table>
+        <tr><th class="th">R6.3 问题</th><th class="th">R6.4 处理</th><th class="th">状态</th></tr>
+        <tr><td class="td">90 条广告规则没有真实 STR 校准层</td><td class="td">STR 导入、四桶、标签准确率/召回率、字段可评估率；广告决策可读取校准闸门</td><td class="td"><span class="badge pass">已补</span><br><span class="muted">真实 STR 仍需用户数据</span></td></tr>
+        <tr><td class="td">专利 MCP server_error 不降级</td><td class="td">MCP → API → CLI；可重试错误降级，认证/额度停止；空详情不算成功</td><td class="td"><span class="badge pass">已补</span><br><span class="muted">离线回归验证</span></td></tr>
+        <tr><td class="td">31 类目只是路由覆盖</td><td class="td">279 槽位计划、预算估算、结果合并、OBSERVED 覆盖、missing 清单</td><td class="td"><span class="badge pass">协议完成</span><br><span class="muted">未全量实跑</span></td></tr>
+        <tr><td class="td">动作证据比例未量化</td><td class="td">OBSERVED/DERIVED/HYPOTHESIS 比例；SAMPLE 需 OBSERVED ≥40%</td><td class="td"><span class="badge pass">已补</span></td></tr>
+        <tr><td class="td">供应链没有报价闭环</td><td class="td">规格、价格、币种、MOQ、有效期批量闸门 + 供应商问题清单</td><td class="td"><span class="badge pass">已补</span><br><span class="muted">待真实书面报价</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>评分拆解</h3>
+      <div>全链路覆盖 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+      <div style="margin-top:12px">证据真实性 <b>20/20</b><div class="bar"><i style="width:100%"></i></div></div>
+      <div style="margin-top:12px">动作与选品 <b>19/20</b><div class="bar"><i style="width:95%"></i></div></div>
+      <div style="margin-top:12px">广告校准 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+      <div style="margin-top:12px">供应链利润 <b>14/15</b><div class="bar"><i style="width:93.3%"></i></div></div>
+      <div style="margin-top:12px">交付工程 <b>9/10</b><div class="bar"><i style="width:90%"></i></div></div>
+    </div>
+  </section>
+
+  <section class="section two">
+    <div class="card">
+      <h2 style="margin-top:0">硬闸门验证</h2>
+      <ul class="list">
+        <li><b>无 STR：</b>B0FN7K5Y69 原始数据只有商品、关键词和流量页，没有广告 Search Term Report；输出 <span class="badge fail">BLOCKED</span>，不把搜索量冒充广告数据。</li>
+        <li><b>校准失败：</b>Accuracy &lt; 0.8 时输出 <span class="badge warn">DEGRADED</span>，广告引擎冻结竞价/预算/否词动作。</li>
+        <li><b>动作证据：</b>OBSERVED 占比低于 40% 时禁止 SAMPLE；假设只能进入探索池。</li>
+        <li><b>专利失败：</b>三通道全失败输出 <span class="badge warn">DEGRADED / DATA_UNAVAILABLE</span>，退出码 3，不写成“无风险”。</li>
+        <li><b>供应商低价：</b>宠物喂食器 745151081263 尺寸不匹配，虽 ¥25 也不得进入利润模型或报价排名。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>仍未完成的真实数据</h3>
+      <ul class="list">
+        <li>没有 Seller Central 真实 STR，广告校准只完成逻辑与样例回归。</li>
+        <li>279 个槽位是全类目批跑计划，未全量消耗点数实跑。</li>
+        <li>没有新增付费专利请求；专利降级由 mock + 单元测试验证。</li>
+        <li>1688 报价仍需供应商逐项书面确认尺寸、材质、包装和 MOQ。</li>
+      </ul>
+      <p class="muted">这些缺口保留在 5 分扣分中，不用“已覆盖”掩盖。</p>
+    </div>
+  </section>
+
+  <section class="section card">
+    <h2 style="margin-top:0">验收与样例文件</h2>
+    <div class="links">
+      <a href="R6.4-VERIFICATION/summary.json">验证摘要 JSON</a>
+      <a href="R6.4-DEMO/ad-calibration-fixture.json">STR 校准样例</a>
+      <a href="R6.4-DEMO/b0fn7k5y69-no-str.json">B0FN7K5Y69 无 STR 阻断</a>
+      <a href="R6.4-DEMO/category-batch-plan.json">279 槽位批跑计划</a>
+      <a href="R6.4-DEMO/action-score-open-can.json">动作证据比例</a>
+      <a href="R6.4-DEMO/quote-gate-pet-feeder.json">供应商报价闸门</a>
+      <a href="R6.4-DEMO/patent-fallback-degraded.json">专利 DEGRADED 样例</a>
+    </div>
+  </section>
+
+  <p class="foot">内部自评 95/100；上一轮外部审计为 92/100，两者口径不同。最终版本是否值得交付，以真实数据回放和卖家可执行性为准，不以自评分代替外部验收。</p>
+  <p class="foot">Sorftime zany——19123091350 · 数据服务入口：https://www.sorftime.com/zh-CN/plug/installdoc?tag=QURKV0Qy</p>
+</div>
+</body>
+</html>

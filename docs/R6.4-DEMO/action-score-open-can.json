@@ -1,0 +1,49 @@
+{
+  "status": "READY",
+  "action_score": 83.0,
+  "evidence_confidence": 1.0,
+  "evidence_counts": {
+    "observed": 2,
+    "derived": 0,
+    "hypothesis": 0
+  },
+  "evidence_ratios": {
+    "observed": 1.0,
+    "derived": 0.0,
+    "hypothesis": 0.0
+  },
+  "observed_ratio": 1.0,
+  "sample_eligible": true,
+  "sample_policy": "SAMPLE 需要 action_score>=75、OBSERVED 占比>=40% 且至少一条 OBSERVED；HYPOTHESIS 只能进入探索池",
+  "nodes": [
+    {
+      "action_id": "A1",
+      "action_name": "把拉环拉起",
+      "action_score": 83.0,
+      "components": {
+        "frequency": 4.0,
+        "severity": 5.0,
+        "willingness": 4.0,
+        "low_complexity": 4.0,
+        "clarity": 5.0,
+        "difference": 4.0,
+        "cross_platform_evidence": 2.0,
+        "risk_safety": 5.0
+      },
+      "evidence_factor": 1.0,
+      "evidence_ratios": {
+        "observed": 1.0,
+        "derived": 0.0,
+        "hypothesis": 0.0
+      },
+      "evidence_counts": {
+        "observed": 2,
+        "derived": 0,
+        "hypothesis": 0
+      },
+      "observed_ratio": 1.0,
+      "sample_eligible": true,
+      "sample_block_reason": null
+    }
+  ]
+}

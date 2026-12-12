@@ -1,0 +1,22 @@
+{
+  "general": {
+    "required_fields": ["dimensions_cm", "pack_count", "material", "package_type"],
+    "boolean_fields": [],
+    "required_true_fields": []
+  },
+  "food_container": {
+    "required_fields": ["capacity_oz", "dimensions_cm", "pack_count", "lid_included", "microwave_safe", "freezer_safe", "dishwasher_safe", "food_contact_docs"],
+    "boolean_fields": ["lid_included", "microwave_safe", "freezer_safe", "dishwasher_safe", "food_contact_docs"],
+    "required_true_fields": ["lid_included", "microwave_safe", "freezer_safe", "dishwasher_safe", "food_contact_docs"]
+  },
+  "toy": {
+    "required_fields": ["dimensions_cm", "pack_count", "material", "age_range", "small_parts_hazard", "assembly_required", "package_type"],
+    "boolean_fields": ["small_parts_hazard", "assembly_required"],
+    "required_true_fields": []
+  },
+  "electronics": {
+    "required_fields": ["dimensions_cm", "pack_count", "voltage", "battery_type", "certification", "package_type"],
+    "boolean_fields": [],
+    "required_true_fields": []
+  }
+}

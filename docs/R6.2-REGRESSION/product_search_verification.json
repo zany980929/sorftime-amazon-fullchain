@@ -1,0 +1,63 @@
+{
+  "keyword": "magnetic tiles",
+  "item_count": 20,
+  "top10": [
+    {
+      "asin": "B0G2KJ8V5R",
+      "title": "LEGO Snowman Ornaments 40812 ",
+      "brand": "LEGO"
+    },
+    {
+      "asin": "B00AU56C5W",
+      "title": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+",
+      "brand": "PicassoTiles"
+    },
+    {
+      "asin": "B0CX4RLCXW",
+      "title": "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set – Bold Colors, The Original Magnetic Building Brand",
+      "brand": "MAGNA-TILES"
+    },
+    {
+      "asin": "B07WJJF8PB",
+      "title": "LEGO DUPLO Brick Box 10913",
+      "brand": "LEGO"
+    },
+    {
+      "asin": "B0F6CSQPH1",
+      "title": "Silicone Magnetic Balls Fidget Toys for Adults & Teens,4PCS Stress Relief Sensory Toys for Autism ADHD Anxiety,Fun Textures Gadgets,Office Desk Toy,Stocking Stuffers for Men Women Teen Gifts",
+      "brand": "luckdoor"
+    },
+    {
+      "asin": "B0BLJ4FDT4",
+      "title": "LEGO Creator 3 in 1 Space Shuttle Toys - Space Toys Building Set for Boys & Girls, Ages 6+ - Option to Build 2 Spaceships or Astronaut - Educational Gift for Kids Birthday & Holidays - 31134",
+      "brand": "LEGO"
+    },
+    {
+      "asin": "B0G2STSGW3",
+      "title": "LEGO Star Wars Gingerbread AT-AT Walker 40806 ",
+      "brand": "LEGO"
+    },
+    {
+      "asin": "B0CHJTD1FS",
+      "title": "Magnetic Building Blocks Large, 1.65 inch Stacking Cubes for Toddlers",
+      "brand": "Pairez Toys"
+    },
+    {
+      "asin": "B000CBSNKQ",
+      "title": "MAGNA-TILES Classic 32-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+      "brand": "MAGNA-TILES"
+    },
+    {
+      "asin": "B0D8BK5YSQ",
+      "title": "Skillmatics I Can Write – Disney Princess, Christmas Gift for Kids",
+      "brand": "Skillmatics"
+    }
+  ],
+  "contains_required_brands": {
+    "LEGO": true,
+    "PicassoTiles": true,
+    "MAGNA-TILES": true
+  },
+  "forbidden_hits": [],
+  "relevance_status": "PASS"
+}

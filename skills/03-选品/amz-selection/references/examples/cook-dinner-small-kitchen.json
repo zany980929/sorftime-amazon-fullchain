@@ -1,0 +1,209 @@
+{
+  "schema_version": "amz-action-graph-v1",
+  "scenario_id": "EX-COOK-001",
+  "scenario": "租房小厨房做一顿家常饭",
+  "environment": "小厨房/出租房/不能打孔",
+  "trigger": "下班后做饭",
+  "personas": [
+    {
+      "persona_id": "P1",
+      "name": "租房上班族",
+      "constraints": [
+        "厨房小",
+        "时间紧",
+        "不想洗太多"
+      ],
+      "skill_level": "novice"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_type": "review",
+      "summary": "small kitchen makes washing and chopping frustrating",
+      "url": "https://example.com/kitchen-review"
+    }
+  ],
+  "nodes": [
+    {
+      "action_id": "A1",
+      "name": "洗菜",
+      "sequence": 1,
+      "category": "prep",
+      "goal": "把蔬菜洗干净",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水槽或盆"
+      ],
+      "objects": [
+        "蔬菜",
+        "水",
+        "滤篮"
+      ],
+      "persona_refs": [
+        "P1"
+      ],
+      "constraints": [
+        "水槽小"
+      ],
+      "success_condition": "蔬菜无明显泥土",
+      "frictions": [
+        {
+          "friction_id": "F1",
+          "type": "environmental",
+          "description": "水花外溅，台面二次污染",
+          "persona_refs": [
+            "P1"
+          ],
+          "frequency": 4,
+          "severity": 5,
+          "willingness": 4,
+          "complexity": 2,
+          "clarity": 5,
+          "difference": 4,
+          "cross_platform_evidence": 2,
+          "compliance_risk": 1,
+          "evidence_level": "observed",
+          "evidence_refs": [
+            "E1"
+          ],
+          "workarounds": [
+            {
+              "workaround_id": "W1",
+              "description": "用盆接水、毛巾挡水",
+              "evidence_level": "observed",
+              "evidence_refs": [
+                "E1"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "opportunity_id": "O1",
+              "name": "折叠沥水挡水篮",
+              "mechanism": "把清洗和沥水收纳合到一起",
+              "feature": "可折叠、可挂墙、接水盘",
+              "why_now": "小厨房用户需要减少台面占用",
+              "risk": [
+                "需要样品验证"
+              ],
+              "amazon_keywords": [
+                "sink strainer with splash guard",
+                "foldable washing basket"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "材料",
+                "尺寸",
+                "清洁"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "目标人物实测"
+              ],
+              "evidence_level": "observed",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action_id": "A2",
+      "name": "切菜",
+      "sequence": 2,
+      "category": "prep",
+      "goal": "把菜切到可烹饪大小",
+      "depends_on": [
+        "A1"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": true,
+      "loop_back_to": null,
+      "preconditions": [
+        "有刀",
+        "有砧板",
+        "有稳定台面"
+      ],
+      "objects": [
+        "刀",
+        "砧板",
+        "蔬菜"
+      ],
+      "persona_refs": [
+        "P1"
+      ],
+      "constraints": [
+        "台面小"
+      ],
+      "success_condition": "大小一致",
+      "frictions": [
+        {
+          "friction_id": "F2",
+          "type": "physical",
+          "description": "砧板滑动，切菜不稳",
+          "persona_refs": [
+            "P1"
+          ],
+          "frequency": 4,
+          "severity": 5,
+          "willingness": 4,
+          "complexity": 2,
+          "clarity": 5,
+          "difference": 4,
+          "cross_platform_evidence": 2,
+          "compliance_risk": 1,
+          "evidence_level": "derived",
+          "evidence_refs": [],
+          "workarounds": [
+            {
+              "workaround_id": "W2",
+              "description": "用湿布垫砧板",
+              "evidence_level": "derived",
+              "evidence_refs": []
+            }
+          ],
+          "opportunities": [
+            {
+              "opportunity_id": "O2",
+              "name": "可折叠固定砧板",
+              "mechanism": "用边缘卡住水槽或台面",
+              "feature": "可折叠、底部防滑、带导水槽",
+              "why_now": "小台面用户需要稳定和安全",
+              "risk": [
+                "需要样品验证"
+              ],
+              "amazon_keywords": [
+                "collapsible cutting board",
+                "over sink cutting board"
+              ],
+              "competitor_asins": [],
+              "supplier_questions": [
+                "材料",
+                "尺寸",
+                "清洁"
+              ],
+              "patent_questions": [
+                "外观",
+                "结构"
+              ],
+              "sample_tests": [
+                "目标人物实测"
+              ],
+              "evidence_level": "derived",
+              "evidence_refs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

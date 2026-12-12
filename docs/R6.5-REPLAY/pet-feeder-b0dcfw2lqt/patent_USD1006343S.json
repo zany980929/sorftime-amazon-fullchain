@@ -1,0 +1,6 @@
+{
+  "error": true,
+  "status": "server_error",
+  "message": "An error occurred invoking 'patent_request'.",
+  "hint": "Check parameter names, required fields, and tool availability. Retry or contact Sorftime support."
+}

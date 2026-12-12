@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-12-05",
+  "business_profile": "jingpin",
+  "product_stage": "growth",
+  "target_acos": 0.25,
+  "breakeven_acos": 0.35,
+  "daily_budget": 20,
+  "spend_today": 10,
+  "inventory_days": 30,
+  "baseline_ctr": 0.004,
+  "baseline_cvr": 0.05,
+  "search_term_rows": [
+    {"search_term": "tote bag for women", "impressions": 1000, "clicks": 40, "orders": 2, "spend": 20, "sales": 54},
+    {"search_term": "clear stadium bag", "impressions": 200, "clicks": 20, "orders": 0, "spend": 8, "sales": 0}
+  ],
+  "keyword_snapshots": [
+    {"keyword": "tote bag for women", "impressions": 1200, "clicks": 50, "orders": 3, "spend": 25, "sales": 81, "previous_rank": 8, "current_rank": 12, "previous_natural_clicks": 20, "natural_clicks": 18, "cvr": 0.06}
+  ],
+  "placements": {
+    "TOS": {"cpc": 0.8, "cvr": 0.08, "share": 0.2},
+    "ROS": {"cpc": 0.4, "cvr": 0.04, "share": 0.5},
+    "PP": {"cpc": 0.2, "cvr": 0.02, "share": 0.1}
+  },
+  "listing_signals": {"ctr": 0.004, "cvr": 0.06, "rating": 4.6, "review_count": 80, "main_image_score": 70, "a_plus": true, "video": false}
+}

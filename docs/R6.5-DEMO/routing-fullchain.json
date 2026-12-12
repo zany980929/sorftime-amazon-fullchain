@@ -1,0 +1,67 @@
+{
+  "schema_version": "amz-routing-decision-v1",
+  "task_type": "product_selection",
+  "profile": "product_selection",
+  "mode": "FULLCHAIN_STAGED",
+  "estimated_credits": 90.0,
+  "budget_credits": 200.0,
+  "all_skills_invoked": false,
+  "selected_skills": [
+    "amz-fullchain-jtbd",
+    "amz-offplatform-demand-radar",
+    "amz-market-analysis",
+    "amz-selection",
+    "sorftime-patent-risk",
+    "amz-supply-chain",
+    "amz-profit-calc",
+    "amz-cpc-keywords"
+  ],
+  "skills": [
+    {
+      "name": "amz-fullchain-jtbd",
+      "stage": "G0"
+    },
+    {
+      "name": "amz-offplatform-demand-radar",
+      "stage": "G0.5"
+    },
+    {
+      "name": "amz-market-analysis",
+      "stage": "G2"
+    },
+    {
+      "name": "amz-selection",
+      "stage": "G3"
+    },
+    {
+      "name": "sorftime-patent-risk",
+      "stage": "G4"
+    },
+    {
+      "name": "amz-supply-chain",
+      "stage": "G5"
+    },
+    {
+      "name": "amz-profit-calc",
+      "stage": "G5"
+    },
+    {
+      "name": "amz-cpc-keywords",
+      "stage": "G7"
+    }
+  ],
+  "stages": [
+    "G0",
+    "G0.5",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G7"
+  ],
+  "unselected_package_skills": 11,
+  "can_continue": true,
+  "hard_stop_policy": "任一硬闸门失败时停止该阶段及后续高成本调用；不得为了跑完全链路而跳过闸门。",
+  "status": "READY",
+  "message": "路由通过；按阶段执行，每阶段出口仍需 evidence。"
+}

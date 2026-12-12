@@ -1,0 +1,24 @@
+{
+  "schema_version": "amz-call-governor-stress-v1",
+  "status": "PASS",
+  "simulation_only": true,
+  "scenarios": {
+    "cache_hit": {
+      "first": "OK",
+      "second": "CACHED",
+      "upstream_calls": 1
+    },
+    "budget_stop": "BLOCKED_BUDGET",
+    "failure_not_cached": "FAILED",
+    "duplicate_inflight": {
+      "statuses": [
+        "CACHED",
+        "OK"
+      ],
+      "upstream_calls": 1
+    },
+    "channel_consistency_match": "MATCH",
+    "channel_consistency_mismatch": "MISMATCH"
+  },
+  "claim_boundary": "离线预算/缓存/并发模拟，不等同于真实 MCP 压力测试；真实压力测试需配置小流量预算后执行。"
+}

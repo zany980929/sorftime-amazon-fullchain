@@ -1,0 +1,20 @@
+{
+  "schema_version": "amz-routing-policy-v1",
+  "default_profile": "minimal",
+  "profiles": {
+    "product_lookup": {"mode":"SINGLE","estimated_credits":2,"skills":[{"name":"sorftime-seller-agent","stage":"G3"}]},
+    "market_analysis": {"mode":"COMPOSED","estimated_credits":20,"skills":[{"name":"sorftime-seller-agent","stage":"G2"},{"name":"amz-market-analysis","stage":"G2"}]},
+    "listing_optimization": {"mode":"COMPOSED","estimated_credits":20,"skills":[{"name":"sorftime-seller-agent","stage":"G3"},{"name":"amz-voc-analysis","stage":"G0.5"},{"name":"amz-listing-creator","stage":"G7"},{"name":"amz-image-creator","stage":"G7"}]},
+    "ad_optimization": {"mode":"COMPOSED","estimated_credits":18,"skills":[{"name":"sorftime-seller-agent","stage":"G3"},{"name":"amz-cpc-keywords","stage":"G7"},{"name":"amz-ad-planning","stage":"G8"},{"name":"amz-competitor-monitor","stage":"G9"}]},
+    "product_selection": {"mode":"FULLCHAIN_STAGED","estimated_credits":90,"skills":[{"name":"amz-fullchain-jtbd","stage":"G0"},{"name":"amz-offplatform-demand-radar","stage":"G0.5"},{"name":"amz-market-analysis","stage":"G2"},{"name":"amz-selection","stage":"G3"},{"name":"sorftime-patent-risk","stage":"G4"},{"name":"amz-supply-chain","stage":"G5"},{"name":"amz-profit-calc","stage":"G5"},{"name":"amz-cpc-keywords","stage":"G7"}]},
+    "fullchain": {"mode":"FULLCHAIN_STAGED","estimated_credits":120,"skills":[{"name":"amz-fullchain-jtbd","stage":"G0"},{"name":"amz-offplatform-demand-radar","stage":"G0.5"},{"name":"amz-market-analysis","stage":"G2"},{"name":"amz-selection","stage":"G3"},{"name":"sorftime-patent-risk","stage":"G4"},{"name":"amz-supply-chain","stage":"G5"},{"name":"amz-profit-calc","stage":"G5"},{"name":"amz-cpc-keywords","stage":"G7"},{"name":"amz-listing-creator","stage":"G7"},{"name":"amz-image-creator","stage":"G7"},{"name":"amz-ad-planning","stage":"G8"},{"name":"amz-voc-analysis","stage":"G0.5"},{"name":"amz-competitor-monitor","stage":"G9"}]},
+    "minimal": {"mode":"SINGLE","estimated_credits":2,"skills":[{"name":"sorftime-seller-agent","stage":"G3"}]}
+  },
+  "hard_gate_prefixes": {
+    "G3": ["G3_", "MARKET_DATA_UNAVAILABLE"],
+    "G4": ["G4_", "PATENT_HIGH", "PATENT_DATA_UNAVAILABLE"],
+    "G5": ["G5_", "SUPPLY_NOT_QUALIFIED", "PROFIT_BLOCKED"],
+    "G7": ["G7_", "LISTING_POLICY_BLOCKED"],
+    "G8": ["G8_", "AD_DATA_UNAVAILABLE"]
+  }
+}

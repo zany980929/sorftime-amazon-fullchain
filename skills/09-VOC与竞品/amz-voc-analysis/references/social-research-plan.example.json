@@ -1,0 +1,28 @@
+{
+  "scenario": "Ember Mug 3 battery and charging reliability",
+  "run_id": "ember-mug-social-r47",
+  "platforms": ["reddit", "quora"],
+  "product_terms": ["ember", "smart mug", "heated mug", "coffee mug"],
+  "scenario_terms": ["battery", "charging", "reliability", "temperature", "dishwasher"],
+  "noise_terms": ["car battery", "phone battery", "laptop battery", "ipad battery", "power bank"],
+  "queries": {
+    "reddit": [
+      {"query": "Ember mug battery problem", "type": "brand_pain"},
+      {"query": "Ember mug charging issue", "type": "brand_pain"},
+      {"query": "smart heated coffee mug reliability", "type": "product_pain"},
+      {"query": "self heating coffee mug worth it", "type": "purchase_intent"},
+      {"query": "slow coffee drinker hot coffee solution", "type": "scenario"},
+      {"query": "Ember mug dishwasher battery", "type": "safety_scenario"}
+    ],
+    "quora": [
+      {"query": "why does my heated coffee mug battery die", "type": "question"},
+      {"query": "is a self heating coffee mug worth it", "type": "purchase_intent"},
+      {"query": "how long should a heated mug stay hot", "type": "scenario"}
+    ]
+  },
+  "max_results": 40,
+  "max_per_source": 3,
+  "details_per_platform": 4,
+  "discussion_pages": 1,
+  "import_files": []
+}

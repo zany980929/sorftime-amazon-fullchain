@@ -1,0 +1,6 @@
+{
+  "product_type": "digital calendar display",
+  "required_attributes": ["brand", "model_number", "dimensions", "material", "power_source", "connectivity"],
+  "forbidden_claims": ["works with every calendar", "100% no risk", "waterproof"],
+  "high_risk_categories": ["electronics", "battery", "food_contact"]
+}

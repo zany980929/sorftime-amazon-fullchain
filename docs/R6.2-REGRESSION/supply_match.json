@@ -1,0 +1,61 @@
+{
+  "qualified_for_profit_calc": false,
+  "checks": [
+    {
+      "field": "dimensions_cm",
+      "status": "UNKNOWN",
+      "target": [
+        16.1,
+        13.89,
+        6.4
+      ],
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "pack_count",
+      "status": "UNKNOWN",
+      "target": 1,
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "material",
+      "status": "UNKNOWN",
+      "target": null,
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "age_range",
+      "status": "UNKNOWN",
+      "target": "6+",
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "small_parts_hazard",
+      "status": "UNKNOWN",
+      "target": null,
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "assembly_required",
+      "status": "UNKNOWN",
+      "target": null,
+      "candidate": null,
+      "note": "missing required data"
+    },
+    {
+      "field": "package_type",
+      "status": "UNKNOWN",
+      "target": null,
+      "candidate": null,
+      "note": "missing required data"
+    }
+  ],
+  "blocking_count": 7,
+  "conclusion": "NOT_QUALIFIED",
+  "note": "A qualified result still requires sample inspection, packaging confirmation and supplier diligence."
+}

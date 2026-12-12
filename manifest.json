@@ -1,0 +1,2349 @@
+{
+  "manifest_version": 3,
+  "package_version": "2026-12-05-R6.5.3",
+  "skills": {
+    "sorftime-data-cli": {
+      "path": "skills/00-Sorftime数据层/sorftime-data-cli",
+      "tree_sha256": "ada06faf3caf3942a7c18d02f9aac4cbb2a98a475a456eab191070c9822d3656",
+      "file_count": 40,
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "06a5818fa801b5eb259f5f9c8b2586580655021daa0e20e5ebdd858b2d1609c6"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "835d3c283fa36b97426334c7ce1ca5505d7c773933ed35ea5e0fe88ea213c024"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "b3bfd18b76158e61dc6187a73b861c583ae3c566b64f90b40485907857e4987b"
+        },
+        {
+          "path": "GITHUB-MAINTENANCE.md",
+          "sha256": "39f0ff41049c0c4f8786b6e41bfc35e74b20d42155de72cb0262c60c15e33563"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "6ef1a1aefb584285d3e0c641089c9c83ab823504309065fef180caef98062258"
+        },
+        {
+          "path": "README.md",
+          "sha256": "fce158480caab8105d3d93e2c081d430f742b593afd279b36575625415eeed7a"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "01de5e03aab6b47c644d03a54a86b1c1ba5c085272e85b4fad63648be38a9367"
+        },
+        {
+          "path": "SUPPORT.md",
+          "sha256": "f0ea1c2e6c7bed226a84a103bc265250871cbbe950a08c8a299fed973732dc24"
+        },
+        {
+          "path": "_meta.json",
+          "sha256": "9df6b99583f86b61868ab299cc97809af376e8519d424c6def4999bbfc847b75"
+        },
+        {
+          "path": "resources/1688-api.md",
+          "sha256": "2a3df47a32fe39ffaa587dee5d7bc865e121031f3446f4c3408bfed6f2598089"
+        },
+        {
+          "path": "resources/_common.md",
+          "sha256": "4223760fd46abd63097b8357a1b44ff05f70baddcfc8c29b1ffd684082277c90"
+        },
+        {
+          "path": "resources/_endpoints-index.md",
+          "sha256": "ad3ef9d016c12a29f44f064b84be32d067dacd3bf2e467a5abd7cd436822e129"
+        },
+        {
+          "path": "resources/_field_aliases.md",
+          "sha256": "0cdb73cc0c06fc08cb59df9aa8142b3f2c76e96cb09d83758eb3a4ff8a7a606e"
+        },
+        {
+          "path": "resources/account.md",
+          "sha256": "f1b5e22646a4d7ea5edf61b2339c9c0536316248b6252c8b9c105e46f6313ff9"
+        },
+        {
+          "path": "resources/amazon-ai-api.md",
+          "sha256": "8c4a516512be8413ca9eb3bb06bdee73a7eeccd81d59ad2477059f715d3233bb"
+        },
+        {
+          "path": "resources/amazon-alexa-api.md",
+          "sha256": "6fdb09dddb03d945edf8f65492ca7c00411df7709df4c660f27c3155ea770ddf"
+        },
+        {
+          "path": "resources/amazon-category-api.md",
+          "sha256": "80a80743b88471bb985d09c28575f77fb5124c51a05bb73d2b131573affe0165"
+        },
+        {
+          "path": "resources/amazon-data-types.md",
+          "sha256": "2f2695bcde9ff2d3f1441b4d235c12c35007c1cd35aac5b62e06f09cc97240a2"
+        },
+        {
+          "path": "resources/amazon-keyword-api.md",
+          "sha256": "5b89127774540e3f06c7220dbf000056ad9b0a0e57d9a3716d8f860d3c51e663"
+        },
+        {
+          "path": "resources/amazon-monitoring-api.md",
+          "sha256": "f3f3c1f3867d05f60eb25555f1ac6f554aaf8b88840b710e2adb8c9ff16ef4b1"
+        },
+        {
+          "path": "resources/amazon-product-api.md",
+          "sha256": "fe760439ce0888f5a508cf6bd37cb2576865947f7868f25d59c97cc45f6c413b"
+        },
+        {
+          "path": "resources/amazon-recipes.md",
+          "sha256": "6ccba29d7f3224bfbf21446cfb9817d8dfec2517ad82fa80a9bd6573b53c0b21"
+        },
+        {
+          "path": "resources/shopee-api.md",
+          "sha256": "eb73d185dfdfd67d3f7f23de3c602a9f976eb0e1e804a5a17f3462c07a4a8128"
+        },
+        {
+          "path": "resources/shopee-data-types.md",
+          "sha256": "72cd5ab9e3533389403689456964f7ff908fd4fb339d30d7c6cfc8661ad57395"
+        },
+        {
+          "path": "resources/social-api.md",
+          "sha256": "8c3bb60dfe262178d2d7a0e93db05e31c7276872a7613f1859a03b1eef091353"
+        },
+        {
+          "path": "resources/temu-api.md",
+          "sha256": "8e55b4f035b4a1b17af5a0c772e8d7ad0da6deb439057b76ae303042df2bdf0a"
+        },
+        {
+          "path": "resources/temu-data-types.md",
+          "sha256": "ba2cb2510fa4e64e544ef6382052569cd7c5ef7512326a3a9f4b3b65de79a92e"
+        },
+        {
+          "path": "resources/tiktok-api.md",
+          "sha256": "a24e5fe15a3345aa06f0805045f3b51811f73a1281e3a7be142631a1d00d434c"
+        },
+        {
+          "path": "resources/tiktok-data-types.md",
+          "sha256": "7b1fc033a8b4acc801b5341eaa52710d838177ed314ec8af73353e366ebb6453"
+        },
+        {
+          "path": "resources/use-cases.md",
+          "sha256": "4cf36638479ba61b0b3c09b70b0a0846328c545eb389803ea730c705e0cb2838"
+        },
+        {
+          "path": "resources/walmart-api.md",
+          "sha256": "4b922bfe1bd247ac838f59d605cdef6923c3cbb33ce37005c7f87003002b081b"
+        },
+        {
+          "path": "resources/walmart-data-types.md",
+          "sha256": "94193fe0e526a46dac61df95af1ad5dfe07b41e716acd4e0c0a98bbfd13ddc7a"
+        },
+        {
+          "path": "scripts/_lib.sh",
+          "sha256": "433a87d1e70651799b48f4d747dc687efae437beaf108b58cb8a21ca2ff225b5"
+        },
+        {
+          "path": "scripts/batch.sh",
+          "sha256": "27516d888d8a4fcece31af9ba8ef18c5714e9ebc26524cf8ff7a6ee82e24d49f"
+        },
+        {
+          "path": "scripts/call.sh",
+          "sha256": "8ee3bc02a3215cb22ddd765d65dc4f8001bc1024d2bff3daa2997a8eb1cb72cb"
+        },
+        {
+          "path": "scripts/decode.sh",
+          "sha256": "6260399e4dd42efe0c8c6db65ebc1b240fa44db31c91fcf366e46b2936131114"
+        },
+        {
+          "path": "scripts/doctor.sh",
+          "sha256": "f8b094a6dbff6d05234e883f22b74bfa287cfe838273da37d698002be507dc93"
+        },
+        {
+          "path": "scripts/gen-index.sh",
+          "sha256": "468e7841deaa97221b99215b492b09068308f8a22cd90588d1be9be72318ddd8"
+        },
+        {
+          "path": "scripts/one.sh",
+          "sha256": "01a2551467f6735ec28d5c8d6c03d977a7139d73e8cd54121397c6f9f504b789"
+        },
+        {
+          "path": "trigger-eval.json",
+          "sha256": "69693d7d2de9418d2efb2ad392ae3cc38222633dcc9e2f8a0efd07f0da53fa82"
+        }
+      ]
+    },
+    "sorftime-seller-agent": {
+      "path": "skills/00-Sorftime数据层/sorftime-seller-agent",
+      "tree_sha256": "6a75aacf7b71e5139c9d202f34d16f94e376531434fbc1ec01088486860771e8",
+      "file_count": 91,
+      "files": [
+        {
+          "path": ".env.example",
+          "sha256": "493f49c7b52f030bddbfb91d3e15ca96eb2702d76233a52625a8ead34cb56781"
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "c160f2448141ec3038ee99be06bbcdbb804c3060f6a0aa17c407257942c23c0f"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "0383eb6cefc515700b4a9321a3ed9486fe79cc3cf11d9092080e6a384b061c09"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "8fd035dfec818385bf5289488a35e7211205a8e2dca96ab53c1abfec500a43d1"
+        },
+        {
+          "path": "GITHUB-MAINTENANCE.md",
+          "sha256": "4c281e88affe77baf4319ed789bd76558131f06995e08786bd8bef4487a5a61c"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "6ef1a1aefb584285d3e0c641089c9c83ab823504309065fef180caef98062258"
+        },
+        {
+          "path": "README.md",
+          "sha256": "200d24ee1b95b3d30441b709b5d9d551f5562ea6c1f52cda379d2508a2f3ed8a"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "687dadcb8f7c4f0ef3247ca88608fc051c098cec06f2876c03e1b43fdecb5fc1"
+        },
+        {
+          "path": "SUPPORT.md",
+          "sha256": "5d58a5c532d20a8334d0d6db7c316898fa0e490fe6db7886a502c067bfbda67d"
+        },
+        {
+          "path": "assets/platform-logos.png",
+          "sha256": "f37c27fa1e24690484cb1048044f9ba1caef3335c4a476788330b9cfdbe50951"
+        },
+        {
+          "path": "config/channel.json",
+          "sha256": "e434202c24e3ef217881c85dfa8002df729898da113d909c0848e8730039d485"
+        },
+        {
+          "path": "config/platforms.json",
+          "sha256": "a35e0c60c08f0a25d46e0266b24dfad7e8304e84bd816ee14ea7f02aeb6d4ac3"
+        },
+        {
+          "path": "references/QUALITY_STANDARD.md",
+          "sha256": "e6f0bc55b01d1477f68bf1d7101b217e7e79c4c0a10f6ca6328e8e76eda6e062"
+        },
+        {
+          "path": "references/methodology-cards/_index.md",
+          "sha256": "29e8f303a18f0a36db6496aa16a61beefd1894cc2af5d2e675a3857ada6edb4c"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/blue-ocean-finder.md",
+          "sha256": "b56e1c7e39c680ef40072e8f9d8e95fcfb4b1d0ad7938e3350399cb861d36709"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/competitor-deepdive.md",
+          "sha256": "255d16a4743359576b82381ceec1a77f2ec385232a5bff1bbf4ec11a1a001e69"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/hpi-signal-scoring.md",
+          "sha256": "dd2f39454b5545b2c69c2a5007a3b36bc1ec932507787fc3234e414e429a96ce"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/keyword-strategy.md",
+          "sha256": "a336e6619ca09ca0d507509c215526896ea815df942c860e3e4d7b1e22ffad50"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/listing-audit.md",
+          "sha256": "e6eb23267e6af90248376d18a3cb817406c65e3524f36e0a1dd3ccbdd67ba4d3"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/market-panorama.md",
+          "sha256": "d2e904fa773a223375d5e04e7292ac0da57fcb85d4e01dc9fad08aa139c5327f"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/pricing-position.md",
+          "sha256": "badf3ab9980e3b768ffbfe86e0e07acc3cb9bc3a7d89b4e72c34eadb236f4722"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/review-mining.md",
+          "sha256": "9833593ce38a6c2d6a39cd2e72e469a19fe20ab6bf19dfcf09d4bfadcb95716d"
+        },
+        {
+          "path": "references/methodology-cards/comprehensive/traffic-structure.md",
+          "sha256": "dbb2ceb0520fa55a782e38f04a2405056b98204c8a2654f39513cc833ea55e36"
+        },
+        {
+          "path": "references/methodology-cards/tactical/brand-gap-entry.md",
+          "sha256": "320ec046d0c925227bc918bcec7d3670b41860101f5c054337197f643252c59e"
+        },
+        {
+          "path": "references/methodology-cards/tactical/cross-platform-gap.md",
+          "sha256": "d4e3d4c3feaff74fe09413fd7028bf64bcdb18323b53d884df022d77c1c2a4c3"
+        },
+        {
+          "path": "references/methodology-cards/tactical/fbm-arbitrage.md",
+          "sha256": "c694ec17c930b76e92145d4aec72f1f08b11ceb8452c8071ce440ae63dad5a1d"
+        },
+        {
+          "path": "references/methodology-cards/tactical/invisible-profit.md",
+          "sha256": "7aa80c20c49f08be25664f95b9ae6ba8afcd02a7db21db12147bfd159a7d413b"
+        },
+        {
+          "path": "references/methodology-cards/tactical/keyword-scatter.md",
+          "sha256": "e76a64cbeccfa645d10972bc57270d6b772fbc9ebf73af8831ec678b687763e7"
+        },
+        {
+          "path": "references/methodology-cards/tactical/lightweight-profit.md",
+          "sha256": "3cd325e76f293926dc0abfc22a537c424cd38394718e3382acf077886c25729a"
+        },
+        {
+          "path": "references/methodology-cards/tactical/low-review-winner.md",
+          "sha256": "37e2924f5dfee51e233353c4030033186f94e7f62a1546e493dd6887042e76e7"
+        },
+        {
+          "path": "references/methodology-cards/tactical/new-product-burst.md",
+          "sha256": "55e063a205179219822adcaef385aef0333bc9cc89dfaa06d0a3b5da667f718a"
+        },
+        {
+          "path": "references/methodology-cards/tactical/poor-listing-grab.md",
+          "sha256": "1a09fcacca0501f00bdeec45d7e1961c60e589d338a8a5f1fceb999519dce366"
+        },
+        {
+          "path": "references/methodology-cards/tactical/price-band-sweetspot.md",
+          "sha256": "7d1261eb841b66d8d36fb42f394014734d783fdaeecda3e1d42766084b47455b"
+        },
+        {
+          "path": "references/methodology-cards/tactical/seasonal-position.md",
+          "sha256": "468e108aa457e12c5b3b8c3bdb8443e13e3fd8d3f6d263c89f52696f7b1c60f7"
+        },
+        {
+          "path": "references/methodology-cards/tactical/variant-gap.md",
+          "sha256": "17d4cf6197837e1f9ebd0aa36917b3971006d92de40e6f90be6b72b838443555"
+        },
+        {
+          "path": "references/schema-snapshot-20261204.json",
+          "sha256": "f0ed379cc9427ba4f56c02d20e863b3e881fffbbbbdc51f0fbf0ec10f829cb88"
+        },
+        {
+          "path": "references/tiktok-categories.json",
+          "sha256": "80fe0d08f214543ccff5bdf40beccf9e5cb1ac2076dd5fd4d9e3e67adc50b438"
+        },
+        {
+          "path": "references/tiktok-rankings.json",
+          "sha256": "f4d8f342d788a993c79b86670196d0cad4b1966d9bee9f9a7fe121bfafaa50a8"
+        },
+        {
+          "path": "references/tool-matrix.md",
+          "sha256": "cab83e84feb8384d2964381bdce58bad51b1beb0b3a33b3ba249b00947a3878b"
+        },
+        {
+          "path": "references/workflows/closed-loop-selection.md",
+          "sha256": "4b8afe80e5d9a6d63837a5a4fb4f3d43001a32c94e6f18de35d72fdcf2494aa0"
+        },
+        {
+          "path": "references/workflows/flowchart-CN.md",
+          "sha256": "d6b886bd4e62752f6bb6fbf8d5fdbfbd739771c6c4f17e20e6959b58be5699bb"
+        },
+        {
+          "path": "references/workflows/flowchart-EN.md",
+          "sha256": "eaa8e945c2f1aa5e214ff11701512149db398f9884011e9890b7854328fa0171"
+        },
+        {
+          "path": "references/workflows/workflow-flowchart-CN.png",
+          "sha256": "efb0ff5584f1778d3fc66b5828e74c5048ec12b07c6c05264fddb015ce015d02"
+        },
+        {
+          "path": "references/workflows/workflow-flowchart-EN.png",
+          "sha256": "68a83aa2ce6b3a85125380ce6f3db4e9bf73ac0342a7f7936aa24eb65e9fa063"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "a88143a323a39cca9a358925291ed835f8ba9b0f6f96c3cb6a1c5a1961a38b71"
+        },
+        {
+          "path": "scripts/analyst.py",
+          "sha256": "de06a8d4efaed3c6ed1c73d10290e241da275c9a0e496009ce4332deb863b412"
+        },
+        {
+          "path": "scripts/auto_sync.py",
+          "sha256": "66c9b3f32a4b55dc81e586dab92afd7f9eae544e1c8225e21dab9fc346931195"
+        },
+        {
+          "path": "scripts/batch_deep_analysis.py",
+          "sha256": "32d731bc3ccbf22053590503c9c0ed90e9f04bb17fe4a1c25b17e1660406e715"
+        },
+        {
+          "path": "scripts/calculator.py",
+          "sha256": "e8d2edbf3d7fe482ac6f9aa805aef0fb2e13f4758750aeec24bb0d45aa9be275"
+        },
+        {
+          "path": "scripts/discover_tiktok.py",
+          "sha256": "db4b09266ef56a6e216b46f5520d33ecd8efda9e36f70fc808ed8e9023701902"
+        },
+        {
+          "path": "scripts/explorer/checkpoint-save.js",
+          "sha256": "1ccbd0973fa79ac346f50c277feaca4d28a1089604d4494176375b0de4c67c63"
+        },
+        {
+          "path": "scripts/explorer/click-nav.js",
+          "sha256": "876a6a87bcd0512acf2e5a42792bfb21af0265523f233e884b81e3a138f56eaa"
+        },
+        {
+          "path": "scripts/explorer/content-capture.js",
+          "sha256": "dca8d765632a76545191ccd84d22eccbfc3c0f114266e9a6aa19537b18d48529"
+        },
+        {
+          "path": "scripts/explorer/sidebar-extractor.js",
+          "sha256": "40ab0a3435be7ec3b8bf9f8a478b18306563b68724897b456aa93f18a4d8d332"
+        },
+        {
+          "path": "scripts/filter_50_products.py",
+          "sha256": "faac42766f5892b564e71bd7fe2ecb3f3e1896d8f154822efacbdc5c9ec7bfed"
+        },
+        {
+          "path": "scripts/healthcheck.py",
+          "sha256": "c6bcf59e89aef7ca6d5c5dbf7b6697fb03b37787b96f0a3b56be35d7e3f87afc"
+        },
+        {
+          "path": "scripts/install.py",
+          "sha256": "8231597ecce11d20e677d3f936dcde6bb37434c614d23e7af0e87166f5034a08"
+        },
+        {
+          "path": "scripts/monitor.py",
+          "sha256": "605ab05e50795937e70d3db4d79f52e98e4249a319e856a3f3b73ba34610f861"
+        },
+        {
+          "path": "scripts/persona.py",
+          "sha256": "ddbd984d1c120f2fb8c202ab1186cb83348fa10ee7016d7ff205455d5e7f8e83"
+        },
+        {
+          "path": "scripts/picker.py",
+          "sha256": "1079f3c2f4ea0f31592768f4cf528b60e84b0119b56b05a17ceaa6f44714ecfb"
+        },
+        {
+          "path": "scripts/platform_router.py",
+          "sha256": "3ae2505159b151b3e678e623e064b6a7ad145aca67ced7504249c7d93e1c8e46"
+        },
+        {
+          "path": "scripts/review_shortlist.py",
+          "sha256": "db6c8b3141fffe404d32a1c3adbab304af7c756958aa0a59226f0a8d68fbb225"
+        },
+        {
+          "path": "scripts/router.py",
+          "sha256": "6272f909d4a1ea5f9fd26294a964018902b696d281b37eebc7674977fabf90f6"
+        },
+        {
+          "path": "scripts/schema-lookup.py",
+          "sha256": "7cd8e19eb6ad2c886a53ffa95efbae3194366326d2fbf76fc6174c6ac11721a0"
+        },
+        {
+          "path": "scripts/schema_sync.py",
+          "sha256": "87ebebd8633e1cf55ae158af98666fd51fbadd20f5be2b17c60ae2c0bf460ba8"
+        },
+        {
+          "path": "scripts/sorftime_bridge.py",
+          "sha256": "606e3208e357b852d00a1d316e5830013e76c9135e4e2ac25af3da86da7e3522"
+        },
+        {
+          "path": "scripts/stage_formatter.py",
+          "sha256": "e8d1f8cf02231332c96a67e3f07b408c02c75770efa03c4d6483d32661d0e103"
+        },
+        {
+          "path": "scripts/sync_manager.py",
+          "sha256": "b994fe5d2fee04a233c49bf9bda7c5ac86c81202acdd95962a724aa89aa53ae8"
+        },
+        {
+          "path": "scripts/utils/cache.py",
+          "sha256": "21928f4f5d579421e778cc3dd1c89c90c86f4ad21d310a212192857a6b6f7cce"
+        },
+        {
+          "path": "scripts/utils/call_governor.py",
+          "sha256": "4e560dbba8a1dd11ed6abef69473464b1030fe585357d614dd25185829f94cb1"
+        },
+        {
+          "path": "scripts/utils/category_guard.py",
+          "sha256": "cbebcc94f0dced8e4f2fdb818dd657ef2556b482e51c92a47cf47b9af1745547"
+        },
+        {
+          "path": "scripts/utils/compressor.py",
+          "sha256": "d2e3a22d4058fbd1f558def5868b0eb7b148a3d567e86941708787f1713d0c13"
+        },
+        {
+          "path": "scripts/utils/env_config.py",
+          "sha256": "40c0f9d975e7bc8aa2de4d8dae31a6b52a0a18244f5c7b4a411d17e7ae71788c"
+        },
+        {
+          "path": "scripts/utils/formatter.py",
+          "sha256": "de6bc3334d327b6fc881c161f5379d97839828a51362aba8fdda4487ada1a53d"
+        },
+        {
+          "path": "scripts/utils/mcp_client.py",
+          "sha256": "8d93577215d2b93f843bb5f9b35abfa6e4a8742c946df4761e19cd89b4bb322e"
+        },
+        {
+          "path": "scripts/utils/platform_utils.py",
+          "sha256": "46ef1306ebc88d4bbdcfa5b04651c5763acc1d1dae891a4f01afc1d0e8b548fb"
+        },
+        {
+          "path": "scripts/utils/risk_models.py",
+          "sha256": "437ab7e8dd4cae673b17651bfd46785baf60485cc62b3835ec93307758f47863"
+        },
+        {
+          "path": "scripts/utils/schema_store.py",
+          "sha256": "c11759921aad1a035ad0f7b2f8c047a97583abdf77d00ab20fb5cadfbe417105"
+        },
+        {
+          "path": "scripts/utils/seller_profile.py",
+          "sha256": "fdc02ca5ac50d033b6b4e40da69b0a9378558d825250391cf5cd3244b19e026c"
+        },
+        {
+          "path": "scripts/utils/version.py",
+          "sha256": "d987e837eb5098991bc91439c761bdc23dbf2b3f7f62efa1478d820b7d7ab3ac"
+        },
+        {
+          "path": "scripts/verify_candidates.py",
+          "sha256": "94845e3301c0aa6d613c1c90c7674eeb1e52ae6266c0a731df3c991a51187c50"
+        },
+        {
+          "path": "scripts/walmart_analyst.py",
+          "sha256": "e0a4889f97ebed07dc7d40188d30872b2982cbb6598459905edbe5d30e70af66"
+        },
+        {
+          "path": "scripts/walmart_picker.py",
+          "sha256": "c39b2f104501c89e802bfd97c16b3f29a0f9589f4276a39b4720cd09fa7ffc31"
+        },
+        {
+          "path": "test-scenarios.md",
+          "sha256": "33d808c84eb7ee2c787e924bbb487901b2ffdf3f06b6694c5c7ff83f9d1350a7"
+        },
+        {
+          "path": "tests/auto_sync.py",
+          "sha256": "edd944d7b15e596bc423f80c6cdd4efdd33d550fa727e3dcd3f32db36768a56b"
+        },
+        {
+          "path": "tests/drift_detector.py",
+          "sha256": "80134157891a95b412d85759a5a247e842c128e65cb7200672a275408bbe044d"
+        },
+        {
+          "path": "tests/full_gate.py",
+          "sha256": "5b25f7a431d20371e039e01e82bc4ea3b16adcb062df125b52055e31e5b1da5a"
+        },
+        {
+          "path": "tests/run_tool_tests.py",
+          "sha256": "cc82c2dd6fdc071607237686fd1c03e1fc31389b449cdfb5bf2de5f21a2b2551"
+        },
+        {
+          "path": "tests/test_call_governor.py",
+          "sha256": "b454a6bad1d8b235d82fabcdb4c2c9fe68952a1e6c405b6b42e9b7a662d49436"
+        },
+        {
+          "path": "tests/test_picker_guard.py",
+          "sha256": "162a00bd84a8b01d133e153b75783115c6259738262d36e6ee9c8678233d7f2b"
+        },
+        {
+          "path": "tests/test_schema_guard.py",
+          "sha256": "1dd34d73a93693e8906ff5112cc49dca18c346338055623ffa68cab99b30d360"
+        }
+      ]
+    },
+    "amz-fullchain-jtbd": {
+      "path": "skills/01-总编排/amz-fullchain-jtbd",
+      "tree_sha256": "07f11ef859b732353d8db88172a1ce1a6bcdee9ee641e7f316773c6c826bfcc2",
+      "file_count": 27,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8e1a9e265c0a8017bca61ca1e51742a3d77238ad267f5f2b2efeaafbbdfec555"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "5b37f550c1a539ead572aafe88af18497a73fba97f137c214b7aa58146a6a660"
+        },
+        {
+          "path": "references/capability-matrix.json",
+          "sha256": "436ddffa0cc9f4733fd346018f367a0cd30aefc14c4ee9dde256da9bb7286c82"
+        },
+        {
+          "path": "references/data-evidence-contract.md",
+          "sha256": "f1a601dbd399ebcacaddcea205dc84d5f2092c3ace4ac55a747cfa996cf6e62e"
+        },
+        {
+          "path": "references/data-quality-gates.md",
+          "sha256": "542a319f5ee5e404e2f0da2456af44095f4087692367c073924e9977263ea42f"
+        },
+        {
+          "path": "references/regression-set.md",
+          "sha256": "1af3528a8281bf18129d705e5897b94125f4457e4118bf0c9f4447c2ff2f4cf1"
+        },
+        {
+          "path": "references/routing-policy.json",
+          "sha256": "9b63dce0080054983752257e8aa48e63d85315c4bdd0fc29636d9e2649f4043a"
+        },
+        {
+          "path": "references/spapi-readonly.md",
+          "sha256": "199334baca2032ad1265f5156ca6b3a4da190b93f166560c219f47326566548d"
+        },
+        {
+          "path": "references/status-schema.md",
+          "sha256": "b2c6c9d7b5b0d65b3864cad7df2dd04895aa8285009c268bbb84b0bf2ac97720"
+        },
+        {
+          "path": "references/workflow-contract.md",
+          "sha256": "50c05ab705ab969eb55feb17d4da7b572419bae1236c3226e41bf61409e42fc9"
+        },
+        {
+          "path": "scripts/capability_probe.py",
+          "sha256": "200c8685f18a359eb9eb1c92059c0c9579568fba14d36ad148fd1353a7cc5ff5"
+        },
+        {
+          "path": "scripts/evidence_replay.py",
+          "sha256": "3b2eec7b1ae95f34108099bde793edd5b6c25c13895505f462a61bdca3f2d555"
+        },
+        {
+          "path": "scripts/orchestrator.py",
+          "sha256": "cf2a0afc36da5b9cbe639e839610816bc3c03f5ac534090191216122a871fe12"
+        },
+        {
+          "path": "scripts/quality_gate.py",
+          "sha256": "25acff4cdc5787eb26203611ac7cb8f2490673b6bdbbd84887114da573569d5a"
+        },
+        {
+          "path": "scripts/regression_runner.py",
+          "sha256": "5900c7a21b1105fc9650bab1f900d807030a400c68f4bd4f70cbdb36ce321b8d"
+        },
+        {
+          "path": "scripts/role_views.py",
+          "sha256": "112025f60a6c1cc036516c09c4f723da5f05503a300ccdac84f53cdd6f821f7b"
+        },
+        {
+          "path": "scripts/routing_policy.py",
+          "sha256": "5a6f53cffca9733478431aac498c84757d808779df7f0bc1e98ea8103a4ddeb3"
+        },
+        {
+          "path": "scripts/spapi_readiness.py",
+          "sha256": "2f6c4a1a9ef84da713c029ee895526a2069b192e5b5e8832acb2b38c6a9e0593"
+        },
+        {
+          "path": "scripts/stage_runner.py",
+          "sha256": "6e51294e227ca3d0ddc35211833fec9645e52ed8d87727272da14a52fd46314d"
+        },
+        {
+          "path": "scripts/status_store.py",
+          "sha256": "8138fb71b62ee414e7c4443314031b1c49b738519824ebf327ccb18d1fc50626"
+        },
+        {
+          "path": "tests/test_evidence_replay.py",
+          "sha256": "9f07ea8c18af42f699525fe3a7bae7f9d56cfd36d8a64847882979bff60163a7"
+        },
+        {
+          "path": "tests/test_orchestrator.py",
+          "sha256": "3154083cd5791d964d2d03fab9c95dc2d34221feba9dbcc9a999487deeaa09a4"
+        },
+        {
+          "path": "tests/test_regression_runner.py",
+          "sha256": "8ff9cf12cb42512b5de635edbaf93e8a5f07db37edc84c6c007dea9e3b23bc9b"
+        },
+        {
+          "path": "tests/test_role_views.py",
+          "sha256": "f602d63d7c49c8db4e949bedb7984aba0777dd933a98ae8846653ca2811b0b6e"
+        },
+        {
+          "path": "tests/test_routing_policy.py",
+          "sha256": "30575fb9ba381acdb4822a91f67de4e590134f04465e2594c47482169d26028f"
+        },
+        {
+          "path": "tests/test_spapi_readiness.py",
+          "sha256": "b00fdbe0380e32683e50df5a1179a429cfd184d8ff5eb22f9f7310a540fd670b"
+        },
+        {
+          "path": "tests/test_status_store.py",
+          "sha256": "9f84a9e9e47c41f259e2cad676aafb9b94067bcbb0790536996638e15ba572a6"
+        }
+      ]
+    },
+    "amz-market-analysis": {
+      "path": "skills/02-市场分析/amz-market-analysis",
+      "tree_sha256": "5798e05f964b044c89484e5be53f748055e9cf1e41f1c64d83d6152a78d6bdd0",
+      "file_count": 5,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bef9767f8694017824e220f39975a8d8bf13d5ec0a2d83bf5796e01ac1679fb3"
+        },
+        {
+          "path": "references/endpoints-reference.md",
+          "sha256": "0f9015556b716894ae3bc1a01fdfd040b202d05322a42855f7560a2a3be7fbc2"
+        },
+        {
+          "path": "references/market-analysis-framework.md",
+          "sha256": "6028517c47b34254971cd2d303adff1f8a5ddcabc96e768d1995651700d448e6"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        }
+      ]
+    },
+    "amz-selection": {
+      "path": "skills/03-选品/amz-selection",
+      "tree_sha256": "63860e5505af03e4cd596a8c3e09d5f36466831edea7b45440e3f1174e1004f1",
+      "file_count": 31,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "67145947db220dfaf5124e435697387deff3416dfefa87397c9a53f8691ca698"
+        },
+        {
+          "path": "references/action-graph-schema.md",
+          "sha256": "3f0a7fbeedfa2e4f06a46c504352174366ba335022c1070c0eaf1a6d9d74cf09"
+        },
+        {
+          "path": "references/action-opportunity-method.md",
+          "sha256": "9dcebaa73369765b2b64be0986a4b0d57bf27292649684f320be5076085fe014"
+        },
+        {
+          "path": "references/action-opportunity-schema.md",
+          "sha256": "5d7749fe37c1adab056fb39f7a88a375b0f7f68388bf138d7fa80a458106c43f"
+        },
+        {
+          "path": "references/behavior-strength-taxonomy.md",
+          "sha256": "f2950a6571ef3cf7740c0cd177987f96e62b5c11734ffc89980d25f73110306c"
+        },
+        {
+          "path": "references/category-packs/commute_travel.json",
+          "sha256": "034b4f0b3dbf28ec406db6afb75a7bbaf849ef0fd32947252707097ffd75cbf7"
+        },
+        {
+          "path": "references/category-packs/kitchen.json",
+          "sha256": "d7bc0e220f4aadb67d95225d423dd425688def1adb1afc3be8f733926b4f9829"
+        },
+        {
+          "path": "references/category-packs/personal_care.json",
+          "sha256": "314b0278eea96c0dff5b3ef48cdbdc82b8edcb5e61551faca0f99ef88372d9b5"
+        },
+        {
+          "path": "references/category-registry.json",
+          "sha256": "4d751b0fcd121f57a65e246592592d46b529c800d80282389d228d8f21f3ebb4"
+        },
+        {
+          "path": "references/endpoints-reference.md",
+          "sha256": "1cbaaf0b01cd9720daabc9fff9dbf4979162deee2a412cc993b8782c190b52ab"
+        },
+        {
+          "path": "references/examples/commute-tote-b0cn62whv4.json",
+          "sha256": "e05888ff0257b9830d1aa9d5c441d4cb64778e918ce384c2fb685ce995988da8"
+        },
+        {
+          "path": "references/examples/cook-dinner-small-kitchen.json",
+          "sha256": "c2e1813bb1312eb79565913767c4204a57e42e689057d8eb6dd640d7e411b7f4"
+        },
+        {
+          "path": "references/examples/open-can-long-nails.json",
+          "sha256": "a9dd9697ea1a8455958f7a363ed49b268396021bc8519343dafd33733fc2e362"
+        },
+        {
+          "path": "references/off-platform-demand-discovery-method.md",
+          "sha256": "e47f2dddfa62a12b1aa430c1b4c871c34061b750f33bed5fda24bb786b2b726b"
+        },
+        {
+          "path": "references/selection-methodology.md",
+          "sha256": "401345dc1bc63b85c6029dc38f86b62909a4549ac31baff1231a00c72634e145"
+        },
+        {
+          "path": "references/task-journey-map-method.md",
+          "sha256": "a9b4631a136e552dad72f1bf866d30cfa7bfcc5515703267213c5d126ec22d25"
+        },
+        {
+          "path": "references/universal-actions.json",
+          "sha256": "f90b3d14a80c149860e67c010abadf0bcae7246c49ab4a61b695b1618d07b206"
+        },
+        {
+          "path": "scripts/action_graph.py",
+          "sha256": "8209d5db8eb4df4894822815ac822c0e03f3eb563d66c4ce9dc562d2b8a73868"
+        },
+        {
+          "path": "scripts/action_opportunity.py",
+          "sha256": "53cdab307a3ecab6a4b215361a02565504d568fc896e0ca9031d06f2a7ee9982"
+        },
+        {
+          "path": "scripts/category_batch.py",
+          "sha256": "75d6e816d87b338c40c987fec764495b30e03d229a6708e317769038deebfd0f"
+        },
+        {
+          "path": "scripts/category_pack.py",
+          "sha256": "88b7600531b207209eb3da9cbebfe97387d1a3c4ddc52113452cba5153837cc4"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/multi_category_validation.py",
+          "sha256": "562980943810469a56c5ac0d96c0130b0f8482cfe59e3e3c062fc960be74f5e1"
+        },
+        {
+          "path": "tests/test_action_evidence_ratio.py",
+          "sha256": "79329db48e2a6fe65eef3e0637d0f4c2fec131f958733a6abab5bbb97269ab02"
+        },
+        {
+          "path": "tests/test_action_graph.py",
+          "sha256": "fe17036a099e077502e4e08f7a27881a17d7375561d4eef40a7d0310e17db48a"
+        },
+        {
+          "path": "tests/test_action_opportunity.py",
+          "sha256": "1dba4eb108271249721237d80f6d9a0806ca58572d031530291467cffe45d283"
+        },
+        {
+          "path": "tests/test_action_packs.py",
+          "sha256": "ae53ad35144ce172b12fb279c197dfac50b09d3f9283ca21eafea3910532ea87"
+        },
+        {
+          "path": "tests/test_category_batch.py",
+          "sha256": "1d96f4b51d7ece1e57ece78f3a650d5378b759250914c7a1420ca3a0283e22cd"
+        },
+        {
+          "path": "tests/test_category_router.py",
+          "sha256": "ec293e4be6c61bf02b9deaf0ecb69e8a94b15e36cfa44cba130306b62cfe72a8"
+        },
+        {
+          "path": "tests/test_multi_category_validation.py",
+          "sha256": "cca8723076d3ca2cdece5ab456f7fc652b2bcb13935ed0adcf7f5e2617bb5efa"
+        }
+      ]
+    },
+    "amz-profit-calc": {
+      "path": "skills/04-供应链与利润/amz-profit-calc",
+      "tree_sha256": "d28e7b8ec557e9473017764e671096face73f2056877ef34a322439c2a5b7f7c",
+      "file_count": 13,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5062ea437506b43b6c0f42cbafd16b9c8178d1c2d53a5f347ae75c645f849a67"
+        },
+        {
+          "path": "references/endpoints-reference.md",
+          "sha256": "9e81a52b9901b283d2f08f0529493c97c086931d093547f1424af1b398d4f912"
+        },
+        {
+          "path": "references/fee-audit.example.json",
+          "sha256": "dbc766bd1afe030a5c4764ea255e522e30bbccdff69c0aefb4a535762236f866"
+        },
+        {
+          "path": "references/official-fee-schedule-us-20261129.json",
+          "sha256": "2c783328393b8aee3174a3afec60a630c47f42630c6b88c660d0a72203cabed2"
+        },
+        {
+          "path": "references/official-fee-schedule.md",
+          "sha256": "c0b79cf67a3323925957ca392b65cb3a0150bc5ae03c4f3f9336a6377c49262c"
+        },
+        {
+          "path": "references/profit-formula.md",
+          "sha256": "3ef7e4b7474d924cc851f1384670bcf74f38f78d8f8a0eca2c006b75aa1ad936"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/fee_audit.py",
+          "sha256": "105dfb166f45e6b81a8c2bf1066bcba23a7aa21e2404041f61e1424106e6f38b"
+        },
+        {
+          "path": "scripts/fee_schedule.py",
+          "sha256": "62789cb03c4fe2eab89803c41cc804323b7efa3d66760d3a71b91734687f2d1c"
+        },
+        {
+          "path": "scripts/profit_calculator.py",
+          "sha256": "3bca107cf211c4ebb08b91c45f5f36606d7f849f92ce77cfa72ce754524786a5"
+        },
+        {
+          "path": "tests/test_fee_audit.py",
+          "sha256": "b62ababaa55a45b5fbd9b73349e6a34e2b8e823d0093cfa26fd4973a8115317c"
+        },
+        {
+          "path": "tests/test_fee_schedule.py",
+          "sha256": "763b973516f00906b1d60e66d8024993bc0691803e3c790a0920fc2bff23c25d"
+        }
+      ]
+    },
+    "amz-supply-chain": {
+      "path": "skills/04-供应链与利润/amz-supply-chain",
+      "tree_sha256": "99cba738e51e0626380870d16691955aaeba904db4905fcb79648e070fc76096",
+      "file_count": 29,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e9ac2731e9b949265a64b44de18e8651714084c16b113fd681b3f11a8f29dfe5"
+        },
+        {
+          "path": "data/raw/ali1688_details/1039860039075.json",
+          "sha256": "590311ca383d73dd5c7e061fbe3bd4731d0969c2665a08b1b95f168abe608eb8"
+        },
+        {
+          "path": "data/raw/ali1688_details/1042347108696.json",
+          "sha256": "d3aca2e9eb4cdacb1322dcd5b4e117d6bec239a11043ae923843e9a2495d4ba4"
+        },
+        {
+          "path": "data/raw/ali1688_details/1051138457714.json",
+          "sha256": "cea343272f0ab2922c24ca31d0dd3c6fb91ab17dd8b6746b4ad6439f2cd955fb"
+        },
+        {
+          "path": "data/raw/ali1688_details/1063929182101.json",
+          "sha256": "8741e0f47fd6749c21339610753db529052fd2881741d9a2af0c36ff61975c71"
+        },
+        {
+          "path": "data/raw/ali1688_details/1082192277677.json",
+          "sha256": "442ccb9c77f54a56698b2b56a632de1ee1ae0c6be4524a7369ece9ab397dad14"
+        },
+        {
+          "path": "data/raw/ali1688_details/1083073022462.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1039860039075.err",
+          "sha256": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1039860039075.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1042347108696.err",
+          "sha256": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1042347108696.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1051138457714.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1063929182101.err",
+          "sha256": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1063929182101.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1082192277677.err",
+          "sha256": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1082192277677.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1083073022462.err",
+          "sha256": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57"
+        },
+        {
+          "path": "data/raw/ali1688_variations/1083073022462.json",
+          "sha256": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339"
+        },
+        {
+          "path": "references/1688-endpoints.md",
+          "sha256": "0956aaef1df96931026d7bd21d9b89e3258cd93fd9080818f296fe6b54bf9ee5"
+        },
+        {
+          "path": "references/category_profiles.json",
+          "sha256": "9c81ad6d2f6b13a75bbfbc71125b4195e40929c0abd3e3c5a5251147c6b94513"
+        },
+        {
+          "path": "references/supplier-quote-candidates.example.json",
+          "sha256": "7f591edbe2a141e8200ab8791d16b628c3e04772bccbff0eee3f16fb64674151"
+        },
+        {
+          "path": "references/supplier-quote-target.example.json",
+          "sha256": "26e40f2e64dcc53857ca667dbb08c64c848eb992920b6f5e364a6183d8ef2a20"
+        },
+        {
+          "path": "references/supply-chain-methodology.md",
+          "sha256": "3edd04acf0e7ae62de6f1979cea531841fc963e3611cdd5f68f2c31e29dfb766"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/quote_batch.py",
+          "sha256": "c5e36eb47ae5e2d9bce3c085a6aa5d687dde76ca4dba3d5aa3a13af38d1593a5"
+        },
+        {
+          "path": "scripts/supplier_match.py",
+          "sha256": "07a936b3a3dc35986fdee94d499707a0121e8e2ea1cb41089a8c4cededb99af2"
+        },
+        {
+          "path": "tests/test_quote_batch.py",
+          "sha256": "97e66cfb19b110ccab1b1bf95027bd93bd400902b4a09cc6b97983bb0882d895"
+        },
+        {
+          "path": "tests/test_supplier_match.py",
+          "sha256": "e1c287eb4024a4661c6c00cdebf5f6ad6e2dd9fa96c9a811cff9aeb7f314440c"
+        }
+      ]
+    },
+    "amz-cpc-keywords": {
+      "path": "skills/05-关键词/amz-cpc-keywords",
+      "tree_sha256": "e654db0a2fc59eabc2113fc6983919b39f656af6573b16e3aa9a618b07abfacf",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "27c2fefdda4137fdef68d77b4cfc720cdb03548a796581bb675fd169ad35b34a"
+        },
+        {
+          "path": "references/demand-driven-keyword-method.md",
+          "sha256": "36e62be6ad26387adeeb361677c8b71c3e0106d9c5639c6a0fbf40190d9d11ba"
+        },
+        {
+          "path": "references/keyword-endpoints.md",
+          "sha256": "94f96ac77d96e2942cca15bfa090929aacf68c624630ed0357245645ea579cb1"
+        },
+        {
+          "path": "references/keyword-profiles.json",
+          "sha256": "60b0189f8919b94fa82c001ed4f47c57b4dd4bd470fcaccb0084af0274a110ac"
+        },
+        {
+          "path": "references/keyword-scoring.md",
+          "sha256": "b74d046e766586786c9452f999aa694448145a2bba25c432ee2cd67d84b35b6a"
+        },
+        {
+          "path": "references/keyword-taxonomy.md",
+          "sha256": "f28368e6e9edd30b4a69e65cf4d3d31dcbc7ce76abc76719b041d996f3f8734e"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/keyword_quality.py",
+          "sha256": "cbc9bbeff2fc6c505b065ff16cf90fd8ff7be7cd94fdd6cd40063febd1d76eb0"
+        },
+        {
+          "path": "scripts/rank_consistency.py",
+          "sha256": "32b5dc90457c788364218e5be59196c63f4303825c091b948692823fa83877b5"
+        },
+        {
+          "path": "tests/test_keyword_quality.py",
+          "sha256": "d52060571a7f564081507fe3d2273be2293b9fb60421987080d8011a383f88be"
+        }
+      ]
+    },
+    "amz-listing-creator": {
+      "path": "skills/06-Listing/amz-listing-creator",
+      "tree_sha256": "7058a106724febc64df168e11d43a5fbabdf0c471e2998144814154d6473c47f",
+      "file_count": 15,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1cbb18179c1a7aa82acded8d0a8c187b96b4d01863a153be8e9c245f53ceeb38"
+        },
+        {
+          "path": "references/keyword-coverage-checklist.md",
+          "sha256": "33cc44c1b4f63d35ebb251d5470e96ff840fa351ec9309bab5abb82a8d67e69c"
+        },
+        {
+          "path": "references/listing-compliance-profile.example.json",
+          "sha256": "5eadcc1c89bc2e583bca1c56548f0c58c75a35ba0f8278c3cc7790b99999c02e"
+        },
+        {
+          "path": "references/listing-optimization-framework.md",
+          "sha256": "efd558d29304d789257f40bab26b3c8163d25dbc576bf3e36f50b817eacb675b"
+        },
+        {
+          "path": "references/listing-policy-schema.md",
+          "sha256": "17cb972dfcb9cf0a50f0ce55d1b0a6359db5eb4087d776d4d0e85bf55ccff54c"
+        },
+        {
+          "path": "references/listing-score.example.json",
+          "sha256": "921891216c96cd41680b26db898698712275d777cb142ecdccfda95873291e31"
+        },
+        {
+          "path": "references/official-policy-sources.md",
+          "sha256": "00e9450b094f11122f15aa4692e7e8901be8a32632b7177dd471ff7309ec9a7b"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/listing_compliance.py",
+          "sha256": "ccb8102b2ae9b47bb0bc7a444b92debfb44f19e8e71b22de6e7100578cb2918b"
+        },
+        {
+          "path": "scripts/listing_policy.py",
+          "sha256": "1ae1b94b52e9d9d1b8594b79b58c6a8529de6931f7f7afbc4ad3b56616b8aa71"
+        },
+        {
+          "path": "scripts/listing_score.py",
+          "sha256": "3bd2e4eef26e71930fd782801dafa6ef386d657f569ce6d949b59cf990053902"
+        },
+        {
+          "path": "tests/test_listing_compliance.py",
+          "sha256": "900624b5e574cf65b56fde9c4cbca099c3134f786508602bd83f839fee33ae2f"
+        },
+        {
+          "path": "tests/test_listing_policy.py",
+          "sha256": "b1ad44accabfd882f6cee334490a5e35d387ce2d0fc2bd1ebedf09f20d82c3bd"
+        },
+        {
+          "path": "tests/test_listing_score.py",
+          "sha256": "75dfed22b618ed8d1638bea63ec8a327f8a3aa347beebd15130380493238026e"
+        }
+      ]
+    },
+    "amz-image-creator": {
+      "path": "skills/07-图片与A+/amz-image-creator",
+      "tree_sha256": "44b640a42babc759054f52d762ace46c15a607516fff2360b2970496cc0ece41",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f2231f5d12fa7f9ea6956ec46d69b42f941a9b34b56913beb87b9b5ef4c8785d"
+        },
+        {
+          "path": "Sorftime-CHANNEL.md",
+          "sha256": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa"
+        },
+        {
+          "path": "references/image-aplus-skill-routing.md",
+          "sha256": "2a6b4bf6d403a4f7511ac8bfbcd2788d78a0c34c26bafc30d338010da6266bf2"
+        },
+        {
+          "path": "references/image-data-assistance.md",
+          "sha256": "8fd37f2163018b67043f6053fdae5d45d5b8ef85a278aab27c34f2486bd72133"
+        },
+        {
+          "path": "references/image-templates.md",
+          "sha256": "2e14a51565f65fd7fb00e56b266b25757bf203ed77f3e5232a771870fa7e3557"
+        },
+        {
+          "path": "references/prompt-engineering-guide.md",
+          "sha256": "0e6591f13c26630b7c4212cd2ab37c0f3a5601adc80e7a27b1e7a55b3e2adda7"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        }
+      ]
+    },
+    "ecommerce-visual-copywriting": {
+      "path": "skills/07-图片与A+/ecommerce-visual-copywriting",
+      "tree_sha256": "deae4fe4de30203e881c5aee9f1f9cbc0593fad80756f3af512a353865eaa263",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "eda9e9b2e46fb25555033a3e556e08feeae955b5ab880ac49335be573c0d92d6"
+        },
+        {
+          "path": "README.en.md",
+          "sha256": "9833d45af264f51b06c03456896785c85f2f6ffa9840a0d1dbdb42df81116297"
+        },
+        {
+          "path": "README.md",
+          "sha256": "243a7f710daa89bd0ad0a344a446f916d5046bc198a28f707a77d9a1f06199f9"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "deb787d1863c9fcd2c6a052fe1afe8b8ce0471f8211e14cc16acb80c3154fc93"
+        },
+        {
+          "path": "Sorftime-CHANNEL.md",
+          "sha256": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "8eedc0cf60a8d9fc8ab7ee8d97f03e14d8006f981a898112beb4bd491bb9f9de"
+        },
+        {
+          "path": "examples/README.md",
+          "sha256": "f376f640a35e87319a8c2fa3162d42965c7fa48d272a1fede090041144f0c803"
+        },
+        {
+          "path": "references/Sorftime-CHANNEL.md",
+          "sha256": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c"
+        },
+        {
+          "path": "references/compliance-rules.md",
+          "sha256": "f6473c4f6d4250d9b2b3a24513948c0d85ee9e0112a230746a43c15585722c5c"
+        },
+        {
+          "path": "references/output-contracts.md",
+          "sha256": "9d36cdf077d24f73b9da823465a3b6790ffadff711236c5a789ad727a73428a2"
+        },
+        {
+          "path": "references/platform-playbooks.md",
+          "sha256": "da06b6fd55b80941dd519e2950e1d2c3fe1c0d5d484d7fb8d3ed577be564bed3"
+        }
+      ]
+    },
+    "product-shots-detail-page": {
+      "path": "skills/07-图片与A+/product-shots-detail-page",
+      "tree_sha256": "f7f87eeb9ab2852afc2968bfe25a0583807cc80b47a423b1036ef30ea71542a2",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e760f77ab769ba4d361e7b6d2bd10142b0b85e82e93f20598eb7cbbee971fad1"
+        },
+        {
+          "path": "Sorftime-CHANNEL.md",
+          "sha256": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "f33b26438a4e7f6dc26874e17a1d34c4baa7f84e81f522d761515624d04dc50f"
+        },
+        {
+          "path": "references/Sorftime-CHANNEL.md",
+          "sha256": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c"
+        },
+        {
+          "path": "references/aplus-modules.md",
+          "sha256": "8432ffc25fb95b5731ee9b0b69fd3c857447dcb53f52546dfa4e52702f2e870f"
+        },
+        {
+          "path": "references/aplus-specifications.md",
+          "sha256": "1c4ac8c471b85eeb1f5a2fa115ebc6e27a7dc73cde7ee24ec9366ad415f100ec"
+        },
+        {
+          "path": "references/consistency-rules.md",
+          "sha256": "a49df1905dfde91e198ea44a2ba87cf1fcb1752b53d4af79fc4859970088ff98"
+        }
+      ]
+    },
+    "product-shots-image-gen": {
+      "path": "skills/07-图片与A+/product-shots-image-gen",
+      "tree_sha256": "55af658b4540009efc8a7d840199da458e2c15605123d3b8e8ec704ffefc31a2",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "f2535500fc963421dc09b3782ab065420d8cc370a3a871908b2bbd70cc2a18aa"
+        },
+        {
+          "path": "Sorftime-CHANNEL.md",
+          "sha256": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "5885e9c5701e00f63ed58c185cc40c45b55df3881bd1899c3e153227df10dad1"
+        },
+        {
+          "path": "references/Sorftime-CHANNEL.md",
+          "sha256": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c"
+        },
+        {
+          "path": "references/error-handling.md",
+          "sha256": "0e88c4c2e1bd83d9c35afa9a750007d1e86f5cc417b64b50d9b9c46b06662f31"
+        },
+        {
+          "path": "references/model-selection.md",
+          "sha256": "43ad2b1470c739e477a4c7878c57264d38084be729b8437bbc38444a84869bb1"
+        },
+        {
+          "path": "references/parameter-spec.md",
+          "sha256": "f0a460db9b8f40c795088d6af51bf4564d8b79a3674b759e4dde5dadb1ade859"
+        },
+        {
+          "path": "references/reference-image-handling.md",
+          "sha256": "cc9321bb79fa87464df59159bfaef3ef332e216753f11d45c817dd3df2c7ef3a"
+        },
+        {
+          "path": "scripts/generate.py",
+          "sha256": "7d780b8e4e01c1684dcd7a22620ee1202dd431e8d77f5fa075476752eddb0c7a"
+        },
+        {
+          "path": "scripts/setup.sh",
+          "sha256": "f7f75604660ed8ed3cd95f73c248f0fcbb91892cd9177246ae31c4513407728e"
+        }
+      ]
+    },
+    "product-shots-main-image": {
+      "path": "skills/07-图片与A+/product-shots-main-image",
+      "tree_sha256": "738be5e28a689a3e8de2c3d9038c8d5deb89b78a1584e3cb7e1ba73f1fc3f6f6",
+      "file_count": 14,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e51bde97417f6c3200aa2d7785e396777494b0ce87890e5023704c100ec82cdf"
+        },
+        {
+          "path": "Sorftime-CHANNEL.md",
+          "sha256": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "2d3037a37389ab773f741ee671f912fe79ec71746264424fd8be79b2935cc940"
+        },
+        {
+          "path": "references/Sorftime-CHANNEL.md",
+          "sha256": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c"
+        },
+        {
+          "path": "references/consistency-rules.md",
+          "sha256": "a49df1905dfde91e198ea44a2ba87cf1fcb1752b53d4af79fc4859970088ff98"
+        },
+        {
+          "path": "references/hard-constraints.md",
+          "sha256": "e38f1a203842cd0f50cd4352b3d3984c4386c455826cce48be5e45b0b1beffef"
+        },
+        {
+          "path": "references/image-category-profiles.json",
+          "sha256": "f3b3bbd619ca2157dcd3bb5724325489212520e66dacabd59f8114962076b43b"
+        },
+        {
+          "path": "references/image-plan-single-variant.example.json",
+          "sha256": "c734aea16a448bc5d3583b4bed783d15ecff652eae4b149736f629e9955fe0af"
+        },
+        {
+          "path": "references/image-specifications.md",
+          "sha256": "27fc6702d1b93d8d34bc65312794ddb73e5539548080d61bc8203d898db8cfbd"
+        },
+        {
+          "path": "references/secondary-images.md",
+          "sha256": "4ccc302c14d4fc4bad51dcbbe82b0d29d527fb3e1faa808dc6033e16f6717e6d"
+        },
+        {
+          "path": "references/variant-policy.md",
+          "sha256": "4e426c5b38bb4368665be306b535da6c124a872d7785aea83afb62e3600603dd"
+        },
+        {
+          "path": "scripts/image_plan_gate.py",
+          "sha256": "521211ecc5f36133476010239ccaf9c4e9b75a434a5b62f12a89c979a491751d"
+        },
+        {
+          "path": "tests/test_image_plan_gate.py",
+          "sha256": "fde9134e1ebcde860fc0c5e6af2f7856adb46ab1514bf64b7f6928d1696c06e7"
+        }
+      ]
+    },
+    "amz-ad-planning": {
+      "path": "skills/08-广告/amz-ad-planning",
+      "tree_sha256": "9b81aa6a631725d8eff56d045a65bf13331b7a8bbb9d920bf2c1e7570fa3a125",
+      "file_count": 17,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e52f997b6af76f55d0a2aad9468cb0c3d777abab6ce4ab95acc4145a92cd855f"
+        },
+        {
+          "path": "references/ad-calibration-labels.example.csv",
+          "sha256": "3a82aa80b9391bebabc219f9fa338405e6af5a978af73eed333e160b87cbbb18"
+        },
+        {
+          "path": "references/ad-decision-schema.md",
+          "sha256": "afd4fd367a4fb10290f194198c464e419921cd852475469aa4468764b523cd4e"
+        },
+        {
+          "path": "references/ad-decision.example.json",
+          "sha256": "7f1c52024081cafac7a21a5f9d59c5b2fc18a3784a949452864db54172a413c0"
+        },
+        {
+          "path": "references/ad-planning-methodology.md",
+          "sha256": "029fbb6471f2a1b27c9130eb728d2cf7a16205c77bdeb836837972690a871531"
+        },
+        {
+          "path": "references/ad-rules.json",
+          "sha256": "dd21890a9c431a0563002a465cffd2ad5525674a56ad416ecd748d7805a63c32"
+        },
+        {
+          "path": "references/keyword-to-ad-mapping.md",
+          "sha256": "760dcc635e9afe73f6bd4f630c4aa440121cd6edda76741e211d9caaf6757e9d"
+        },
+        {
+          "path": "references/profiles/business-models.json",
+          "sha256": "82664caecef0992150c7e2faac3989bc76c1fcb4073530c2e8c601d3cc56e937"
+        },
+        {
+          "path": "references/search-term-report.example.csv",
+          "sha256": "78ab4f12273eb776ccd4810e7540f3f4804d18b46d2ab9d3281becf4110da13f"
+        },
+        {
+          "path": "scripts/ad_calibration.py",
+          "sha256": "939af6e9926b33709436220b3872df940824680c7a4cf5d0e83d1e574dc4b78b"
+        },
+        {
+          "path": "scripts/ad_decision_engine.py",
+          "sha256": "b305b881525c14e121af33e0b57a87857af8b2cebc0a00147629f900d99ca417"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/search_term_optimizer.py",
+          "sha256": "5e215d86ba4f2de736c3ac2658f57fbb10beebecebe4db320bb50b7fee9bde67"
+        },
+        {
+          "path": "tests/test_ad_calibration.py",
+          "sha256": "c8215675aa2f067fae9f70fd1fef79ad6703baaed0bbefe6eb4decf1f61dbcc4"
+        },
+        {
+          "path": "tests/test_ad_decision_engine.py",
+          "sha256": "6c4cc4cddf86f6aa1c5a4d072210a7b0f1ab6728d027e5e3f03085c2d36fe2d0"
+        },
+        {
+          "path": "tests/test_search_term_optimizer.py",
+          "sha256": "e1c7673fdca98cfd6312418feb88f1b198e77fe2dfac3900be13cded7bbd0af5"
+        }
+      ]
+    },
+    "amz-competitor-monitor": {
+      "path": "skills/09-VOC与竞品/amz-competitor-monitor",
+      "tree_sha256": "6d895193096c6f66e7f9535a78fbebe0e7e2271d8db1c35e70dc1ef344282607",
+      "file_count": 12,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3b8da9e10df22f7cf31b85fc3bc82636d078bae9bdcfe38de9a823829f452e77"
+        },
+        {
+          "path": "references/catalog-identity.md",
+          "sha256": "5c0ff7cae10619d3dd2bfe35f7ed48cdc49bd36460074f894996d0d5330c6fc6"
+        },
+        {
+          "path": "references/competitor-analysis-framework.md",
+          "sha256": "ec4e1836ad8ae95fce5eba39edc31f328a5898b445a403e68ff153d8cabae6d5"
+        },
+        {
+          "path": "references/daily-report-template.md",
+          "sha256": "f5d5dbbf45dab02b147e253d26271c4870b7360b68ea5a381815c2e29aa10442"
+        },
+        {
+          "path": "references/monitoring-endpoints.md",
+          "sha256": "e924f75857ec25b08e7200773ca25edda25d2bf206d8cfe532b1e7786b1e9b38"
+        },
+        {
+          "path": "references/seller-health.example.json",
+          "sha256": "3350b9540f981ba0f275eaf99a95a5f509d5b43890c2af599b454da0803222b4"
+        },
+        {
+          "path": "scripts/catalog_identity.py",
+          "sha256": "1edcbbca35b244a31136954c787a022dfba3aa1b99277cd2d99c7929e70dd8c7"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/rank_consistency.py",
+          "sha256": "32b5dc90457c788364218e5be59196c63f4303825c091b948692823fa83877b5"
+        },
+        {
+          "path": "scripts/seller_health_triage.py",
+          "sha256": "d153acaf75cb0f7c8c2d2e33d615a2d88b154a53dd184fb227476382803cd0d1"
+        },
+        {
+          "path": "tests/test_seller_health_triage.py",
+          "sha256": "688f995958b35e94bf6c0bff2caa32f613e816a8efdc0d28343e22702b108493"
+        }
+      ]
+    },
+    "amz-offplatform-demand-radar": {
+      "path": "skills/09-VOC与竞品/amz-offplatform-demand-radar",
+      "tree_sha256": "8143c855e73fa1dccdf505c8909a5b13472974585c6c64263a754fa8ed731758",
+      "file_count": 27,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4bf1ce7eb1df6b5360f798ac44cbba8b8e06c9a9c52df60d691c5999d42dd352"
+        },
+        {
+          "path": "references/evidence-grading.md",
+          "sha256": "feddf08e7fd635a1d146f7359a0d6540fbc74201a88527e384879dc264d748d2"
+        },
+        {
+          "path": "references/job-map.md",
+          "sha256": "936fb856e417a914bfe38656682ca82abd22aeb800c9fe646dcb0b35f79dc766"
+        },
+        {
+          "path": "references/query-templates.md",
+          "sha256": "4ba5b3558ed54b061b21f0562dd781298c0a2707b64d9d95cf6186da74c2bbf3"
+        },
+        {
+          "path": "references/report-fields.md",
+          "sha256": "09db99b2ea3a5d15cf98b4e1020e99a0269e2ca7e2a3316450d378b2d9f2fdbd"
+        },
+        {
+          "path": "references/source-adapters.md",
+          "sha256": "92d450343522c493a62ff0efcd263d3a57eb183a0792dc633334a3329cf494be"
+        },
+        {
+          "path": "scripts/asin_regression.py",
+          "sha256": "4fd0b30e1310cb30987eb97cb4a3e68276d606a9d188a39a328d5aab34509d7c"
+        },
+        {
+          "path": "scripts/build_report.py",
+          "sha256": "bd70e09f6cc3ffec528a83087024cd586888074e960886d0d425f009ae1843a1"
+        },
+        {
+          "path": "scripts/demand_radar.py",
+          "sha256": "17c56e01592d3f66293c92f92588c28d174cc73bd4a0b92d8bcdb9b4e479de52"
+        },
+        {
+          "path": "scripts/evidence_grade.py",
+          "sha256": "403a5fce909672ec5c376d36672d419de50dbfb4226c89ccadfb3a57f3074ec2"
+        },
+        {
+          "path": "scripts/import_sources.py",
+          "sha256": "77ef27e485205d8e7c98a1256647471315c8705919986b4c49b2f92824a2720a"
+        },
+        {
+          "path": "scripts/opportunity_score.py",
+          "sha256": "93db07b4870b96acdf6313f303c320743fcf71a6cdc33e27d385d833ccb7fd8d"
+        },
+        {
+          "path": "scripts/query_plan.py",
+          "sha256": "bf1c5988e74e16ab60cd19d420e3a4d5adca6dc676ce8beb03cd27f5aa03694f"
+        },
+        {
+          "path": "scripts/research_plan.py",
+          "sha256": "3e5bcf6c2003120184e740b93c5558631898dabe9a3d5f0c0cceff41282094c3"
+        },
+        {
+          "path": "scripts/source_health.py",
+          "sha256": "6f259f617558068341808e547b70969f66319b3cd3f12abec4da0c63217b019d"
+        },
+        {
+          "path": "scripts/url_probe.py",
+          "sha256": "f447d8ba5b40cd9ba1e33e4848f0ddd78de6c46fba00c4b1963b925808448632"
+        },
+        {
+          "path": "tests/test_asin_regression.py",
+          "sha256": "13893d1739f3aa636322015acf4e7a262d5505dcc8391b64518b670043cbbfb1"
+        },
+        {
+          "path": "tests/test_build_report.py",
+          "sha256": "9048a7fe012cfe3f253876e1953d3bffe9ec2bb90ca3d8345337c9a311cf091f"
+        },
+        {
+          "path": "tests/test_demand_radar.py",
+          "sha256": "da2f46ff9b99a2bd843a7feca9b36140acf0b91af0bab25d24f2cb9f667fb429"
+        },
+        {
+          "path": "tests/test_evidence_grade.py",
+          "sha256": "aba764c9852d6a59ca05938a5599467e4de450ad878cdbdc24e1326befcbb524"
+        },
+        {
+          "path": "tests/test_import_sources.py",
+          "sha256": "0331918b6edcce4335f481c982a9b6d37b0e0005a61d71c0c4e8becea9754fc7"
+        },
+        {
+          "path": "tests/test_opportunity_score.py",
+          "sha256": "d6a9c2b8b89fbe09f0761fe91ae47e296d34e90d22635dae68da4311121fbdca"
+        },
+        {
+          "path": "tests/test_query_plan.py",
+          "sha256": "bf6652f4d089982dd729a436af1f87f7f63069c9c98115d55cfe46bcd226a882"
+        },
+        {
+          "path": "tests/test_research_plan.py",
+          "sha256": "5292a9f26d865b4ce5bafadaef6014ccc9056384b6ca467dbe2d317feb45a6e5"
+        },
+        {
+          "path": "tests/test_seller_scenarios.py",
+          "sha256": "916f778babfc0dcf615be93e533631971ae499842fe0fbf3d2aaa72eb16eb212"
+        },
+        {
+          "path": "tests/test_source_health.py",
+          "sha256": "e0a8c4f001112a290b2f8e0c9632037f306e7947a431e2a5f1e5ccde28c36332"
+        },
+        {
+          "path": "tests/test_url_probe.py",
+          "sha256": "ff3604058158254dc5aca1d07d2e3d0636f9250b14e1ac317f37e581d686146f"
+        }
+      ]
+    },
+    "amz-voc-analysis": {
+      "path": "skills/09-VOC与竞品/amz-voc-analysis",
+      "tree_sha256": "869518e2c8fd9c88eec3c204bc72cc4a2d81b5e61a529bd4a57d0843b552ad51",
+      "file_count": 25,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8e744a22b1ddd28bf5b936a9e5d39ce5ed1db7c917e157822a851b80ace7166b"
+        },
+        {
+          "path": "references/off-platform-evidence-grading.md",
+          "sha256": "2dbe2639f5086d6fc59cea944f2c7e4204dcfb71ef56167f570265a5984cffc3"
+        },
+        {
+          "path": "references/question-mining.example.json",
+          "sha256": "082523c4f144ec19be0159007c4cab38923fab313113c54b0cc353faf62f15ea"
+        },
+        {
+          "path": "references/review-endpoints.md",
+          "sha256": "b253346bd5f5ba651170138fd531292d82f3e9b052077728baa2ae23e3ecef6b"
+        },
+        {
+          "path": "references/social-insights-method.md",
+          "sha256": "f68cb2770db343fabed484f2af50f1b9af4eba7f0cf5f8ba3cc930e8ecc61709"
+        },
+        {
+          "path": "references/social-output-schema.md",
+          "sha256": "7c29a27754bb455e403def08a449c259aa1468ee4933beaa42e96871c07ac689"
+        },
+        {
+          "path": "references/social-query-templates.md",
+          "sha256": "fb9cbe351441c23077eb8e64e98b9687eded62eb8982799af3537a194448b47c"
+        },
+        {
+          "path": "references/social-research-plan.example.json",
+          "sha256": "a7e5fedbcfdecaa2fba424bd99d420fc56c60b429ccd338d35ee70f9ad9c6146"
+        },
+        {
+          "path": "references/social-source-adapters.md",
+          "sha256": "1b72896444acf5fe1b343efe7de35f056c8ae0943e786850e38c9b76c4087822"
+        },
+        {
+          "path": "references/voc-analysis-framework.md",
+          "sha256": "62a23f026af53485dd5adb34b17cdbe507d87da8924979db08fb23355e05b362"
+        },
+        {
+          "path": "scripts/channel_check.py",
+          "sha256": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6"
+        },
+        {
+          "path": "scripts/cli_call.sh",
+          "sha256": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5"
+        },
+        {
+          "path": "scripts/question_mining.py",
+          "sha256": "4b1880b6a7ddd3bf4d9e607d2a40639530df46540b374065231c34b4e2326a6b"
+        },
+        {
+          "path": "scripts/review_quality.py",
+          "sha256": "22ed4b6c07d73a4f81136a94b63f631d21c3cdbc06dfd66742152d67abeb6a18"
+        },
+        {
+          "path": "scripts/social_insights.py",
+          "sha256": "61d462e8f02fa9e972c6a984d6c3132409e9b3729eaf4c34ac2fc50c68c47a02"
+        },
+        {
+          "path": "scripts/sorftime_cli_fallback.py",
+          "sha256": "5981cc3daf0110dfd95dd145cec8be2e79adc0161cc9bad498d2262bd32068b8"
+        },
+        {
+          "path": "scripts/voc_collect.py",
+          "sha256": "6ddf106a5a3c865049b0a308b2c91efa8241c3cee87acdbe635fe100e4e87b0a"
+        },
+        {
+          "path": "tests/test_question_mining.py",
+          "sha256": "5d15331fc68f9886730d3f9a638662455483a089bf1853a4f5a719ce52d232d5"
+        },
+        {
+          "path": "tests/test_review_variant_identity.py",
+          "sha256": "addb34e745d6781cf26d4baf96fdc1a4341a558b077b0178f7aa53abdacb1971"
+        },
+        {
+          "path": "tests/test_social_analysis.py",
+          "sha256": "d56327e07d03f762b7f7e3e8afcc780d703040171c98756fbe3caaee81f60c94"
+        },
+        {
+          "path": "tests/test_social_cli.py",
+          "sha256": "b0e572df365ddfb79b29bb5fc41d31b8da332ccaf288aedb5590ec841a2a4d74"
+        },
+        {
+          "path": "tests/test_social_cli_entry.py",
+          "sha256": "65320df392a895f074364d3dafd072e78f48ed007138f2c24a8ad7d2bde2d1a0"
+        },
+        {
+          "path": "tests/test_social_insights.py",
+          "sha256": "40384c3f52d3b4698e81e91d34527ebce97e26f92be15f5d9020f70db5fd919f"
+        },
+        {
+          "path": "tests/test_social_research_pipeline.py",
+          "sha256": "3bed48b34702c502c43d2aa4f746de7af7275309a8bc84d23932cf8afe2073b6"
+        },
+        {
+          "path": "tests/test_voc_collect.py",
+          "sha256": "4e887365fed1ef48809ae6a5bebce854b73b337528a30c675be47c7a2cba759d"
+        }
+      ]
+    },
+    "sorftime-patent-risk": {
+      "path": "skills/10-专利风控/sorftime-patent-risk",
+      "tree_sha256": "055f7530a20de7b8db6df155887189fb21530d78ee0579d66b898f0ba32fafc3",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5346fbbaa4af0f6b717a5e5ff0304384ea216512026f5f8b6646423009236b86"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "d19645c87cad707b80ff206529a59282049e5e535e6772c0c3225a761e2dcdcc"
+        },
+        {
+          "path": "references/patent-entity-constraints.json",
+          "sha256": "58e8e607643a8f0fdb537ba34abd536cf2d0faeae278da8fa8e9436e5360f2d0"
+        },
+        {
+          "path": "references/patent-tool-contract.md",
+          "sha256": "820f8fa2ab64d2fe3329b072a2f442100b104dc1d7d5108c283541cb78bf5123"
+        },
+        {
+          "path": "references/risk-review-method.md",
+          "sha256": "45016de9150a322a744815ed8c6e662ea7dd47fc9f5b833765350acab3f52cc2"
+        },
+        {
+          "path": "scripts/patent_call.py",
+          "sha256": "ec800583c4ccea4c0e3e73918535da857eaaa9901605543f79c2cfce427945b5"
+        },
+        {
+          "path": "scripts/patent_constraints.py",
+          "sha256": "4b7395ef14867e7e154c2a9791f66af3477e5b5d8536554e02e8a6596a65983f"
+        },
+        {
+          "path": "tests/fixtures/patent_results_nativity.json",
+          "sha256": "6dcffbf5c33c914ce2bfaf7aea1085781d110331d630b55da6f2a6cbd00f2a51"
+        },
+        {
+          "path": "tests/fixtures/patent_results_software_drift.json",
+          "sha256": "214a5717a61412d27ad475f9e9dde632ca6307733aecc3f2bb87aa4ea3790064"
+        },
+        {
+          "path": "tests/test_patent_call_fallback.py",
+          "sha256": "e61bf41dcd58185abbd929ceb5422c6dcedacf3581258b8cb0c84d0bb3cb6455"
+        },
+        {
+          "path": "tests/test_patent_constraints.py",
+          "sha256": "b8a4844f04f78cc68b6655cfe71fb8c7855c56260e57decb12ff30a972eadc58"
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    ".gitattributes": "2b4a36b3152af89c2af116c71c13e3d20ee2acb0c8cbc4b468d8e2d388727ae0",
+    ".gitignore": "953845ee8dd0eb256612b47409c69f45dc79eed1eca00430724885d5840c44c4",
+    "Amazon全链路AI作战地图-行为人群社媒版.html": "22e4dc746d61ed9fef25bc516f3aa14282630d1d9f688c80835ea7d2c9c5b5ac",
+    "Amazon全链路AI作战地图-行为人群社媒版.pdf": "ef1eacd638ac98d5b70fc824f603943097e6a30703721ee7763bf77699bb227b",
+    "Amazon全链路AI作战地图-行为人群社媒版.png": "d2f5ceac850a58f3b4bcce8b93ba22fd1d9d13cce21ef2710cdfd4ad18fc1b91",
+    "README.md": "a2cd1ae95160039e1ac3e3da6385531ea1042c73afbcb5e174d3d347e56de46d",
+    "RELEASE-NOTES.md": "b19612e7338155c9cb252571aa2f586df46b9623a1f0da5424fa94b9ffe0d5e2",
+    "SOURCE-NOTICE.md": "edc8c08491a76a67c5afd33c95ebe82a5e438caa181e783c800b5da07e429d57",
+    "Sorftime-CHANNEL.md": "49800671bd3fad370d4f8757c18bf6047c818405e201f5c9df6b240b8c4053a7",
+    "THIRD-PARTY-NOTICES.md": "cfa1076d3534dfc4babbfa155288e213e60b9db7d02584cdf8aa0d11291ce0bc",
+    "amz-workflow-map.md": "8fb4ed8cea6e67fa4c7dcae2e97b96b5425b12b503e27778a034f3a0fc8a94b0",
+    "build_manifest.py": "f19bf64395c62d22db87294e9c3ff6e08f70c8f1904e24f96c0fb0c91729c4ae",
+    "build_package.py": "8c5afbaecc4b6bfc044ffb16807827f85e814142c33e902ce921bae0e05f3538",
+    "docs/AMAZON-SKILL-BENCHMARK-R47.md": "f7ad980cef2041b5471194a6159e1af6ef7db98ae1e978fbc945dd4c7c64fd80",
+    "docs/AMAZON-SKILL-BENCHMARK-R48.md": "b446866fcf913a6209dc03d28a5bd35cf1ff34483a577326aa78f382cd9e01c8",
+    "docs/AMAZON-SKILL-BENCHMARK-R49.md": "c9b862a39e0b7c2425a15f8a57069343052ab0eb41290cb872d865787f3ceaea",
+    "docs/B0HNF4LWW3-R49-TEST/assets/main_image.jpg": "45a38bcb94aee7197819e6a37d1815923736e5db1b5eca4180941640811bad5f",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0F1F9FQCL.jpg": "89a52467c40b7bca6f70d91da019ea23c14b925155af1f5c401dbb0c47879948",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0F1WYX8J6.jpg": "83b78b1d47d9b49c2b48bdcbfb39e70a84ef13d21071a2b4a812aa0d578e9647",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0F7L8QMHJ.jpg": "d1af490be8f307f2ba83d32d951efd221eb81a2161cfc9b6033ee3434fdf78f8",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0FCRKXWVD.jpg": "ff75d0a3006b4375bc024abe2f05de1c281c7fa92b3a318b6b29d5cdb417b6d3",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0FPR1L223.jpg": "4258ba9f0a1f85b213e4d4a5ddd6fb14a9225903650f644317344eaca75209aa",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0G618GK4S.jpg": "02d0d6564b9bc9e742e135f562288361aa68ae6e27d2a90ff5d4b44ca19ff10d",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0GKN9H49N.jpg": "1cb6be7142ad1fbbe9f0f90a4b8b2f6d0322d81838a1096eca643c134f42bc7b",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0GZZ46M5N.jpg": "8bdfc2d2989c0e2ef4da3ea7b96dae461789dd36671ccf42c7d50a9c830969c3",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0HDXNJ46N.jpg": "568c1291d9af0992f37531e9737f19004bc13b7d818df91cb9c9440b6b9f0581",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0HDZBNC9J.jpg": "a3be61f9cd19da56f718c61e0d767b2355a3b5a0ef134ee53c13aa2c78e494cb",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0HGLGGMK5.jpg": "3ee9b12e163c5e852d51ccce7ac855e48664823c9411140c731accaf60e988cf",
+    "docs/B0HNF4LWW3-R49-TEST/assets/products/B0HMX2KG1M.jpg": "679df03babd5c6e006dd462a233b9ebe1a3db3bf2b4f27e475b1c35856f0f828",
+    "docs/B0HNF4LWW3-R49-TEST/index.html": "5386cb8c844bddc27af0553fb3abe65ae95a6949368252676af24ca7020ebd51",
+    "docs/B0HNF4LWW3-R49-TEST/ledger.jsonl": "2a54fef88f86b415988d207dbab83fcb7b5f9ce2ee0bdecec98984ff53b20489",
+    "docs/B0HNF4LWW3-R49-TEST/summary.json": "ca6711992ee9f3bcba0e21a67aecb71cbb12207d32523b9363ea1dcc5df3d2e0",
+    "docs/DATA-VERIFICATION.html": "8ade6da8c8e0fcfddd423b521e636b606e545f0851c40c9579b13a59a0ebdbd9",
+    "docs/FIX-REPORT.html": "4a6ef0f9f4b2f4b5637b851c555a2eb7f117939308529997e72aab66305496ff",
+    "docs/R47-SOCIAL-FIX-REPORT.html": "ec4dc25e71367791b19106a3123398e8932d134ff9a03b7a412013b998e47d01",
+    "docs/R6-ACCEPTANCE.html": "d8c773d2aed9235c602377096d813ec1ebc7bc516a81615a90f98a3e45c97acf",
+    "docs/R6-REGRESSION/B08R6CMC9H/report.html": "2f7ee46801b66c1ba52eff0d481daef07b98dc5c61e42542b4fc9713d5d4a64d",
+    "docs/R6-REGRESSION/B08R6CMC9H/summary.json": "de34f40a64eec28e038c86afe7557efcb810bfcb7a5e6b65f4b4eb5db12e9dab",
+    "docs/R6-REGRESSION/B0HJ95JL6Z/offplatform-report.html": "86c0a9ae94fe2ad234558817eb9fe29e4eac9919a90c6539a0ebf4fb85620380",
+    "docs/R6-REGRESSION/B0HJ95JL6Z/offplatform-summary.json": "18868aa2f6f557bfa1bd84140bcc0db94c5e329528220e7d7957f4985ce9e5cd",
+    "docs/R6-REGRESSION/B0HJ95JL6Z/report.html": "3a3175a30cf4f82eaca41154061f7ea134f6c0283330627c075cecb630621438",
+    "docs/R6-REGRESSION/B0HJ95JL6Z/summary.json": "ae26246815971db8b1eb14668c2912d47a052f219e41248a6db956e532f17acc",
+    "docs/R6-REGRESSION/asin-regression-2x.json": "e021d816ec110acae455db4a0415c520e0faf6f217a48800b01dab441f2d6673",
+    "docs/R6-REGRESSION/report.html": "cbb4ebd91e25704c4de9592b8768745e29a90a8c67af037dc60060509029a680",
+    "docs/R6-REGRESSION/summary.json": "e021d816ec110acae455db4a0415c520e0faf6f217a48800b01dab441f2d6673",
+    "docs/R6-VERIFICATION/summary.json": "0bdd6350c72ac5819da43c999929fc775f3570e04c3e31003b47dd5b1b653fe6",
+    "docs/R6.1-ACCEPTANCE.html": "8a5ade4f33201e9faafd6ef9526e06736587a24a9af92252bef12f67e9201621",
+    "docs/R6.1-REGRESSION/B08R6CMC9H/report.html": "d01ada652e4e4e0a2d4005db062077be63800172a97e8d280137eda96b3b1453",
+    "docs/R6.1-REGRESSION/B08R6CMC9H/summary.json": "88052767748968792816bc6a74821b6957f4524faab7eff41ca5e09789038495",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/grades.json": "bd1af70729fa07da236beffc531511571e79c57235dbe35ffee8e337feb634cb",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/offplatform-report.html": "11e3f3460b3fd829aa271d76e6f9a26919d31054c6ef6d62bad08bd3bd994e5b",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/offplatform-summary.json": "0aa38726e2735d9898940429793ca3d8edd02d767ffd1196071d8b558e6b5729",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/opportunity_scores.json": "78fba003f272990c11e8a33047e957ec70ce3c4264c658e9782b46103b6ac0fe",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/report.html": "11e3f3460b3fd829aa271d76e6f9a26919d31054c6ef6d62bad08bd3bd994e5b",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/research_plan_gate.json": "71c0521c76b21a47964bf6d96aa5433c34a916f0652ff0532ce42bf879674430",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/source_health.json": "96d72bf821b2e5bcf4bb40ada2b066535482de840a2d4769509e833a5d8922df",
+    "docs/R6.1-REGRESSION/B0HJ95JL6Z/summary.json": "3bb8df0c65aee65cbb10aa8d78cdc607c91d8eeb968d92bc448207b0c5bd6629",
+    "docs/R6.1-REGRESSION/asin-regression-2x.json": "fa932e894dd26edb1f88c758254027e37385f871a7f1682b8178a49a40e66660",
+    "docs/R6.1-REGRESSION/report.html": "ecc983b5ef90f2850e9728a16f57b317792bf34feb2ef22b2f0351b0efe9c092",
+    "docs/R6.1-REGRESSION/summary.json": "fa932e894dd26edb1f88c758254027e37385f871a7f1682b8178a49a40e66660",
+    "docs/R6.1-VERIFICATION/summary.json": "e38515bb72c32049f01cbaf28a85b17d960acd06df961f769c0a021e37f0f666",
+    "docs/R6.2-ACCEPTANCE.html": "4b5ae49536848d2e0b5a4ae883a89e53e4e088aa771029724c3073f68ef8aa59",
+    "docs/R6.2-DOC-AUDIT.md": "d554fb28e8d714d619743ae23cb7c549754f6f65050249de478edcd2f8ab1819",
+    "docs/R6.2-REGRESSION/keyword_quality.json": "021bc30e251ea06eea0b988e16857b034d920fc41f016ea350a606f3f69eb9f7",
+    "docs/R6.2-REGRESSION/market_summary.json": "bf45259a1312a61a55640763d91be279a8c74d6322b8288f99dfee6b34de8807",
+    "docs/R6.2-REGRESSION/patent_filtered.json": "e5134b7919df57d1c551f6b571d6f1551aff1fc8233b0d468aba87fc2c5a9c03",
+    "docs/R6.2-REGRESSION/potential_field_guard.json": "f1b67f0a8130b7738ca83451274f89923b541e23b14069426632083d29bcc668",
+    "docs/R6.2-REGRESSION/product_search_verification.json": "31cd26761f6e0205832f804869d9228266461ee5e0e403b2d3368373e7feea6b",
+    "docs/R6.2-REGRESSION/raw/ali1688_similar_product.json": "80a0fc30a5d09a2d6f81b3236a35986d771e5f4d1a86c0cc5523af44ab998dce",
+    "docs/R6.2-REGRESSION/raw/category_report.json": "72008ce683c158e11133fb89747e9a8a08087a58be6bc46293e42ad8697fa10b",
+    "docs/R6.2-REGRESSION/raw/keyword_extends.json": "e1537eab5a3c3f99b1b807fc46b7f4d55ed7d102af29a97fa4813f5164716032",
+    "docs/R6.2-REGRESSION/raw/patent_keyword_raw.json": "26dd062e007ca905aa6407327f06574249b5d0fc8d8485fdda9c21d6960b41a4",
+    "docs/R6.2-REGRESSION/raw/product_customers_say.json": "789b8bbfbace4b8655d69f7dd4e03d93de90b1e1159edecc346fbd22dc59f057",
+    "docs/R6.2-REGRESSION/raw/product_detail.json": "2791a2e00ce89c38286befd803744744b72ac6093c69d3952dc37d272d1764aa",
+    "docs/R6.2-REGRESSION/raw/product_reviews_negative.json": "aa1b1759bfacc1d17d8805756de598a3a2f55d443fe1480a912275906c782188",
+    "docs/R6.2-REGRESSION/raw/product_search_magnetic.json": "6bbc47a3c3f3ac8d9d127e3fdc794e18aaf075fbee31be023493f8a6f3172629",
+    "docs/R6.2-REGRESSION/raw/product_variations.json": "6ae5035251508620037727ac5ddaaa75561bc5feac76f0e17e8c0e1269491605",
+    "docs/R6.2-REGRESSION/report.html": "060bb83754e1f7bfa5b9682fb02193d77dae94e8b26dd536468b6e31612ded2f",
+    "docs/R6.2-REGRESSION/summary.json": "14590ecb8b4c9d6a652fe08108c0a5c77b19fddb2021891b9996199e6d24d8c3",
+    "docs/R6.2-REGRESSION/supply_candidate.json": "6debbd49a32275c8e10392c5a2feaf4a28d9106ae77661075bc69e1abe050e2f",
+    "docs/R6.2-REGRESSION/supply_match.json": "40887a7c41cf55a3aca44a73a7a7e0d2c255e7fa17e488dddbc49a38a07aa0dd",
+    "docs/R6.2-REGRESSION/supply_target.json": "fc3b0cdec4b4f9ba5cde053f90aa0b6b670de1384da8d492aa2398de553402d6",
+    "docs/R6.2-REGRESSION/toys_fee_schedule.json": "10e24775cf7cd169fa04d631adb81348e6055755854db71f2b179fe026978500",
+    "docs/R6.2-REGRESSION/voc_collect.json": "4072528b0d407bd557196711b1de434b6fb76f606af426ca238c89d8ffcdae57",
+    "docs/R6.2-REGRESSION/voc_collect.md": "2b3bdaa8cc828a867f14862be3db88ac2334daed7bc70356439b5390249ff8f4",
+    "docs/R6.2-VERIFICATION/summary.json": "4671cd5733ba2efdc7b01caa50132d20405e68189e5a2d60aa122ff89801175b",
+    "docs/R6.3-ACCEPTANCE.html": "8d10d4b789855ddf50bbfabde34249ce5db626f463d2ffbc7205c630a93b3c45",
+    "docs/R6.3-DEMO/ad-decision.json": "4bacd8dc545067e08ad59e01e39e1fe61e1cdf24dd2970ec57245e71994fdba7",
+    "docs/R6.3-DEMO/cases/B00NABTG60-graph.json": "d2c111b59c4248496bcffff23ebc12d293992acec72bad2ee10d5dfb4744b812",
+    "docs/R6.3-DEMO/cases/B089NCPHJX-graph.json": "ee89c0a6353554740e1227910a42e09dcb3ca55ee75f3aaac6d6f640ce939947",
+    "docs/R6.3-DEMO/cases/B08MPRB9YY-graph.json": "ce393da5b356aeed30f3a166a1556a79ce0856891fce4314abe30ea7c07b62c8",
+    "docs/R6.3-DEMO/cases/B08MPRB9YY-product.json": "3bc9600355ee6a96bedeab99c8be2c7c1b4dd6b9fc74b88044496f8a1353f7c5",
+    "docs/R6.3-DEMO/cases/B09V7Z4TJG-graph.json": "6afa2e7ec25fecfc56bac98982e637b2f952c5045957ce7acef1f9837be9f91d",
+    "docs/R6.3-DEMO/cases/B0CN62WHV4-graph.json": "7a816c09b426bd9585a2ec9b10058d402d84cfe53cb6ddefa3671ef959441882",
+    "docs/R6.3-DEMO/cases/B0CN62WHV4-product.json": "bf723d6e85668871782c449ce400bc03c47f89241cfbd72344f6fb161ad47efd",
+    "docs/R6.3-DEMO/cases/B0CRMB9Z84-graph.json": "fbc356017c6fe3197394aae55dc4b03dca5d787782ca50578eac20b36bc7c260",
+    "docs/R6.3-DEMO/cases/B0G2KJ8V5R-graph.json": "a19f617f9503c33f7e09ca7805cde7b649f01456a36fffd3192846e4b9c4b616",
+    "docs/R6.3-DEMO/cases/B0G2KJ8V5R-product.json": "b0daacd77904f7013c6e6ae2b497166075ca0b622eb529efd6e2dd5ff1cd0fa1",
+    "docs/R6.3-DEMO/cases/B0HNF4LWW3-graph.json": "ce393da5b356aeed30f3a166a1556a79ce0856891fce4314abe30ea7c07b62c8",
+    "docs/R6.3-DEMO/cases/B0HNF4LWW3-product.json": "e8b8b022d012dbfe451ab6eb96a9768ae3f13aab69e0ff1d174518e57e3d69d3",
+    "docs/R6.3-DEMO/cases/live/BEAUTY-B09V7Z4TJG-product.json": "9cb9c06e227d62471b3c04488ca7eb7c96331aed53462383b25fee954152e819",
+    "docs/R6.3-DEMO/cases/live/BEAUTY-B09V7Z4TJG-search.json": "86ccfc2ee5ec6a538df75d7c1c007492b506d10b208de6844e6baf6af29f188c",
+    "docs/R6.3-DEMO/cases/live/ELECTRONICS-B0CRMB9Z84-product.json": "50ef3682184e3ed52c854b1cc166f573e185acb620d31f6c47514a619e368f78",
+    "docs/R6.3-DEMO/cases/live/ELECTRONICS-B0CRMB9Z84-search.json": "c5f2b0f623a1f08bd2094bc0170f812aa0cb2f6bc3582db3d9a4528d37ad08a0",
+    "docs/R6.3-DEMO/cases/live/PET-B00NABTG60-product.json": "6dcaa7c23b17c7b34cd0037a9dfcc8eb9e865718b29f7d645d2f60517d4b76da",
+    "docs/R6.3-DEMO/cases/live/PET-B00NABTG60-search.json": "bc82f9e5b461ca11916472ad4ba1d56a5076028f90d0b5d09ce2d6b818188071",
+    "docs/R6.3-DEMO/cases/live/SPORTS-B089NCPHJX-product.json": "913b72bb1ab8cd9de512c81573d1a4c0a2f99416d91e81c82eb0d546c25f624a",
+    "docs/R6.3-DEMO/cases/live/SPORTS-B089NCPHJX-search.json": "6ee06a3a9f715d753a316a4d374a9c94eea61535b7bc3b87465c487708490518",
+    "docs/R6.3-DEMO/category-coverage.json": "2f7178a277308c60c47386268dd9d6365a3236987c2dce0be2c016a557190cde",
+    "docs/R6.3-DEMO/commute-tote-b0cn62whv4-opportunities.json": "d04a9e56ec73f4abff7fb8f640e24cfcd3f09b70c86f5330424243b43d783b6e",
+    "docs/R6.3-DEMO/commute-tote-b0cn62whv4-report.html": "2c3e121b17ae6a244ba5248be6a5d508474ac0b3092d416ca93e90d6345a831b",
+    "docs/R6.3-DEMO/cook-dinner-small-kitchen-opportunities.json": "638dab9c8cb00fd1d6cbc86d7894991f6c6604c27f04a048ccb2f1024b5a9266",
+    "docs/R6.3-DEMO/cook-dinner-small-kitchen-report.html": "75aac8f2ee97d208a2fe8bdf66985dae44918c9d583192c4b219d4b431f10b9c",
+    "docs/R6.3-DEMO/multi-category-cases-result.json": "80a7ef9980dee499686bfb6208f0f30881e52513493542e94ec32411922097b0",
+    "docs/R6.3-DEMO/multi-category-cases.json": "b0a16720e6a855d4a2db2f6f0bdec1c749f0a912233aa0a48641f6921e97ee47",
+    "docs/R6.3-DEMO/multi-category-registry.json": "7b7b6d71a4244a4f95d6cfc0bf84ce4315ca7d7c196dda01d357cfde6599c6c6",
+    "docs/R6.3-DEMO/open-can-long-nails-opportunities.json": "3b0ecd6fb6f06d209b155c0d1870b0f9fe1e806733f9990bea41128f5d5b0228",
+    "docs/R6.3-DEMO/open-can-long-nails-report.html": "cb9805755360dffbc1b940c4d4d2b7118320ee4049fb6dba618c67b7abeeff67",
+    "docs/R6.3-DEMO/roles/developer.json": "6611082392752c6c0c404bcb4234b22bdaaa55b86e1f9843259e51dd77b6c68a",
+    "docs/R6.3-DEMO/roles/product_manager.json": "84a3ca7b829223cefd4a29f2e831e7474e4764bc65d56d14c3762f346817648d",
+    "docs/R6.3-DEMO/roles/role-views.html": "7c765c60b1f0ca097082eaeec89ed84f4a935aed9113babada833efcd82d40fe",
+    "docs/R6.3-DEMO/roles/seller.json": "ae839f97a533c272d83cd53aa386931c6d445c91fb99d9c1cfb382c5bf11b645",
+    "docs/R6.3-VERIFICATION/summary.json": "51c1b6ef3f74aacc462b61c4625701547796e0c34e84351f2a3f1195ee459010",
+    "docs/R6.4-ACCEPTANCE.html": "55692400ec9ffc074dfdf258d7c620d8bbe4a17f283839c22d8431d889a37fce",
+    "docs/R6.4-DEMO/action-score-open-can.json": "a34d24c8e13d30680daadc54feb6ff3ba63f75147e914d7c3f88a697140f5ee5",
+    "docs/R6.4-DEMO/ad-calibration-fixture.json": "c2bef17deb87360c76cda4732b3d4a7aff78ad6a2033b75f1a03fbdc7a66cb27",
+    "docs/R6.4-DEMO/b0fn7k5y69-no-str.json": "0a6bdc45955d1592346d3c0f87e4a5891e9fcdc9154e48f5cab43485f9e8d991",
+    "docs/R6.4-DEMO/category-batch-plan.json": "0bc854969500aaa3d2e8db8d4b24e080e3409628d3c1df91d70576284a5bd633",
+    "docs/R6.4-DEMO/patent-fallback-degraded.json": "0b2c487d71bb643b0ee03ea89d7252dd3c145d0c8edc0791583425d073f641bc",
+    "docs/R6.4-DEMO/quote-gate-pet-feeder.json": "c7a90f5be79179c53b977437377b7195fef626417ae30fea7929ed06c9f43780",
+    "docs/R6.4-VERIFICATION/quick-validate.json": "8013610f847d1ab2827e3f5ba200d188f24a67dc9926e24c551bce8d9f64c4e4",
+    "docs/R6.4-VERIFICATION/summary.json": "34a3a32c697f40757b2aa164906a66e1cf24fccabe3a47e9fe7a5af79b2dd000",
+    "docs/R6.5-ACCEPTANCE.html": "6a8a2226d7178dcbe45265b88070a55d0b79737bc59332923860a2f880409314",
+    "docs/R6.5-DEMO/routing-budget-stop.json": "42206eb87cc4550d1996bab3bb21bbedd7827c924d5de50755c6134a7d134289",
+    "docs/R6.5-DEMO/routing-fullchain.json": "d5ae1386ee3da907012ce9dc9966a5985ae753c701387f3d51491569c010104e",
+    "docs/R6.5-DEMO/routing-gate-stop.json": "2bf17acb09f61840ba005c0b63c1dc5d18e9ab4f1e28ce8861e039f0a2cdb408",
+    "docs/R6.5-DEMO/routing-simple.json": "eadf71f34bc46fce9d05e05b2f8e3fc9eb95a953af705a68a6351208905bfc76",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/ad_input.json": "e7e36e1f97adcb3c0c35b53581dde7566f7c956d50e0561fc1ffb985e53e7c98",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/ali1688_detail.json": "e0dbcc55f76bfb61ffe27552116bdd74e40159f37108866cc0be055e2d84186c",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/ali1688_variations.json": "27a6c65fd3b2a746fe5c535a117e66ffe0e11ce92fb0886a6c10a1768d7cd522",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/manifest.json": "2d6e717308088b560ad10258ec1018c5845916adc3cf0df601fa9e8a43711c1c",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/patent_USD1006343S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/patent_USD1094914S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/patent_USD822292S.json": "1b6046caab005fc79c7301037aba7e50076d35a71d9dca38a240796c47e02623",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/profit_result.json": "8bebc6d10395da3180042fa76e63e21ed5086cd92865ee8011708775ecd12745",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/replay-result.json": "1bf4c110841dfeb57d9dc1f5f063c02d4e8367bf195e3cb91015c3dd273cf81c",
+    "docs/R6.5-REPLAY/pet-feeder-b0dcfw2lqt/target_spec.json": "0b919df4d524644c6d312b6152f923a7a27d75721be802e3651b77f3c062f5dc",
+    "docs/R6.5-VERIFICATION/governor-stress.json": "1f62205953bd4e0141a1ee81ab85e61577be690e13ba4dfd571fbb03fec11acd",
+    "docs/R6.5-VERIFICATION/quick-validate.json": "8013610f847d1ab2827e3f5ba200d188f24a67dc9926e24c551bce8d9f64c4e4",
+    "docs/R6.5-VERIFICATION/summary.json": "5f02d54051b31bfd10c767e22e78df2fc34dccdb0df865359c3d8abeb4b49bcd",
+    "docs/R6.5.1-ACCEPTANCE.html": "5004b3c9507c7289bc6b6cff67dd6e6475c4ca4e0feae1a0562654af80d3bebb",
+    "docs/R6.5.1-VERIFICATION/credits-accounting.json": "f76ebffc564f42a0a034bdb0d04d8058cde7ceccbb1de3e601514a924c31b021",
+    "docs/R6.5.1-VERIFICATION/quick-validate.json": "8013610f847d1ab2827e3f5ba200d188f24a67dc9926e24c551bce8d9f64c4e4",
+    "docs/R6.5.1-VERIFICATION/summary.json": "7a30e57255acb8f5fe1a443fe9f3f45cfe1686d5b92c6a9ba8805127bcbe844b",
+    "docs/R6.5.2-ACCEPTANCE.html": "2efa886f55bd9497d49bf9e1bbc75e4017bbd0c1f57d08e61533b3db2fc478d0",
+    "docs/R6.5.2-VERIFICATION/channel-governance.json": "3e14a1148095fe26c50cf578b57185d5af9b230c835345a8cfe62307e0439671",
+    "docs/R6.5.2-VERIFICATION/quick-validate.json": "8013610f847d1ab2827e3f5ba200d188f24a67dc9926e24c551bce8d9f64c4e4",
+    "docs/R6.5.2-VERIFICATION/summary.json": "be909c1cf6868812bb4150364706483d517c80c46c9edf61554ad3d12cb3a8fc",
+    "docs/R6.5.3-MAP-ACCEPTANCE.html": "7c151d9699c86230f5356fd426927a818974a11a257cf3acc9a2afde449d7104",
+    "docs/R6.5.3-VERIFICATION/quick-validate.json": "8013610f847d1ab2827e3f5ba200d188f24a67dc9926e24c551bce8d9f64c4e4",
+    "docs/R6.5.3-VERIFICATION/summary.json": "8a1328f63cf75f108c7540c4dd9fbd4d626b97c913f70c488fc7804f18121112",
+    "doctor.py": "ba4dcd4aaf755ccec89696f15a3b3c9ae2b710e1cf7e87341ede04fd1abe71e4",
+    "evidence_ledger.py": "209b9afd79e8506ebc9438f9a5be3f2afcab89949d7846e12c882f34155e036b",
+    "install.py": "f49b25a3983c228311e25461605bbc05e35d8d60ca59a321215e6c79bc5cda9e",
+    "quick_validate.py": "bf603deff6936bb93c197ca0ca314a6f263d4ec188556c31b016dc6d0ea00e14",
+    "requirements-image.txt": "dfffce74d28d0f15462a7dc10d304e1f7006056fe649fc54341074fd99914195",
+    "skills/00-Sorftime数据层/sorftime-data-cli/.gitignore": "06a5818fa801b5eb259f5f9c8b2586580655021daa0e20e5ebdd858b2d1609c6",
+    "skills/00-Sorftime数据层/sorftime-data-cli/CHANGELOG.md": "835d3c283fa36b97426334c7ce1ca5505d7c773933ed35ea5e0fe88ea213c024",
+    "skills/00-Sorftime数据层/sorftime-data-cli/CONTRIBUTING.md": "b3bfd18b76158e61dc6187a73b861c583ae3c566b64f90b40485907857e4987b",
+    "skills/00-Sorftime数据层/sorftime-data-cli/GITHUB-MAINTENANCE.md": "39f0ff41049c0c4f8786b6e41bfc35e74b20d42155de72cb0262c60c15e33563",
+    "skills/00-Sorftime数据层/sorftime-data-cli/LICENSE": "6ef1a1aefb584285d3e0c641089c9c83ab823504309065fef180caef98062258",
+    "skills/00-Sorftime数据层/sorftime-data-cli/README.md": "fce158480caab8105d3d93e2c081d430f742b593afd279b36575625415eeed7a",
+    "skills/00-Sorftime数据层/sorftime-data-cli/SKILL.md": "01de5e03aab6b47c644d03a54a86b1c1ba5c085272e85b4fad63648be38a9367",
+    "skills/00-Sorftime数据层/sorftime-data-cli/SUPPORT.md": "f0ea1c2e6c7bed226a84a103bc265250871cbbe950a08c8a299fed973732dc24",
+    "skills/00-Sorftime数据层/sorftime-data-cli/_meta.json": "9df6b99583f86b61868ab299cc97809af376e8519d424c6def4999bbfc847b75",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/1688-api.md": "2a3df47a32fe39ffaa587dee5d7bc865e121031f3446f4c3408bfed6f2598089",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/_common.md": "4223760fd46abd63097b8357a1b44ff05f70baddcfc8c29b1ffd684082277c90",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/_endpoints-index.md": "ad3ef9d016c12a29f44f064b84be32d067dacd3bf2e467a5abd7cd436822e129",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/_field_aliases.md": "0cdb73cc0c06fc08cb59df9aa8142b3f2c76e96cb09d83758eb3a4ff8a7a606e",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/account.md": "f1b5e22646a4d7ea5edf61b2339c9c0536316248b6252c8b9c105e46f6313ff9",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-ai-api.md": "8c4a516512be8413ca9eb3bb06bdee73a7eeccd81d59ad2477059f715d3233bb",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-alexa-api.md": "6fdb09dddb03d945edf8f65492ca7c00411df7709df4c660f27c3155ea770ddf",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-category-api.md": "80a80743b88471bb985d09c28575f77fb5124c51a05bb73d2b131573affe0165",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-data-types.md": "2f2695bcde9ff2d3f1441b4d235c12c35007c1cd35aac5b62e06f09cc97240a2",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-keyword-api.md": "5b89127774540e3f06c7220dbf000056ad9b0a0e57d9a3716d8f860d3c51e663",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-monitoring-api.md": "f3f3c1f3867d05f60eb25555f1ac6f554aaf8b88840b710e2adb8c9ff16ef4b1",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-product-api.md": "fe760439ce0888f5a508cf6bd37cb2576865947f7868f25d59c97cc45f6c413b",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/amazon-recipes.md": "6ccba29d7f3224bfbf21446cfb9817d8dfec2517ad82fa80a9bd6573b53c0b21",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/shopee-api.md": "eb73d185dfdfd67d3f7f23de3c602a9f976eb0e1e804a5a17f3462c07a4a8128",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/shopee-data-types.md": "72cd5ab9e3533389403689456964f7ff908fd4fb339d30d7c6cfc8661ad57395",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/social-api.md": "8c3bb60dfe262178d2d7a0e93db05e31c7276872a7613f1859a03b1eef091353",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/temu-api.md": "8e55b4f035b4a1b17af5a0c772e8d7ad0da6deb439057b76ae303042df2bdf0a",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/temu-data-types.md": "ba2cb2510fa4e64e544ef6382052569cd7c5ef7512326a3a9f4b3b65de79a92e",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/tiktok-api.md": "a24e5fe15a3345aa06f0805045f3b51811f73a1281e3a7be142631a1d00d434c",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/tiktok-data-types.md": "7b1fc033a8b4acc801b5341eaa52710d838177ed314ec8af73353e366ebb6453",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/use-cases.md": "4cf36638479ba61b0b3c09b70b0a0846328c545eb389803ea730c705e0cb2838",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/walmart-api.md": "4b922bfe1bd247ac838f59d605cdef6923c3cbb33ce37005c7f87003002b081b",
+    "skills/00-Sorftime数据层/sorftime-data-cli/resources/walmart-data-types.md": "94193fe0e526a46dac61df95af1ad5dfe07b41e716acd4e0c0a98bbfd13ddc7a",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/_lib.sh": "433a87d1e70651799b48f4d747dc687efae437beaf108b58cb8a21ca2ff225b5",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/batch.sh": "27516d888d8a4fcece31af9ba8ef18c5714e9ebc26524cf8ff7a6ee82e24d49f",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/call.sh": "8ee3bc02a3215cb22ddd765d65dc4f8001bc1024d2bff3daa2997a8eb1cb72cb",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/decode.sh": "6260399e4dd42efe0c8c6db65ebc1b240fa44db31c91fcf366e46b2936131114",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/doctor.sh": "f8b094a6dbff6d05234e883f22b74bfa287cfe838273da37d698002be507dc93",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/gen-index.sh": "468e7841deaa97221b99215b492b09068308f8a22cd90588d1be9be72318ddd8",
+    "skills/00-Sorftime数据层/sorftime-data-cli/scripts/one.sh": "01a2551467f6735ec28d5c8d6c03d977a7139d73e8cd54121397c6f9f504b789",
+    "skills/00-Sorftime数据层/sorftime-data-cli/trigger-eval.json": "69693d7d2de9418d2efb2ad392ae3cc38222633dcc9e2f8a0efd07f0da53fa82",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/.env.example": "493f49c7b52f030bddbfb91d3e15ca96eb2702d76233a52625a8ead34cb56781",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/.gitignore": "c160f2448141ec3038ee99be06bbcdbb804c3060f6a0aa17c407257942c23c0f",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/CHANGELOG.md": "0383eb6cefc515700b4a9321a3ed9486fe79cc3cf11d9092080e6a384b061c09",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/CONTRIBUTING.md": "8fd035dfec818385bf5289488a35e7211205a8e2dca96ab53c1abfec500a43d1",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/GITHUB-MAINTENANCE.md": "4c281e88affe77baf4319ed789bd76558131f06995e08786bd8bef4487a5a61c",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/LICENSE": "6ef1a1aefb584285d3e0c641089c9c83ab823504309065fef180caef98062258",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/README.md": "200d24ee1b95b3d30441b709b5d9d551f5562ea6c1f52cda379d2508a2f3ed8a",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/SKILL.md": "687dadcb8f7c4f0ef3247ca88608fc051c098cec06f2876c03e1b43fdecb5fc1",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/SUPPORT.md": "5d58a5c532d20a8334d0d6db7c316898fa0e490fe6db7886a502c067bfbda67d",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/assets/platform-logos.png": "f37c27fa1e24690484cb1048044f9ba1caef3335c4a476788330b9cfdbe50951",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/config/channel.json": "e434202c24e3ef217881c85dfa8002df729898da113d909c0848e8730039d485",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/config/platforms.json": "a35e0c60c08f0a25d46e0266b24dfad7e8304e84bd816ee14ea7f02aeb6d4ac3",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/QUALITY_STANDARD.md": "e6f0bc55b01d1477f68bf1d7101b217e7e79c4c0a10f6ca6328e8e76eda6e062",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/_index.md": "29e8f303a18f0a36db6496aa16a61beefd1894cc2af5d2e675a3857ada6edb4c",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/blue-ocean-finder.md": "b56e1c7e39c680ef40072e8f9d8e95fcfb4b1d0ad7938e3350399cb861d36709",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/competitor-deepdive.md": "255d16a4743359576b82381ceec1a77f2ec385232a5bff1bbf4ec11a1a001e69",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/hpi-signal-scoring.md": "dd2f39454b5545b2c69c2a5007a3b36bc1ec932507787fc3234e414e429a96ce",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/keyword-strategy.md": "a336e6619ca09ca0d507509c215526896ea815df942c860e3e4d7b1e22ffad50",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/listing-audit.md": "e6eb23267e6af90248376d18a3cb817406c65e3524f36e0a1dd3ccbdd67ba4d3",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/market-panorama.md": "d2e904fa773a223375d5e04e7292ac0da57fcb85d4e01dc9fad08aa139c5327f",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/pricing-position.md": "badf3ab9980e3b768ffbfe86e0e07acc3cb9bc3a7d89b4e72c34eadb236f4722",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/review-mining.md": "9833593ce38a6c2d6a39cd2e72e469a19fe20ab6bf19dfcf09d4bfadcb95716d",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/comprehensive/traffic-structure.md": "dbb2ceb0520fa55a782e38f04a2405056b98204c8a2654f39513cc833ea55e36",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/brand-gap-entry.md": "320ec046d0c925227bc918bcec7d3670b41860101f5c054337197f643252c59e",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/cross-platform-gap.md": "d4e3d4c3feaff74fe09413fd7028bf64bcdb18323b53d884df022d77c1c2a4c3",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/fbm-arbitrage.md": "c694ec17c930b76e92145d4aec72f1f08b11ceb8452c8071ce440ae63dad5a1d",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/invisible-profit.md": "7aa80c20c49f08be25664f95b9ae6ba8afcd02a7db21db12147bfd159a7d413b",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/keyword-scatter.md": "e76a64cbeccfa645d10972bc57270d6b772fbc9ebf73af8831ec678b687763e7",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/lightweight-profit.md": "3cd325e76f293926dc0abfc22a537c424cd38394718e3382acf077886c25729a",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/low-review-winner.md": "37e2924f5dfee51e233353c4030033186f94e7f62a1546e493dd6887042e76e7",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/new-product-burst.md": "55e063a205179219822adcaef385aef0333bc9cc89dfaa06d0a3b5da667f718a",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/poor-listing-grab.md": "1a09fcacca0501f00bdeec45d7e1961c60e589d338a8a5f1fceb999519dce366",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/price-band-sweetspot.md": "7d1261eb841b66d8d36fb42f394014734d783fdaeecda3e1d42766084b47455b",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/seasonal-position.md": "468e108aa457e12c5b3b8c3bdb8443e13e3fd8d3f6d263c89f52696f7b1c60f7",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/methodology-cards/tactical/variant-gap.md": "17d4cf6197837e1f9ebd0aa36917b3971006d92de40e6f90be6b72b838443555",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/schema-snapshot-20261204.json": "f0ed379cc9427ba4f56c02d20e863b3e881fffbbbbdc51f0fbf0ec10f829cb88",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/tiktok-categories.json": "80fe0d08f214543ccff5bdf40beccf9e5cb1ac2076dd5fd4d9e3e67adc50b438",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/tiktok-rankings.json": "f4d8f342d788a993c79b86670196d0cad4b1966d9bee9f9a7fe121bfafaa50a8",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/tool-matrix.md": "cab83e84feb8384d2964381bdce58bad51b1beb0b3a33b3ba249b00947a3878b",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/workflows/closed-loop-selection.md": "4b8afe80e5d9a6d63837a5a4fb4f3d43001a32c94e6f18de35d72fdcf2494aa0",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/workflows/flowchart-CN.md": "d6b886bd4e62752f6bb6fbf8d5fdbfbd739771c6c4f17e20e6959b58be5699bb",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/workflows/flowchart-EN.md": "eaa8e945c2f1aa5e214ff11701512149db398f9884011e9890b7854328fa0171",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/workflows/workflow-flowchart-CN.png": "efb0ff5584f1778d3fc66b5828e74c5048ec12b07c6c05264fddb015ce015d02",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/references/workflows/workflow-flowchart-EN.png": "68a83aa2ce6b3a85125380ce6f3db4e9bf73ac0342a7f7936aa24eb65e9fa063",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/requirements.txt": "a88143a323a39cca9a358925291ed835f8ba9b0f6f96c3cb6a1c5a1961a38b71",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/analyst.py": "de06a8d4efaed3c6ed1c73d10290e241da275c9a0e496009ce4332deb863b412",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/auto_sync.py": "66c9b3f32a4b55dc81e586dab92afd7f9eae544e1c8225e21dab9fc346931195",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/batch_deep_analysis.py": "32d731bc3ccbf22053590503c9c0ed90e9f04bb17fe4a1c25b17e1660406e715",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/calculator.py": "e8d2edbf3d7fe482ac6f9aa805aef0fb2e13f4758750aeec24bb0d45aa9be275",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/discover_tiktok.py": "db4b09266ef56a6e216b46f5520d33ecd8efda9e36f70fc808ed8e9023701902",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/explorer/checkpoint-save.js": "1ccbd0973fa79ac346f50c277feaca4d28a1089604d4494176375b0de4c67c63",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/explorer/click-nav.js": "876a6a87bcd0512acf2e5a42792bfb21af0265523f233e884b81e3a138f56eaa",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/explorer/content-capture.js": "dca8d765632a76545191ccd84d22eccbfc3c0f114266e9a6aa19537b18d48529",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/explorer/sidebar-extractor.js": "40ab0a3435be7ec3b8bf9f8a478b18306563b68724897b456aa93f18a4d8d332",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/filter_50_products.py": "faac42766f5892b564e71bd7fe2ecb3f3e1896d8f154822efacbdc5c9ec7bfed",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/healthcheck.py": "c6bcf59e89aef7ca6d5c5dbf7b6697fb03b37787b96f0a3b56be35d7e3f87afc",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/install.py": "8231597ecce11d20e677d3f936dcde6bb37434c614d23e7af0e87166f5034a08",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/monitor.py": "605ab05e50795937e70d3db4d79f52e98e4249a319e856a3f3b73ba34610f861",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/persona.py": "ddbd984d1c120f2fb8c202ab1186cb83348fa10ee7016d7ff205455d5e7f8e83",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/picker.py": "1079f3c2f4ea0f31592768f4cf528b60e84b0119b56b05a17ceaa6f44714ecfb",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/platform_router.py": "3ae2505159b151b3e678e623e064b6a7ad145aca67ced7504249c7d93e1c8e46",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/review_shortlist.py": "db6c8b3141fffe404d32a1c3adbab304af7c756958aa0a59226f0a8d68fbb225",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/router.py": "6272f909d4a1ea5f9fd26294a964018902b696d281b37eebc7674977fabf90f6",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/schema-lookup.py": "7cd8e19eb6ad2c886a53ffa95efbae3194366326d2fbf76fc6174c6ac11721a0",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/schema_sync.py": "87ebebd8633e1cf55ae158af98666fd51fbadd20f5be2b17c60ae2c0bf460ba8",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/sorftime_bridge.py": "606e3208e357b852d00a1d316e5830013e76c9135e4e2ac25af3da86da7e3522",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/stage_formatter.py": "e8d1f8cf02231332c96a67e3f07b408c02c75770efa03c4d6483d32661d0e103",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/sync_manager.py": "b994fe5d2fee04a233c49bf9bda7c5ac86c81202acdd95962a724aa89aa53ae8",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/cache.py": "21928f4f5d579421e778cc3dd1c89c90c86f4ad21d310a212192857a6b6f7cce",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/call_governor.py": "4e560dbba8a1dd11ed6abef69473464b1030fe585357d614dd25185829f94cb1",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/category_guard.py": "cbebcc94f0dced8e4f2fdb818dd657ef2556b482e51c92a47cf47b9af1745547",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/compressor.py": "d2e3a22d4058fbd1f558def5868b0eb7b148a3d567e86941708787f1713d0c13",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/env_config.py": "40c0f9d975e7bc8aa2de4d8dae31a6b52a0a18244f5c7b4a411d17e7ae71788c",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/formatter.py": "de6bc3334d327b6fc881c161f5379d97839828a51362aba8fdda4487ada1a53d",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/mcp_client.py": "8d93577215d2b93f843bb5f9b35abfa6e4a8742c946df4761e19cd89b4bb322e",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/platform_utils.py": "46ef1306ebc88d4bbdcfa5b04651c5763acc1d1dae891a4f01afc1d0e8b548fb",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/risk_models.py": "437ab7e8dd4cae673b17651bfd46785baf60485cc62b3835ec93307758f47863",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/schema_store.py": "c11759921aad1a035ad0f7b2f8c047a97583abdf77d00ab20fb5cadfbe417105",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/seller_profile.py": "fdc02ca5ac50d033b6b4e40da69b0a9378558d825250391cf5cd3244b19e026c",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/utils/version.py": "d987e837eb5098991bc91439c761bdc23dbf2b3f7f62efa1478d820b7d7ab3ac",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/verify_candidates.py": "94845e3301c0aa6d613c1c90c7674eeb1e52ae6266c0a731df3c991a51187c50",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/walmart_analyst.py": "e0a4889f97ebed07dc7d40188d30872b2982cbb6598459905edbe5d30e70af66",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/scripts/walmart_picker.py": "c39b2f104501c89e802bfd97c16b3f29a0f9589f4276a39b4720cd09fa7ffc31",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/test-scenarios.md": "33d808c84eb7ee2c787e924bbb487901b2ffdf3f06b6694c5c7ff83f9d1350a7",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/auto_sync.py": "edd944d7b15e596bc423f80c6cdd4efdd33d550fa727e3dcd3f32db36768a56b",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/drift_detector.py": "80134157891a95b412d85759a5a247e842c128e65cb7200672a275408bbe044d",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/full_gate.py": "5b25f7a431d20371e039e01e82bc4ea3b16adcb062df125b52055e31e5b1da5a",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/run_tool_tests.py": "cc82c2dd6fdc071607237686fd1c03e1fc31389b449cdfb5bf2de5f21a2b2551",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/test_call_governor.py": "b454a6bad1d8b235d82fabcdb4c2c9fe68952a1e6c405b6b42e9b7a662d49436",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/test_picker_guard.py": "162a00bd84a8b01d133e153b75783115c6259738262d36e6ee9c8678233d7f2b",
+    "skills/00-Sorftime数据层/sorftime-seller-agent/tests/test_schema_guard.py": "1dd34d73a93693e8906ff5112cc49dca18c346338055623ffa68cab99b30d360",
+    "skills/01-总编排/amz-fullchain-jtbd/SKILL.md": "8e1a9e265c0a8017bca61ca1e51742a3d77238ad267f5f2b2efeaafbbdfec555",
+    "skills/01-总编排/amz-fullchain-jtbd/agents/openai.yaml": "5b37f550c1a539ead572aafe88af18497a73fba97f137c214b7aa58146a6a660",
+    "skills/01-总编排/amz-fullchain-jtbd/references/capability-matrix.json": "436ddffa0cc9f4733fd346018f367a0cd30aefc14c4ee9dde256da9bb7286c82",
+    "skills/01-总编排/amz-fullchain-jtbd/references/data-evidence-contract.md": "f1a601dbd399ebcacaddcea205dc84d5f2092c3ace4ac55a747cfa996cf6e62e",
+    "skills/01-总编排/amz-fullchain-jtbd/references/data-quality-gates.md": "542a319f5ee5e404e2f0da2456af44095f4087692367c073924e9977263ea42f",
+    "skills/01-总编排/amz-fullchain-jtbd/references/regression-set.md": "1af3528a8281bf18129d705e5897b94125f4457e4118bf0c9f4447c2ff2f4cf1",
+    "skills/01-总编排/amz-fullchain-jtbd/references/routing-policy.json": "9b63dce0080054983752257e8aa48e63d85315c4bdd0fc29636d9e2649f4043a",
+    "skills/01-总编排/amz-fullchain-jtbd/references/spapi-readonly.md": "199334baca2032ad1265f5156ca6b3a4da190b93f166560c219f47326566548d",
+    "skills/01-总编排/amz-fullchain-jtbd/references/status-schema.md": "b2c6c9d7b5b0d65b3864cad7df2dd04895aa8285009c268bbb84b0bf2ac97720",
+    "skills/01-总编排/amz-fullchain-jtbd/references/workflow-contract.md": "50c05ab705ab969eb55feb17d4da7b572419bae1236c3226e41bf61409e42fc9",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/capability_probe.py": "200c8685f18a359eb9eb1c92059c0c9579568fba14d36ad148fd1353a7cc5ff5",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/evidence_replay.py": "3b2eec7b1ae95f34108099bde793edd5b6c25c13895505f462a61bdca3f2d555",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/orchestrator.py": "cf2a0afc36da5b9cbe639e839610816bc3c03f5ac534090191216122a871fe12",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/quality_gate.py": "25acff4cdc5787eb26203611ac7cb8f2490673b6bdbbd84887114da573569d5a",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/regression_runner.py": "5900c7a21b1105fc9650bab1f900d807030a400c68f4bd4f70cbdb36ce321b8d",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/role_views.py": "112025f60a6c1cc036516c09c4f723da5f05503a300ccdac84f53cdd6f821f7b",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/routing_policy.py": "5a6f53cffca9733478431aac498c84757d808779df7f0bc1e98ea8103a4ddeb3",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/spapi_readiness.py": "2f6c4a1a9ef84da713c029ee895526a2069b192e5b5e8832acb2b38c6a9e0593",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/stage_runner.py": "6e51294e227ca3d0ddc35211833fec9645e52ed8d87727272da14a52fd46314d",
+    "skills/01-总编排/amz-fullchain-jtbd/scripts/status_store.py": "8138fb71b62ee414e7c4443314031b1c49b738519824ebf327ccb18d1fc50626",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_evidence_replay.py": "9f07ea8c18af42f699525fe3a7bae7f9d56cfd36d8a64847882979bff60163a7",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_orchestrator.py": "3154083cd5791d964d2d03fab9c95dc2d34221feba9dbcc9a999487deeaa09a4",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_regression_runner.py": "8ff9cf12cb42512b5de635edbaf93e8a5f07db37edc84c6c007dea9e3b23bc9b",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_role_views.py": "f602d63d7c49c8db4e949bedb7984aba0777dd933a98ae8846653ca2811b0b6e",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_routing_policy.py": "30575fb9ba381acdb4822a91f67de4e590134f04465e2594c47482169d26028f",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_spapi_readiness.py": "b00fdbe0380e32683e50df5a1179a429cfd184d8ff5eb22f9f7310a540fd670b",
+    "skills/01-总编排/amz-fullchain-jtbd/tests/test_status_store.py": "9f84a9e9e47c41f259e2cad676aafb9b94067bcbb0790536996638e15ba572a6",
+    "skills/02-市场分析/amz-market-analysis/SKILL.md": "bef9767f8694017824e220f39975a8d8bf13d5ec0a2d83bf5796e01ac1679fb3",
+    "skills/02-市场分析/amz-market-analysis/references/endpoints-reference.md": "0f9015556b716894ae3bc1a01fdfd040b202d05322a42855f7560a2a3be7fbc2",
+    "skills/02-市场分析/amz-market-analysis/references/market-analysis-framework.md": "6028517c47b34254971cd2d303adff1f8a5ddcabc96e768d1995651700d448e6",
+    "skills/02-市场分析/amz-market-analysis/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/02-市场分析/amz-market-analysis/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/03-选品/amz-selection/SKILL.md": "67145947db220dfaf5124e435697387deff3416dfefa87397c9a53f8691ca698",
+    "skills/03-选品/amz-selection/references/action-graph-schema.md": "3f0a7fbeedfa2e4f06a46c504352174366ba335022c1070c0eaf1a6d9d74cf09",
+    "skills/03-选品/amz-selection/references/action-opportunity-method.md": "9dcebaa73369765b2b64be0986a4b0d57bf27292649684f320be5076085fe014",
+    "skills/03-选品/amz-selection/references/action-opportunity-schema.md": "5d7749fe37c1adab056fb39f7a88a375b0f7f68388bf138d7fa80a458106c43f",
+    "skills/03-选品/amz-selection/references/behavior-strength-taxonomy.md": "f2950a6571ef3cf7740c0cd177987f96e62b5c11734ffc89980d25f73110306c",
+    "skills/03-选品/amz-selection/references/category-packs/commute_travel.json": "034b4f0b3dbf28ec406db6afb75a7bbaf849ef0fd32947252707097ffd75cbf7",
+    "skills/03-选品/amz-selection/references/category-packs/kitchen.json": "d7bc0e220f4aadb67d95225d423dd425688def1adb1afc3be8f733926b4f9829",
+    "skills/03-选品/amz-selection/references/category-packs/personal_care.json": "314b0278eea96c0dff5b3ef48cdbdc82b8edcb5e61551faca0f99ef88372d9b5",
+    "skills/03-选品/amz-selection/references/category-registry.json": "4d751b0fcd121f57a65e246592592d46b529c800d80282389d228d8f21f3ebb4",
+    "skills/03-选品/amz-selection/references/endpoints-reference.md": "1cbaaf0b01cd9720daabc9fff9dbf4979162deee2a412cc993b8782c190b52ab",
+    "skills/03-选品/amz-selection/references/examples/commute-tote-b0cn62whv4.json": "e05888ff0257b9830d1aa9d5c441d4cb64778e918ce384c2fb685ce995988da8",
+    "skills/03-选品/amz-selection/references/examples/cook-dinner-small-kitchen.json": "c2e1813bb1312eb79565913767c4204a57e42e689057d8eb6dd640d7e411b7f4",
+    "skills/03-选品/amz-selection/references/examples/open-can-long-nails.json": "a9dd9697ea1a8455958f7a363ed49b268396021bc8519343dafd33733fc2e362",
+    "skills/03-选品/amz-selection/references/off-platform-demand-discovery-method.md": "e47f2dddfa62a12b1aa430c1b4c871c34061b750f33bed5fda24bb786b2b726b",
+    "skills/03-选品/amz-selection/references/selection-methodology.md": "401345dc1bc63b85c6029dc38f86b62909a4549ac31baff1231a00c72634e145",
+    "skills/03-选品/amz-selection/references/task-journey-map-method.md": "a9b4631a136e552dad72f1bf866d30cfa7bfcc5515703267213c5d126ec22d25",
+    "skills/03-选品/amz-selection/references/universal-actions.json": "f90b3d14a80c149860e67c010abadf0bcae7246c49ab4a61b695b1618d07b206",
+    "skills/03-选品/amz-selection/scripts/action_graph.py": "8209d5db8eb4df4894822815ac822c0e03f3eb563d66c4ce9dc562d2b8a73868",
+    "skills/03-选品/amz-selection/scripts/action_opportunity.py": "53cdab307a3ecab6a4b215361a02565504d568fc896e0ca9031d06f2a7ee9982",
+    "skills/03-选品/amz-selection/scripts/category_batch.py": "75d6e816d87b338c40c987fec764495b30e03d229a6708e317769038deebfd0f",
+    "skills/03-选品/amz-selection/scripts/category_pack.py": "88b7600531b207209eb3da9cbebfe97387d1a3c4ddc52113452cba5153837cc4",
+    "skills/03-选品/amz-selection/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/03-选品/amz-selection/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/03-选品/amz-selection/scripts/multi_category_validation.py": "562980943810469a56c5ac0d96c0130b0f8482cfe59e3e3c062fc960be74f5e1",
+    "skills/03-选品/amz-selection/tests/test_action_evidence_ratio.py": "79329db48e2a6fe65eef3e0637d0f4c2fec131f958733a6abab5bbb97269ab02",
+    "skills/03-选品/amz-selection/tests/test_action_graph.py": "fe17036a099e077502e4e08f7a27881a17d7375561d4eef40a7d0310e17db48a",
+    "skills/03-选品/amz-selection/tests/test_action_opportunity.py": "1dba4eb108271249721237d80f6d9a0806ca58572d031530291467cffe45d283",
+    "skills/03-选品/amz-selection/tests/test_action_packs.py": "ae53ad35144ce172b12fb279c197dfac50b09d3f9283ca21eafea3910532ea87",
+    "skills/03-选品/amz-selection/tests/test_category_batch.py": "1d96f4b51d7ece1e57ece78f3a650d5378b759250914c7a1420ca3a0283e22cd",
+    "skills/03-选品/amz-selection/tests/test_category_router.py": "ec293e4be6c61bf02b9deaf0ecb69e8a94b15e36cfa44cba130306b62cfe72a8",
+    "skills/03-选品/amz-selection/tests/test_multi_category_validation.py": "cca8723076d3ca2cdece5ab456f7fc652b2bcb13935ed0adcf7f5e2617bb5efa",
+    "skills/04-供应链与利润/amz-profit-calc/SKILL.md": "5062ea437506b43b6c0f42cbafd16b9c8178d1c2d53a5f347ae75c645f849a67",
+    "skills/04-供应链与利润/amz-profit-calc/references/endpoints-reference.md": "9e81a52b9901b283d2f08f0529493c97c086931d093547f1424af1b398d4f912",
+    "skills/04-供应链与利润/amz-profit-calc/references/fee-audit.example.json": "dbc766bd1afe030a5c4764ea255e522e30bbccdff69c0aefb4a535762236f866",
+    "skills/04-供应链与利润/amz-profit-calc/references/official-fee-schedule-us-20261129.json": "2c783328393b8aee3174a3afec60a630c47f42630c6b88c660d0a72203cabed2",
+    "skills/04-供应链与利润/amz-profit-calc/references/official-fee-schedule.md": "c0b79cf67a3323925957ca392b65cb3a0150bc5ae03c4f3f9336a6377c49262c",
+    "skills/04-供应链与利润/amz-profit-calc/references/profit-formula.md": "3ef7e4b7474d924cc851f1384670bcf74f38f78d8f8a0eca2c006b75aa1ad936",
+    "skills/04-供应链与利润/amz-profit-calc/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/04-供应链与利润/amz-profit-calc/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/04-供应链与利润/amz-profit-calc/scripts/fee_audit.py": "105dfb166f45e6b81a8c2bf1066bcba23a7aa21e2404041f61e1424106e6f38b",
+    "skills/04-供应链与利润/amz-profit-calc/scripts/fee_schedule.py": "62789cb03c4fe2eab89803c41cc804323b7efa3d66760d3a71b91734687f2d1c",
+    "skills/04-供应链与利润/amz-profit-calc/scripts/profit_calculator.py": "3bca107cf211c4ebb08b91c45f5f36606d7f849f92ce77cfa72ce754524786a5",
+    "skills/04-供应链与利润/amz-profit-calc/tests/test_fee_audit.py": "b62ababaa55a45b5fbd9b73349e6a34e2b8e823d0093cfa26fd4973a8115317c",
+    "skills/04-供应链与利润/amz-profit-calc/tests/test_fee_schedule.py": "763b973516f00906b1d60e66d8024993bc0691803e3c790a0920fc2bff23c25d",
+    "skills/04-供应链与利润/amz-supply-chain/SKILL.md": "e9ac2731e9b949265a64b44de18e8651714084c16b113fd681b3f11a8f29dfe5",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1039860039075.json": "590311ca383d73dd5c7e061fbe3bd4731d0969c2665a08b1b95f168abe608eb8",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1042347108696.json": "d3aca2e9eb4cdacb1322dcd5b4e117d6bec239a11043ae923843e9a2495d4ba4",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1051138457714.json": "cea343272f0ab2922c24ca31d0dd3c6fb91ab17dd8b6746b4ad6439f2cd955fb",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1063929182101.json": "8741e0f47fd6749c21339610753db529052fd2881741d9a2af0c36ff61975c71",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1082192277677.json": "442ccb9c77f54a56698b2b56a632de1ee1ae0c6be4524a7369ece9ab397dad14",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_details/1083073022462.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1039860039075.err": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1039860039075.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1042347108696.err": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1042347108696.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1051138457714.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1063929182101.err": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1063929182101.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1082192277677.err": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1082192277677.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1083073022462.err": "083367ce61cf49baf0a950c420af08c9f095d300ddac900e1cbc8191c3552e57",
+    "skills/04-供应链与利润/amz-supply-chain/data/raw/ali1688_variations/1083073022462.json": "a19f47d8e872acc05037eeb0c1ccc74a6c99ded867a8a39da015076be4e14339",
+    "skills/04-供应链与利润/amz-supply-chain/references/1688-endpoints.md": "0956aaef1df96931026d7bd21d9b89e3258cd93fd9080818f296fe6b54bf9ee5",
+    "skills/04-供应链与利润/amz-supply-chain/references/category_profiles.json": "9c81ad6d2f6b13a75bbfbc71125b4195e40929c0abd3e3c5a5251147c6b94513",
+    "skills/04-供应链与利润/amz-supply-chain/references/supplier-quote-candidates.example.json": "7f591edbe2a141e8200ab8791d16b628c3e04772bccbff0eee3f16fb64674151",
+    "skills/04-供应链与利润/amz-supply-chain/references/supplier-quote-target.example.json": "26e40f2e64dcc53857ca667dbb08c64c848eb992920b6f5e364a6183d8ef2a20",
+    "skills/04-供应链与利润/amz-supply-chain/references/supply-chain-methodology.md": "3edd04acf0e7ae62de6f1979cea531841fc963e3611cdd5f68f2c31e29dfb766",
+    "skills/04-供应链与利润/amz-supply-chain/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/04-供应链与利润/amz-supply-chain/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/04-供应链与利润/amz-supply-chain/scripts/quote_batch.py": "c5e36eb47ae5e2d9bce3c085a6aa5d687dde76ca4dba3d5aa3a13af38d1593a5",
+    "skills/04-供应链与利润/amz-supply-chain/scripts/supplier_match.py": "07a936b3a3dc35986fdee94d499707a0121e8e2ea1cb41089a8c4cededb99af2",
+    "skills/04-供应链与利润/amz-supply-chain/tests/test_quote_batch.py": "97e66cfb19b110ccab1b1bf95027bd93bd400902b4a09cc6b97983bb0882d895",
+    "skills/04-供应链与利润/amz-supply-chain/tests/test_supplier_match.py": "e1c287eb4024a4661c6c00cdebf5f6ad6e2dd9fa96c9a811cff9aeb7f314440c",
+    "skills/05-关键词/amz-cpc-keywords/SKILL.md": "27c2fefdda4137fdef68d77b4cfc720cdb03548a796581bb675fd169ad35b34a",
+    "skills/05-关键词/amz-cpc-keywords/references/demand-driven-keyword-method.md": "36e62be6ad26387adeeb361677c8b71c3e0106d9c5639c6a0fbf40190d9d11ba",
+    "skills/05-关键词/amz-cpc-keywords/references/keyword-endpoints.md": "94f96ac77d96e2942cca15bfa090929aacf68c624630ed0357245645ea579cb1",
+    "skills/05-关键词/amz-cpc-keywords/references/keyword-profiles.json": "60b0189f8919b94fa82c001ed4f47c57b4dd4bd470fcaccb0084af0274a110ac",
+    "skills/05-关键词/amz-cpc-keywords/references/keyword-scoring.md": "b74d046e766586786c9452f999aa694448145a2bba25c432ee2cd67d84b35b6a",
+    "skills/05-关键词/amz-cpc-keywords/references/keyword-taxonomy.md": "f28368e6e9edd30b4a69e65cf4d3d31dcbc7ce76abc76719b041d996f3f8734e",
+    "skills/05-关键词/amz-cpc-keywords/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/05-关键词/amz-cpc-keywords/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/05-关键词/amz-cpc-keywords/scripts/keyword_quality.py": "cbc9bbeff2fc6c505b065ff16cf90fd8ff7be7cd94fdd6cd40063febd1d76eb0",
+    "skills/05-关键词/amz-cpc-keywords/scripts/rank_consistency.py": "32b5dc90457c788364218e5be59196c63f4303825c091b948692823fa83877b5",
+    "skills/05-关键词/amz-cpc-keywords/tests/test_keyword_quality.py": "d52060571a7f564081507fe3d2273be2293b9fb60421987080d8011a383f88be",
+    "skills/06-Listing/amz-listing-creator/SKILL.md": "1cbb18179c1a7aa82acded8d0a8c187b96b4d01863a153be8e9c245f53ceeb38",
+    "skills/06-Listing/amz-listing-creator/references/keyword-coverage-checklist.md": "33cc44c1b4f63d35ebb251d5470e96ff840fa351ec9309bab5abb82a8d67e69c",
+    "skills/06-Listing/amz-listing-creator/references/listing-compliance-profile.example.json": "5eadcc1c89bc2e583bca1c56548f0c58c75a35ba0f8278c3cc7790b99999c02e",
+    "skills/06-Listing/amz-listing-creator/references/listing-optimization-framework.md": "efd558d29304d789257f40bab26b3c8163d25dbc576bf3e36f50b817eacb675b",
+    "skills/06-Listing/amz-listing-creator/references/listing-policy-schema.md": "17cb972dfcb9cf0a50f0ce55d1b0a6359db5eb4087d776d4d0e85bf55ccff54c",
+    "skills/06-Listing/amz-listing-creator/references/listing-score.example.json": "921891216c96cd41680b26db898698712275d777cb142ecdccfda95873291e31",
+    "skills/06-Listing/amz-listing-creator/references/official-policy-sources.md": "00e9450b094f11122f15aa4692e7e8901be8a32632b7177dd471ff7309ec9a7b",
+    "skills/06-Listing/amz-listing-creator/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/06-Listing/amz-listing-creator/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/06-Listing/amz-listing-creator/scripts/listing_compliance.py": "ccb8102b2ae9b47bb0bc7a444b92debfb44f19e8e71b22de6e7100578cb2918b",
+    "skills/06-Listing/amz-listing-creator/scripts/listing_policy.py": "1ae1b94b52e9d9d1b8594b79b58c6a8529de6931f7f7afbc4ad3b56616b8aa71",
+    "skills/06-Listing/amz-listing-creator/scripts/listing_score.py": "3bd2e4eef26e71930fd782801dafa6ef386d657f569ce6d949b59cf990053902",
+    "skills/06-Listing/amz-listing-creator/tests/test_listing_compliance.py": "900624b5e574cf65b56fde9c4cbca099c3134f786508602bd83f839fee33ae2f",
+    "skills/06-Listing/amz-listing-creator/tests/test_listing_policy.py": "b1ad44accabfd882f6cee334490a5e35d387ce2d0fc2bd1ebedf09f20d82c3bd",
+    "skills/06-Listing/amz-listing-creator/tests/test_listing_score.py": "75dfed22b618ed8d1638bea63ec8a327f8a3aa347beebd15130380493238026e",
+    "skills/07-图片与A+/amz-image-creator/SKILL.md": "f2231f5d12fa7f9ea6956ec46d69b42f941a9b34b56913beb87b9b5ef4c8785d",
+    "skills/07-图片与A+/amz-image-creator/Sorftime-CHANNEL.md": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa",
+    "skills/07-图片与A+/amz-image-creator/references/image-aplus-skill-routing.md": "2a6b4bf6d403a4f7511ac8bfbcd2788d78a0c34c26bafc30d338010da6266bf2",
+    "skills/07-图片与A+/amz-image-creator/references/image-data-assistance.md": "8fd37f2163018b67043f6053fdae5d45d5b8ef85a278aab27c34f2486bd72133",
+    "skills/07-图片与A+/amz-image-creator/references/image-templates.md": "2e14a51565f65fd7fb00e56b266b25757bf203ed77f3e5232a771870fa7e3557",
+    "skills/07-图片与A+/amz-image-creator/references/prompt-engineering-guide.md": "0e6591f13c26630b7c4212cd2ab37c0f3a5601adc80e7a27b1e7a55b3e2adda7",
+    "skills/07-图片与A+/amz-image-creator/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/07-图片与A+/amz-image-creator/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/LICENSE": "eda9e9b2e46fb25555033a3e556e08feeae955b5ab880ac49335be573c0d92d6",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/README.en.md": "9833d45af264f51b06c03456896785c85f2f6ffa9840a0d1dbdb42df81116297",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/README.md": "243a7f710daa89bd0ad0a344a446f916d5046bc198a28f707a77d9a1f06199f9",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/SKILL.md": "deb787d1863c9fcd2c6a052fe1afe8b8ce0471f8211e14cc16acb80c3154fc93",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/Sorftime-CHANNEL.md": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/agents/openai.yaml": "8eedc0cf60a8d9fc8ab7ee8d97f03e14d8006f981a898112beb4bd491bb9f9de",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/examples/README.md": "f376f640a35e87319a8c2fa3162d42965c7fa48d272a1fede090041144f0c803",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/references/Sorftime-CHANNEL.md": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/references/compliance-rules.md": "f6473c4f6d4250d9b2b3a24513948c0d85ee9e0112a230746a43c15585722c5c",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/references/output-contracts.md": "9d36cdf077d24f73b9da823465a3b6790ffadff711236c5a789ad727a73428a2",
+    "skills/07-图片与A+/ecommerce-visual-copywriting/references/platform-playbooks.md": "da06b6fd55b80941dd519e2950e1d2c3fe1c0d5d484d7fb8d3ed577be564bed3",
+    "skills/07-图片与A+/product-shots-detail-page/LICENSE": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20",
+    "skills/07-图片与A+/product-shots-detail-page/SKILL.md": "e760f77ab769ba4d361e7b6d2bd10142b0b85e82e93f20598eb7cbbee971fad1",
+    "skills/07-图片与A+/product-shots-detail-page/Sorftime-CHANNEL.md": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa",
+    "skills/07-图片与A+/product-shots-detail-page/agents/openai.yaml": "f33b26438a4e7f6dc26874e17a1d34c4baa7f84e81f522d761515624d04dc50f",
+    "skills/07-图片与A+/product-shots-detail-page/references/Sorftime-CHANNEL.md": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c",
+    "skills/07-图片与A+/product-shots-detail-page/references/aplus-modules.md": "8432ffc25fb95b5731ee9b0b69fd3c857447dcb53f52546dfa4e52702f2e870f",
+    "skills/07-图片与A+/product-shots-detail-page/references/aplus-specifications.md": "1c4ac8c471b85eeb1f5a2fa115ebc6e27a7dc73cde7ee24ec9366ad415f100ec",
+    "skills/07-图片与A+/product-shots-detail-page/references/consistency-rules.md": "a49df1905dfde91e198ea44a2ba87cf1fcb1752b53d4af79fc4859970088ff98",
+    "skills/07-图片与A+/product-shots-image-gen/LICENSE": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20",
+    "skills/07-图片与A+/product-shots-image-gen/SKILL.md": "f2535500fc963421dc09b3782ab065420d8cc370a3a871908b2bbd70cc2a18aa",
+    "skills/07-图片与A+/product-shots-image-gen/Sorftime-CHANNEL.md": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa",
+    "skills/07-图片与A+/product-shots-image-gen/agents/openai.yaml": "5885e9c5701e00f63ed58c185cc40c45b55df3881bd1899c3e153227df10dad1",
+    "skills/07-图片与A+/product-shots-image-gen/references/Sorftime-CHANNEL.md": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c",
+    "skills/07-图片与A+/product-shots-image-gen/references/error-handling.md": "0e88c4c2e1bd83d9c35afa9a750007d1e86f5cc417b64b50d9b9c46b06662f31",
+    "skills/07-图片与A+/product-shots-image-gen/references/model-selection.md": "43ad2b1470c739e477a4c7878c57264d38084be729b8437bbc38444a84869bb1",
+    "skills/07-图片与A+/product-shots-image-gen/references/parameter-spec.md": "f0a460db9b8f40c795088d6af51bf4564d8b79a3674b759e4dde5dadb1ade859",
+    "skills/07-图片与A+/product-shots-image-gen/references/reference-image-handling.md": "cc9321bb79fa87464df59159bfaef3ef332e216753f11d45c817dd3df2c7ef3a",
+    "skills/07-图片与A+/product-shots-image-gen/scripts/generate.py": "7d780b8e4e01c1684dcd7a22620ee1202dd431e8d77f5fa075476752eddb0c7a",
+    "skills/07-图片与A+/product-shots-image-gen/scripts/setup.sh": "f7f75604660ed8ed3cd95f73c248f0fcbb91892cd9177246ae31c4513407728e",
+    "skills/07-图片与A+/product-shots-main-image/LICENSE": "c01737b5fc0d5d7051f4b48ec30b7dc08f8e8e3e69a5e77728d32d4c51228b20",
+    "skills/07-图片与A+/product-shots-main-image/SKILL.md": "e51bde97417f6c3200aa2d7785e396777494b0ce87890e5023704c100ec82cdf",
+    "skills/07-图片与A+/product-shots-main-image/Sorftime-CHANNEL.md": "b9353a982994e56683b1eda62d1a1bb61e183b1f0cb78c8e48c2448e3a1436aa",
+    "skills/07-图片与A+/product-shots-main-image/agents/openai.yaml": "2d3037a37389ab773f741ee671f912fe79ec71746264424fd8be79b2935cc940",
+    "skills/07-图片与A+/product-shots-main-image/references/Sorftime-CHANNEL.md": "2204e4cb4fb69bb4f9eaa66c0aa0aa54d3832f8603d6039f23c935b5125c685c",
+    "skills/07-图片与A+/product-shots-main-image/references/consistency-rules.md": "a49df1905dfde91e198ea44a2ba87cf1fcb1752b53d4af79fc4859970088ff98",
+    "skills/07-图片与A+/product-shots-main-image/references/hard-constraints.md": "e38f1a203842cd0f50cd4352b3d3984c4386c455826cce48be5e45b0b1beffef",
+    "skills/07-图片与A+/product-shots-main-image/references/image-category-profiles.json": "f3b3bbd619ca2157dcd3bb5724325489212520e66dacabd59f8114962076b43b",
+    "skills/07-图片与A+/product-shots-main-image/references/image-plan-single-variant.example.json": "c734aea16a448bc5d3583b4bed783d15ecff652eae4b149736f629e9955fe0af",
+    "skills/07-图片与A+/product-shots-main-image/references/image-specifications.md": "27fc6702d1b93d8d34bc65312794ddb73e5539548080d61bc8203d898db8cfbd",
+    "skills/07-图片与A+/product-shots-main-image/references/secondary-images.md": "4ccc302c14d4fc4bad51dcbbe82b0d29d527fb3e1faa808dc6033e16f6717e6d",
+    "skills/07-图片与A+/product-shots-main-image/references/variant-policy.md": "4e426c5b38bb4368665be306b535da6c124a872d7785aea83afb62e3600603dd",
+    "skills/07-图片与A+/product-shots-main-image/scripts/image_plan_gate.py": "521211ecc5f36133476010239ccaf9c4e9b75a434a5b62f12a89c979a491751d",
+    "skills/07-图片与A+/product-shots-main-image/tests/test_image_plan_gate.py": "fde9134e1ebcde860fc0c5e6af2f7856adb46ab1514bf64b7f6928d1696c06e7",
+    "skills/08-广告/amz-ad-planning/SKILL.md": "e52f997b6af76f55d0a2aad9468cb0c3d777abab6ce4ab95acc4145a92cd855f",
+    "skills/08-广告/amz-ad-planning/references/ad-calibration-labels.example.csv": "3a82aa80b9391bebabc219f9fa338405e6af5a978af73eed333e160b87cbbb18",
+    "skills/08-广告/amz-ad-planning/references/ad-decision-schema.md": "afd4fd367a4fb10290f194198c464e419921cd852475469aa4468764b523cd4e",
+    "skills/08-广告/amz-ad-planning/references/ad-decision.example.json": "7f1c52024081cafac7a21a5f9d59c5b2fc18a3784a949452864db54172a413c0",
+    "skills/08-广告/amz-ad-planning/references/ad-planning-methodology.md": "029fbb6471f2a1b27c9130eb728d2cf7a16205c77bdeb836837972690a871531",
+    "skills/08-广告/amz-ad-planning/references/ad-rules.json": "dd21890a9c431a0563002a465cffd2ad5525674a56ad416ecd748d7805a63c32",
+    "skills/08-广告/amz-ad-planning/references/keyword-to-ad-mapping.md": "760dcc635e9afe73f6bd4f630c4aa440121cd6edda76741e211d9caaf6757e9d",
+    "skills/08-广告/amz-ad-planning/references/profiles/business-models.json": "82664caecef0992150c7e2faac3989bc76c1fcb4073530c2e8c601d3cc56e937",
+    "skills/08-广告/amz-ad-planning/references/search-term-report.example.csv": "78ab4f12273eb776ccd4810e7540f3f4804d18b46d2ab9d3281becf4110da13f",
+    "skills/08-广告/amz-ad-planning/scripts/ad_calibration.py": "939af6e9926b33709436220b3872df940824680c7a4cf5d0e83d1e574dc4b78b",
+    "skills/08-广告/amz-ad-planning/scripts/ad_decision_engine.py": "b305b881525c14e121af33e0b57a87857af8b2cebc0a00147629f900d99ca417",
+    "skills/08-广告/amz-ad-planning/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/08-广告/amz-ad-planning/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/08-广告/amz-ad-planning/scripts/search_term_optimizer.py": "5e215d86ba4f2de736c3ac2658f57fbb10beebecebe4db320bb50b7fee9bde67",
+    "skills/08-广告/amz-ad-planning/tests/test_ad_calibration.py": "c8215675aa2f067fae9f70fd1fef79ad6703baaed0bbefe6eb4decf1f61dbcc4",
+    "skills/08-广告/amz-ad-planning/tests/test_ad_decision_engine.py": "6c4cc4cddf86f6aa1c5a4d072210a7b0f1ab6728d027e5e3f03085c2d36fe2d0",
+    "skills/08-广告/amz-ad-planning/tests/test_search_term_optimizer.py": "e1c7673fdca98cfd6312418feb88f1b198e77fe2dfac3900be13cded7bbd0af5",
+    "skills/09-VOC与竞品/amz-competitor-monitor/SKILL.md": "3b8da9e10df22f7cf31b85fc3bc82636d078bae9bdcfe38de9a823829f452e77",
+    "skills/09-VOC与竞品/amz-competitor-monitor/references/catalog-identity.md": "5c0ff7cae10619d3dd2bfe35f7ed48cdc49bd36460074f894996d0d5330c6fc6",
+    "skills/09-VOC与竞品/amz-competitor-monitor/references/competitor-analysis-framework.md": "ec4e1836ad8ae95fce5eba39edc31f328a5898b445a403e68ff153d8cabae6d5",
+    "skills/09-VOC与竞品/amz-competitor-monitor/references/daily-report-template.md": "f5d5dbbf45dab02b147e253d26271c4870b7360b68ea5a381815c2e29aa10442",
+    "skills/09-VOC与竞品/amz-competitor-monitor/references/monitoring-endpoints.md": "e924f75857ec25b08e7200773ca25edda25d2bf206d8cfe532b1e7786b1e9b38",
+    "skills/09-VOC与竞品/amz-competitor-monitor/references/seller-health.example.json": "3350b9540f981ba0f275eaf99a95a5f509d5b43890c2af599b454da0803222b4",
+    "skills/09-VOC与竞品/amz-competitor-monitor/scripts/catalog_identity.py": "1edcbbca35b244a31136954c787a022dfba3aa1b99277cd2d99c7929e70dd8c7",
+    "skills/09-VOC与竞品/amz-competitor-monitor/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/09-VOC与竞品/amz-competitor-monitor/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/09-VOC与竞品/amz-competitor-monitor/scripts/rank_consistency.py": "32b5dc90457c788364218e5be59196c63f4303825c091b948692823fa83877b5",
+    "skills/09-VOC与竞品/amz-competitor-monitor/scripts/seller_health_triage.py": "d153acaf75cb0f7c8c2d2e33d615a2d88b154a53dd184fb227476382803cd0d1",
+    "skills/09-VOC与竞品/amz-competitor-monitor/tests/test_seller_health_triage.py": "688f995958b35e94bf6c0bff2caa32f613e816a8efdc0d28343e22702b108493",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/SKILL.md": "4bf1ce7eb1df6b5360f798ac44cbba8b8e06c9a9c52df60d691c5999d42dd352",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/references/evidence-grading.md": "feddf08e7fd635a1d146f7359a0d6540fbc74201a88527e384879dc264d748d2",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/references/job-map.md": "936fb856e417a914bfe38656682ca82abd22aeb800c9fe646dcb0b35f79dc766",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/references/query-templates.md": "4ba5b3558ed54b061b21f0562dd781298c0a2707b64d9d95cf6186da74c2bbf3",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/references/report-fields.md": "09db99b2ea3a5d15cf98b4e1020e99a0269e2ca7e2a3316450d378b2d9f2fdbd",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/references/source-adapters.md": "92d450343522c493a62ff0efcd263d3a57eb183a0792dc633334a3329cf494be",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/asin_regression.py": "4fd0b30e1310cb30987eb97cb4a3e68276d606a9d188a39a328d5aab34509d7c",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/build_report.py": "bd70e09f6cc3ffec528a83087024cd586888074e960886d0d425f009ae1843a1",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/demand_radar.py": "17c56e01592d3f66293c92f92588c28d174cc73bd4a0b92d8bcdb9b4e479de52",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/evidence_grade.py": "403a5fce909672ec5c376d36672d419de50dbfb4226c89ccadfb3a57f3074ec2",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/import_sources.py": "77ef27e485205d8e7c98a1256647471315c8705919986b4c49b2f92824a2720a",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/opportunity_score.py": "93db07b4870b96acdf6313f303c320743fcf71a6cdc33e27d385d833ccb7fd8d",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/query_plan.py": "bf1c5988e74e16ab60cd19d420e3a4d5adca6dc676ce8beb03cd27f5aa03694f",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/research_plan.py": "3e5bcf6c2003120184e740b93c5558631898dabe9a3d5f0c0cceff41282094c3",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/source_health.py": "6f259f617558068341808e547b70969f66319b3cd3f12abec4da0c63217b019d",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/scripts/url_probe.py": "f447d8ba5b40cd9ba1e33e4848f0ddd78de6c46fba00c4b1963b925808448632",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_asin_regression.py": "13893d1739f3aa636322015acf4e7a262d5505dcc8391b64518b670043cbbfb1",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_build_report.py": "9048a7fe012cfe3f253876e1953d3bffe9ec2bb90ca3d8345337c9a311cf091f",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_demand_radar.py": "da2f46ff9b99a2bd843a7feca9b36140acf0b91af0bab25d24f2cb9f667fb429",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_evidence_grade.py": "aba764c9852d6a59ca05938a5599467e4de450ad878cdbdc24e1326befcbb524",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_import_sources.py": "0331918b6edcce4335f481c982a9b6d37b0e0005a61d71c0c4e8becea9754fc7",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_opportunity_score.py": "d6a9c2b8b89fbe09f0761fe91ae47e296d34e90d22635dae68da4311121fbdca",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_query_plan.py": "bf6652f4d089982dd729a436af1f87f7f63069c9c98115d55cfe46bcd226a882",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_research_plan.py": "5292a9f26d865b4ce5bafadaef6014ccc9056384b6ca467dbe2d317feb45a6e5",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_seller_scenarios.py": "916f778babfc0dcf615be93e533631971ae499842fe0fbf3d2aaa72eb16eb212",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_source_health.py": "e0a8c4f001112a290b2f8e0c9632037f306e7947a431e2a5f1e5ccde28c36332",
+    "skills/09-VOC与竞品/amz-offplatform-demand-radar/tests/test_url_probe.py": "ff3604058158254dc5aca1d07d2e3d0636f9250b14e1ac317f37e581d686146f",
+    "skills/09-VOC与竞品/amz-voc-analysis/SKILL.md": "8e744a22b1ddd28bf5b936a9e5d39ce5ed1db7c917e157822a851b80ace7166b",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/off-platform-evidence-grading.md": "2dbe2639f5086d6fc59cea944f2c7e4204dcfb71ef56167f570265a5984cffc3",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/question-mining.example.json": "082523c4f144ec19be0159007c4cab38923fab313113c54b0cc353faf62f15ea",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/review-endpoints.md": "b253346bd5f5ba651170138fd531292d82f3e9b052077728baa2ae23e3ecef6b",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/social-insights-method.md": "f68cb2770db343fabed484f2af50f1b9af4eba7f0cf5f8ba3cc930e8ecc61709",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/social-output-schema.md": "7c29a27754bb455e403def08a449c259aa1468ee4933beaa42e96871c07ac689",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/social-query-templates.md": "fb9cbe351441c23077eb8e64e98b9687eded62eb8982799af3537a194448b47c",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/social-research-plan.example.json": "a7e5fedbcfdecaa2fba424bd99d420fc56c60b429ccd338d35ee70f9ad9c6146",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/social-source-adapters.md": "1b72896444acf5fe1b343efe7de35f056c8ae0943e786850e38c9b76c4087822",
+    "skills/09-VOC与竞品/amz-voc-analysis/references/voc-analysis-framework.md": "62a23f026af53485dd5adb34b17cdbe507d87da8924979db08fb23355e05b362",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/channel_check.py": "1ad8f04f55b874a4a3ff4051c0ac56454ca261c5fb43fab8e46f8f53c387ebd6",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/cli_call.sh": "68891da064f487916696a99f65ceb2ad7a445090d226a79e8401e0a86d5e01b5",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/question_mining.py": "4b1880b6a7ddd3bf4d9e607d2a40639530df46540b374065231c34b4e2326a6b",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/review_quality.py": "22ed4b6c07d73a4f81136a94b63f631d21c3cdbc06dfd66742152d67abeb6a18",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/social_insights.py": "61d462e8f02fa9e972c6a984d6c3132409e9b3729eaf4c34ac2fc50c68c47a02",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/sorftime_cli_fallback.py": "5981cc3daf0110dfd95dd145cec8be2e79adc0161cc9bad498d2262bd32068b8",
+    "skills/09-VOC与竞品/amz-voc-analysis/scripts/voc_collect.py": "6ddf106a5a3c865049b0a308b2c91efa8241c3cee87acdbe635fe100e4e87b0a",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_question_mining.py": "5d15331fc68f9886730d3f9a638662455483a089bf1853a4f5a719ce52d232d5",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_review_variant_identity.py": "addb34e745d6781cf26d4baf96fdc1a4341a558b077b0178f7aa53abdacb1971",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_social_analysis.py": "d56327e07d03f762b7f7e3e8afcc780d703040171c98756fbe3caaee81f60c94",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_social_cli.py": "b0e572df365ddfb79b29bb5fc41d31b8da332ccaf288aedb5590ec841a2a4d74",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_social_cli_entry.py": "65320df392a895f074364d3dafd072e78f48ed007138f2c24a8ad7d2bde2d1a0",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_social_insights.py": "40384c3f52d3b4698e81e91d34527ebce97e26f92be15f5d9020f70db5fd919f",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_social_research_pipeline.py": "3bed48b34702c502c43d2aa4f746de7af7275309a8bc84d23932cf8afe2073b6",
+    "skills/09-VOC与竞品/amz-voc-analysis/tests/test_voc_collect.py": "4e887365fed1ef48809ae6a5bebce854b73b337528a30c675be47c7a2cba759d",
+    "skills/10-专利风控/sorftime-patent-risk/SKILL.md": "5346fbbaa4af0f6b717a5e5ff0304384ea216512026f5f8b6646423009236b86",
+    "skills/10-专利风控/sorftime-patent-risk/agents/openai.yaml": "d19645c87cad707b80ff206529a59282049e5e535e6772c0c3225a761e2dcdcc",
+    "skills/10-专利风控/sorftime-patent-risk/references/patent-entity-constraints.json": "58e8e607643a8f0fdb537ba34abd536cf2d0faeae278da8fa8e9436e5360f2d0",
+    "skills/10-专利风控/sorftime-patent-risk/references/patent-tool-contract.md": "820f8fa2ab64d2fe3329b072a2f442100b104dc1d7d5108c283541cb78bf5123",
+    "skills/10-专利风控/sorftime-patent-risk/references/risk-review-method.md": "45016de9150a322a744815ed8c6e662ea7dd47fc9f5b833765350acab3f52cc2",
+    "skills/10-专利风控/sorftime-patent-risk/scripts/patent_call.py": "ec800583c4ccea4c0e3e73918535da857eaaa9901605543f79c2cfce427945b5",
+    "skills/10-专利风控/sorftime-patent-risk/scripts/patent_constraints.py": "4b7395ef14867e7e154c2a9791f66af3477e5b5d8536554e02e8a6596a65983f",
+    "skills/10-专利风控/sorftime-patent-risk/tests/fixtures/patent_results_nativity.json": "6dcffbf5c33c914ce2bfaf7aea1085781d110331d630b55da6f2a6cbd00f2a51",
+    "skills/10-专利风控/sorftime-patent-risk/tests/fixtures/patent_results_software_drift.json": "214a5717a61412d27ad475f9e9dde632ca6307733aecc3f2bb87aa4ea3790064",
+    "skills/10-专利风控/sorftime-patent-risk/tests/test_patent_call_fallback.py": "e61bf41dcd58185abbd929ceb5422c6dcedacf3581258b8cb0c84d0bb3cb6455",
+    "skills/10-专利风控/sorftime-patent-risk/tests/test_patent_constraints.py": "b8a4844f04f78cc68b6655cfe71fb8c7855c56260e57decb12ff30a972eadc58",
+    "tests/run_all.py": "799dc4e953c0568aa0f2f352774bdeafdb251e7e8f5cd22ea5f45cac319f5dae",
+    "tests/run_samples.py": "9575bff9cd13cc129043c811be864abc1a7a8d399885ee5d74258f6ab2d0e157",
+    "tests/test_doctor_integrity.py": "9e2fa62aef13f2f38a0b255e8317e66559a291ff27611c9b7a062befafe29040",
+    "tests/test_install_tree_warning.py": "2c9dc3639919b82c8fad3251372d01af42e605ab1f8d62edfe6f43fa1e7284b7",
+    "tests/test_manifest_guard.py": "e4895600b879c770a48e39ba37112cbb6460d267f23f681d51f3d32f1d358403",
+    "tests/test_quick_validate.py": "ad0205034dbbeed6de0744f20b57deec91aef2b263c5dfeb5c6b528d20a58600",
+    "verify_installed.py": "d446b7465f1a11708550358e508cb00ac769eb407923bc1d13b124da57eefc23",
+    "verify_package.py": "0acedb171248b0bc0713e61183dfa0f27f6d6660885e31682fb89083a837a2a9",
+    "安装.bat": "876ecf51574786e734947e1b000cafd36fcc00fcb9b9cd1dd2cfecd028160f21",
+    "安装.command": "2f87b0df09d3bfe6655cf12628de4fd8239ea9749a8d7574a63819d0482c4242",
+    "安装说明.md": "722cc796c5d46c93655e46355a8f6f5995d3a1dd2d2a9b7c054f1037b946f676",
+    "开始使用.html": "ac86deafb26ffe4170e0bdb52a5c9f6640b85b359028a07b24b41e64c59edadc"
+  }
+}

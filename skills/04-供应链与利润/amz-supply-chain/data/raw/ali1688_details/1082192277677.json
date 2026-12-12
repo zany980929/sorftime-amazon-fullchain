@@ -1,0 +1,48 @@
+{
+  "RequestLeft": 2711,
+  "RequestConsumed": 1,
+  "Code": 0,
+  "Data": {
+    "Title": "跨境亚马逊新款托特包女通勤健身大容量绗缝多隔层手提包蓬松秋冬",
+    "Photo": "https://cbu01.alicdn.com/img/ibank/O1CN01vxMXGs218Zpvm4Zkl_!!2222229046940-0-cib.jpg",
+    "Url": "https://detail.1688.com/offer/1082192277677.html",
+    "Price": 0,
+    "ProductId": "1082192277677",
+    "ServiceScore": 0,
+    "ServiceScoreDetail": [
+      {
+        "Title": "采购咨询",
+        "Score": 0
+      },
+      {
+        "Title": "物流时效",
+        "Score": 0
+      },
+      {
+        "Title": "纠纷解决",
+        "Score": 0
+      },
+      {
+        "Title": "品质体验",
+        "Score": 0
+      },
+      {
+        "Title": "退换体验",
+        "Score": 0
+      }
+    ],
+    "OnlineDate": "",
+    "SalesOf30d": 0,
+    "WholesalePriceRange": [],
+    "RepurchaseRate": 0,
+    "ReviewCount": 0,
+    "Score": 0,
+    "SkuCount": 0,
+    "ShippingTime": "未知",
+    "SellerIdentities": [],
+    "OfferIdentities": [],
+    "MinOrderQuantity": 0,
+    "IsDropShipping": false,
+    "StockCount": 0
+  }
+}

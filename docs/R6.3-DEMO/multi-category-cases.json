@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "B0CN62WHV4",
+    "category": "Clothing, Shoes & Jewelry",
+    "asin": "B0CN62WHV4",
+    "product_detail": "docs/R6.3-DEMO/cases/B0CN62WHV4-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B0CN62WHV4-graph.json"
+  },
+  {
+    "case_id": "B0G2KJ8V5R",
+    "category": "Toys & Games",
+    "asin": "B0G2KJ8V5R",
+    "product_detail": "docs/R6.3-DEMO/cases/B0G2KJ8V5R-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B0G2KJ8V5R-graph.json"
+  },
+  {
+    "case_id": "B08MPRB9YY",
+    "category": "Home & Kitchen",
+    "asin": "B08MPRB9YY",
+    "product_detail": "docs/R6.3-DEMO/cases/B08MPRB9YY-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B08MPRB9YY-graph.json"
+  },
+  {
+    "case_id": "B0HNF4LWW3",
+    "category": "Office Products",
+    "asin": "B0HNF4LWW3",
+    "product_detail": "docs/R6.3-DEMO/cases/B0HNF4LWW3-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B0HNF4LWW3-graph.json"
+  },
+  {
+    "case_id": "B09V7Z4TJG",
+    "category": "Beauty & Personal Care",
+    "asin": "B09V7Z4TJG",
+    "product_detail": "docs/R6.3-DEMO/cases/live/BEAUTY-B09V7Z4TJG-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B09V7Z4TJG-graph.json"
+  },
+  {
+    "case_id": "B0CRMB9Z84",
+    "category": "Electronics",
+    "asin": "B0CRMB9Z84",
+    "product_detail": "docs/R6.3-DEMO/cases/live/ELECTRONICS-B0CRMB9Z84-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B0CRMB9Z84-graph.json"
+  },
+  {
+    "case_id": "B00NABTG60",
+    "category": "Pet Supplies",
+    "asin": "B00NABTG60",
+    "product_detail": "docs/R6.3-DEMO/cases/live/PET-B00NABTG60-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B00NABTG60-graph.json"
+  },
+  {
+    "case_id": "B089NCPHJX",
+    "category": "Sports & Outdoors",
+    "asin": "B089NCPHJX",
+    "product_detail": "docs/R6.3-DEMO/cases/live/SPORTS-B089NCPHJX-product.json",
+    "action_graph": "docs/R6.3-DEMO/cases/B089NCPHJX-graph.json"
+  }
+]

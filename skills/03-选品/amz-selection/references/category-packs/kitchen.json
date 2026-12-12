@@ -1,0 +1,790 @@
+{
+  "schema_version": "amz-action-pack-v1",
+  "category": "kitchen",
+  "label": "厨房/做饭",
+  "target_personas": [
+    "新手做饭者",
+    "租房小厨房",
+    "长美甲女性",
+    "手部力量弱",
+    "有孩子家庭"
+  ],
+  "objects": [
+    "食材",
+    "刀具",
+    "砧板",
+    "锅具",
+    "调味料",
+    "保鲜盒",
+    "滤篮",
+    "水槽",
+    "冰箱"
+  ],
+  "actions": [
+    {
+      "action_id": "KITCHEN-001",
+      "name": "买菜",
+      "sequence": 1,
+      "category": "采购",
+      "goal": "获得食材和日用品",
+      "depends_on": [],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有采购渠道"
+      ],
+      "objects": [
+        "手机",
+        "购物袋",
+        "食材"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "获得食材和日用品"
+    },
+    {
+      "action_id": "KITCHEN-002",
+      "name": "收纳食材",
+      "sequence": 2,
+      "category": "备餐",
+      "goal": "把食材放入可保存位置",
+      "depends_on": [
+        "KITCHEN-001"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "冰箱/橱柜可用"
+      ],
+      "objects": [
+        "冰箱",
+        "保鲜盒",
+        "食材"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把食材放入可保存位置"
+    },
+    {
+      "action_id": "KITCHEN-003",
+      "name": "洗手",
+      "sequence": 3,
+      "category": "准备",
+      "goal": "清洁双手",
+      "depends_on": [
+        "KITCHEN-002"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水和洗手液"
+      ],
+      "objects": [
+        "水",
+        "洗手液"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清洁双手"
+    },
+    {
+      "action_id": "KITCHEN-004",
+      "name": "解冻",
+      "sequence": 4,
+      "category": "备餐",
+      "goal": "把冷冻食材恢复到可处理状态",
+      "depends_on": [
+        "KITCHEN-003"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有冰箱/水"
+      ],
+      "objects": [
+        "冷冻食材",
+        "水"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把冷冻食材恢复到可处理状态"
+    },
+    {
+      "action_id": "KITCHEN-005",
+      "name": "洗菜",
+      "sequence": 5,
+      "category": "备餐",
+      "goal": "去除泥土和表面残留",
+      "depends_on": [
+        "KITCHEN-004"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水槽或盆"
+      ],
+      "objects": [
+        "蔬菜",
+        "水",
+        "滤篮"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除泥土和表面残留"
+    },
+    {
+      "action_id": "KITCHEN-006",
+      "name": "摘菜",
+      "sequence": 6,
+      "category": "备餐",
+      "goal": "去掉不可食用部分",
+      "depends_on": [
+        "KITCHEN-005"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有垃圾桶"
+      ],
+      "objects": [
+        "蔬菜",
+        "垃圾桶"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去掉不可食用部分"
+    },
+    {
+      "action_id": "KITCHEN-007",
+      "name": "削皮",
+      "sequence": 7,
+      "category": "备餐",
+      "goal": "去除不需要的外皮",
+      "depends_on": [
+        "KITCHEN-006"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有削皮器或刀"
+      ],
+      "objects": [
+        "食材",
+        "削皮器"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除不需要的外皮"
+    },
+    {
+      "action_id": "KITCHEN-008",
+      "name": "切菜",
+      "sequence": 8,
+      "category": "备餐",
+      "goal": "把食材切成可烹饪大小",
+      "depends_on": [
+        "KITCHEN-007"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有刀/剪刀/料理机",
+        "稳定台面"
+      ],
+      "objects": [
+        "刀",
+        "砧板",
+        "食材"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把食材切成可烹饪大小"
+    },
+    {
+      "action_id": "KITCHEN-009",
+      "name": "腌制",
+      "sequence": 9,
+      "category": "备餐",
+      "goal": "让食材入味",
+      "depends_on": [
+        "KITCHEN-008"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有调味料",
+        "容器"
+      ],
+      "objects": [
+        "调味料",
+        "容器",
+        "食材"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让食材入味"
+    },
+    {
+      "action_id": "KITCHEN-010",
+      "name": "量调味",
+      "sequence": 10,
+      "category": "调味",
+      "goal": "按需求控制调味料用量",
+      "depends_on": [
+        "KITCHEN-009"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有量勺/秤"
+      ],
+      "objects": [
+        "量勺",
+        "调味料"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "按需求控制调味料用量"
+    },
+    {
+      "action_id": "KITCHEN-011",
+      "name": "预热锅具",
+      "sequence": 11,
+      "category": "烹饪",
+      "goal": "让锅具达到烹饪温度",
+      "depends_on": [
+        "KITCHEN-010"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有灶台/电源"
+      ],
+      "objects": [
+        "锅具",
+        "灶台"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让锅具达到烹饪温度"
+    },
+    {
+      "action_id": "KITCHEN-012",
+      "name": "加油",
+      "sequence": 12,
+      "category": "烹饪",
+      "goal": "防止粘锅并传热",
+      "depends_on": [
+        "KITCHEN-011"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有食用油"
+      ],
+      "objects": [
+        "油",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "防止粘锅并传热"
+    },
+    {
+      "action_id": "KITCHEN-013",
+      "name": "下锅",
+      "sequence": 13,
+      "category": "烹饪",
+      "goal": "把食材放入锅具",
+      "depends_on": [
+        "KITCHEN-012"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "锅具已预热"
+      ],
+      "objects": [
+        "食材",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把食材放入锅具"
+    },
+    {
+      "action_id": "KITCHEN-014",
+      "name": "翻炒",
+      "sequence": 14,
+      "category": "烹饪",
+      "goal": "让食材均匀受热",
+      "depends_on": [
+        "KITCHEN-013"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有锅铲"
+      ],
+      "objects": [
+        "锅铲",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让食材均匀受热"
+    },
+    {
+      "action_id": "KITCHEN-015",
+      "name": "加水/汤",
+      "sequence": 15,
+      "category": "烹饪",
+      "goal": "调整湿度和烹饪介质",
+      "depends_on": [
+        "KITCHEN-014"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有安全水源"
+      ],
+      "objects": [
+        "水/汤",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "调整湿度和烹饪介质"
+    },
+    {
+      "action_id": "KITCHEN-016",
+      "name": "加盖",
+      "sequence": 16,
+      "category": "烹饪",
+      "goal": "保温/焖熟",
+      "depends_on": [
+        "KITCHEN-015"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有锅盖"
+      ],
+      "objects": [
+        "锅盖",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "保温/焖熟"
+    },
+    {
+      "action_id": "KITCHEN-017",
+      "name": "看火候",
+      "sequence": 17,
+      "category": "烹饪",
+      "goal": "判断是否达到可食用状态",
+      "depends_on": [
+        "KITCHEN-016"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "能观察锅具"
+      ],
+      "objects": [
+        "食材",
+        "锅具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "判断是否达到可食用状态"
+    },
+    {
+      "action_id": "KITCHEN-018",
+      "name": "尝味",
+      "sequence": 18,
+      "category": "调味",
+      "goal": "确认咸淡和熟度",
+      "depends_on": [
+        "KITCHEN-017"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有干净餐具"
+      ],
+      "objects": [
+        "勺子",
+        "食物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "确认咸淡和熟度"
+    },
+    {
+      "action_id": "KITCHEN-019",
+      "name": "调整调味",
+      "sequence": 19,
+      "category": "调味",
+      "goal": "修正味道或口感",
+      "depends_on": [
+        "KITCHEN-018"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有调味料"
+      ],
+      "objects": [
+        "调味料",
+        "食物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "修正味道或口感"
+    },
+    {
+      "action_id": "KITCHEN-020",
+      "name": "装盘",
+      "sequence": 20,
+      "category": "出品",
+      "goal": "把食物移动到餐具",
+      "depends_on": [
+        "KITCHEN-019"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有干净餐具"
+      ],
+      "objects": [
+        "盘子",
+        "食物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把食物移动到餐具"
+    },
+    {
+      "action_id": "KITCHEN-021",
+      "name": "上桌",
+      "sequence": 21,
+      "category": "出品",
+      "goal": "把食物送到食用位置",
+      "depends_on": [
+        "KITCHEN-020"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有餐桌/托盘"
+      ],
+      "objects": [
+        "托盘",
+        "餐具"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把食物送到食用位置"
+    },
+    {
+      "action_id": "KITCHEN-022",
+      "name": "分装",
+      "sequence": 22,
+      "category": "保存",
+      "goal": "把剩余食物分份保存",
+      "depends_on": [
+        "KITCHEN-021"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有保鲜盒"
+      ],
+      "objects": [
+        "保鲜盒",
+        "食物"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "把剩余食物分份保存"
+    },
+    {
+      "action_id": "KITCHEN-023",
+      "name": "冷藏/冷冻",
+      "sequence": 23,
+      "category": "保存",
+      "goal": "延长食物保存时间",
+      "depends_on": [
+        "KITCHEN-022"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有冰箱"
+      ],
+      "objects": [
+        "冰箱",
+        "保鲜盒"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "延长食物保存时间"
+    },
+    {
+      "action_id": "KITCHEN-024",
+      "name": "清洁台面",
+      "sequence": 24,
+      "category": "清洁",
+      "goal": "清除台面残渣和油污",
+      "depends_on": [
+        "KITCHEN-023"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有抹布/清洁剂"
+      ],
+      "objects": [
+        "台面",
+        "抹布"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清除台面残渣和油污"
+    },
+    {
+      "action_id": "KITCHEN-025",
+      "name": "洗碗",
+      "sequence": 25,
+      "category": "清洁",
+      "goal": "清除餐具油污",
+      "depends_on": [
+        "KITCHEN-024"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水槽/洗碗机"
+      ],
+      "objects": [
+        "餐具",
+        "清洁剂"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清除餐具油污"
+    },
+    {
+      "action_id": "KITCHEN-026",
+      "name": "清洁水槽",
+      "sequence": 26,
+      "category": "清洁",
+      "goal": "清除水槽残渣和异味",
+      "depends_on": [
+        "KITCHEN-025"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有水槽"
+      ],
+      "objects": [
+        "水槽",
+        "刷子"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "清除水槽残渣和异味"
+    },
+    {
+      "action_id": "KITCHEN-027",
+      "name": "倒垃圾",
+      "sequence": 27,
+      "category": "清洁",
+      "goal": "处理厨余和包装",
+      "depends_on": [
+        "KITCHEN-026"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有垃圾分类容器"
+      ],
+      "objects": [
+        "垃圾袋",
+        "垃圾桶"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "处理厨余和包装"
+    },
+    {
+      "action_id": "KITCHEN-028",
+      "name": "开罐/开瓶",
+      "sequence": 28,
+      "category": "准备",
+      "goal": "打开包装或容器",
+      "depends_on": [
+        "KITCHEN-027"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有拉环/瓶盖"
+      ],
+      "objects": [
+        "易拉罐/瓶子",
+        "开罐器"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "打开包装或容器"
+    },
+    {
+      "action_id": "KITCHEN-029",
+      "name": "沥水",
+      "sequence": 29,
+      "category": "备餐",
+      "goal": "去除食材多余水分",
+      "depends_on": [
+        "KITCHEN-028"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有滤篮"
+      ],
+      "objects": [
+        "滤篮",
+        "食材"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "去除食材多余水分"
+    },
+    {
+      "action_id": "KITCHEN-030",
+      "name": "整理冰箱",
+      "sequence": 30,
+      "category": "收纳",
+      "goal": "让食材可见可取",
+      "depends_on": [
+        "KITCHEN-029"
+      ],
+      "parallel_with": [],
+      "optional": false,
+      "retryable": false,
+      "loop_back_to": null,
+      "preconditions": [
+        "有冰箱"
+      ],
+      "objects": [
+        "冰箱",
+        "保鲜盒"
+      ],
+      "persona_refs": [],
+      "constraints": [],
+      "success_condition": "让食材可见可取"
+    }
+  ],
+  "common_frictions": [
+    "水花外溅",
+    "刀工不稳",
+    "切菜粘刀",
+    "调味过量",
+    "锅盖烫手",
+    "洗碗腰酸",
+    "厨房空间不足",
+    "食材过期不可见",
+    "垃圾异味"
+  ],
+  "opportunity_templates": [
+    "挡水/沥水",
+    "固定砧板",
+    "省力开罐",
+    "防烫夹取",
+    "可叠收纳",
+    "可视保鲜",
+    "小空间折叠"
+  ],
+  "amazon_keyword_seeds": [
+    "kitchen gadget",
+    "meal prep tool",
+    "sink organizer",
+    "can opener",
+    "cutting board"
+  ],
+  "supplier_questions": [
+    "尺寸",
+    "材质",
+    "食品接触文件",
+    "耐温",
+    "清洁方式",
+    "包装"
+  ],
+  "compliance_risks": [
+    "食品接触材料",
+    "刀具安全",
+    "儿童误用"
+  ]
+}

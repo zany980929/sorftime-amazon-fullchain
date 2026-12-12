@@ -1,0 +1,73 @@
+{
+  "price": 42.99,
+  "landed_cost": 4.0,
+  "weight_kg": 0.5,
+  "fba_fee_used": 9.91,
+  "fba_fee_source": "product_detail",
+  "fba_formula_estimate": 3.5,
+  "fba_delta_vs_formula": 6.41,
+  "fba_monthly_delta_example": 107963.63,
+  "platform_fee_used": 6.45,
+  "platform_fee_source": "product_detail",
+  "referral_rate_assumption": 0.15,
+  "sorftime_profit_label": "AMAZON_FEE_CONTRIBUTION_NOT_NET_PROFIT",
+  "amazon_fee_contribution": 26.63,
+  "product_gross_profit_after_landed_cost": 22.63,
+  "ad_cost_assumption": 6.4485,
+  "return_allowance": 0.8705,
+  "operating_contribution": 15.311,
+  "operating_margin_pct": 35.61525936264247,
+  "monthly_sales": 16843.0,
+  "net_monthly_profit": 257383.173,
+  "breakeven_units_per_month": 32.65626020508132,
+  "decision_status": "PROVISIONAL: estimated sources: landed_cost, ad_rate, return_rate, return_processing_fee, fixed_monthly",
+  "source_dates": {},
+  "data_quality": {
+    "price": "VERIFIED",
+    "fba": "VERIFIED",
+    "platform_fee": "VERIFIED",
+    "landed_cost": "ESTIMATED",
+    "monthly_sales": "VERIFIED",
+    "ad_rate": "ESTIMATED",
+    "return_rate": "ESTIMATED",
+    "return_processing_fee": "ESTIMATED",
+    "fixed_monthly": "ESTIMATED",
+    "weight": "NOT_USED",
+    "referral_rate": "NOT_USED",
+    "sorftime_profit": "VERIFIED"
+  },
+  "source_evidence": {},
+  "sorftime_profit_check": {
+    "reported": 26.63,
+    "recomputed": 26.63,
+    "delta": 0.0,
+    "matches": true,
+    "interpretation": "price - FBA - platform fee; before landed cost/ads/returns/fixed costs"
+  },
+  "assumptions": {
+    "ad_rate": 0.15,
+    "return_rate": 0.05,
+    "return_processing_fee": 3.5,
+    "fixed_monthly": 500.0,
+    "sources": {
+      "ad_rate": "DEFAULT_ASSUMED",
+      "return_rate": "DEFAULT_ASSUMED",
+      "return_processing_fee": "DEFAULT_ASSUMED",
+      "fixed_monthly": "DEFAULT_ASSUMED"
+    }
+  },
+  "semantics": {
+    "amazon_fee_contribution": "price - FBA - platform fee; Sorftime profit/gross_profit matches this before other costs",
+    "product_gross_profit_after_landed_cost": "Amazon fee contribution - landed cost",
+    "operating_contribution": "after ad and return allowance, before fixed monthly costs",
+    "net_monthly_profit": "operating contribution * monthly sales - fixed monthly; only meaningful when inputs are verified"
+  },
+  "profit_semantics": {
+    "sorftime_profit_label": "AMAZON_FEE_CONTRIBUTION_NOT_NET_PROFIT",
+    "layer_1_amazon_fee_contribution": "售价 - FBA - 平台佣金；对应 Sorftime profit/gross_profit",
+    "layer_2_product_gross_profit": "平台费后贡献 - 到岸成本",
+    "layer_3_operating_contribution": "采购后毛利 - 广告 - 退货计提",
+    "layer_4_net_monthly_profit": "经营贡献 × 月销 - 固定月费；仅当输入已验证",
+    "report_rule": "任何报告引用 profit 字段时必须同时显示 AMAZON_FEE_CONTRIBUTION_NOT_NET_PROFIT"
+  }
+}

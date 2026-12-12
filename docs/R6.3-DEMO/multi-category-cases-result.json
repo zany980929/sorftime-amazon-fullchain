@@ -1,0 +1,99 @@
+{
+  "schema_version": "amz-multi-category-validation-v1",
+  "summary": {
+    "total": 8,
+    "pass": 8,
+    "degraded": 0,
+    "blocked": 0
+  },
+  "cases": [
+    {
+      "case_id": "B0CN62WHV4",
+      "category": "clothing",
+      "route": "apparel_wear",
+      "asin": "B0CN62WHV4",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B0G2KJ8V5R",
+      "category": "toys",
+      "route": "toys_play",
+      "asin": "B0G2KJ8V5R",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B08MPRB9YY",
+      "category": "home_kitchen",
+      "route": "kitchen_home",
+      "asin": "B08MPRB9YY",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B0HNF4LWW3",
+      "category": "office",
+      "route": "office_workspace",
+      "asin": "B0HNF4LWW3",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B09V7Z4TJG",
+      "category": "beauty",
+      "route": "personal_care",
+      "asin": "B09V7Z4TJG",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B0CRMB9Z84",
+      "category": "electronics",
+      "route": "electronics_use",
+      "asin": "B0CRMB9Z84",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B00NABTG60",
+      "category": "pet",
+      "route": "pet_care",
+      "asin": "B00NABTG60",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    },
+    {
+      "case_id": "B089NCPHJX",
+      "category": "sports",
+      "route": "sport_outdoor",
+      "asin": "B089NCPHJX",
+      "action_count": 30,
+      "product_data": true,
+      "action_graph_errors": [],
+      "status": "PASS",
+      "limits": "PASS only covers input data/action contract; not a commercial go"
+    }
+  ]
+}

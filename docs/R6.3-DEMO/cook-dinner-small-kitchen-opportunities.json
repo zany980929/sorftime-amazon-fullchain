@@ -1,0 +1,132 @@
+[
+  {
+    "opportunity_id": "O1",
+    "scenario": "租房小厨房做一顿家常饭",
+    "persona": [
+      {
+        "persona_id": "P1",
+        "name": "租房上班族",
+        "constraints": [
+          "厨房小",
+          "时间紧",
+          "不想洗太多"
+        ],
+        "skill_level": "novice"
+      }
+    ],
+    "action_id": "A1",
+    "action_name": "洗菜",
+    "friction_id": "F1",
+    "friction_type": "environmental",
+    "friction": "水花外溅，台面二次污染",
+    "workaround": [
+      {
+        "workaround_id": "W1",
+        "description": "用盆接水、毛巾挡水",
+        "evidence_level": "observed",
+        "evidence_refs": [
+          "E1"
+        ]
+      }
+    ],
+    "product_hypothesis": "折叠沥水挡水篮",
+    "mechanism": "把清洗和沥水收纳合到一起",
+    "feature": "可折叠、可挂墙、接水盘",
+    "why_now": "小厨房用户需要减少台面占用",
+    "risk": [
+      "需要样品验证"
+    ],
+    "amazon_keywords": [
+      "sink strainer with splash guard",
+      "foldable washing basket"
+    ],
+    "competitor_asins": [],
+    "supplier_questions": [
+      "材料",
+      "尺寸",
+      "清洁"
+    ],
+    "patent_questions": [
+      "外观",
+      "结构"
+    ],
+    "sample_tests": [
+      "目标人物实测"
+    ],
+    "evidence_level": "observed",
+    "evidence_factor": 1.0,
+    "action_score": 83.0,
+    "opportunity_score": 83.0,
+    "decision": "SAMPLE",
+    "decision_reason": "需要完成 Amazon 需求、供应商、专利和样品验证",
+    "views": {
+      "seller": true,
+      "developer": true,
+      "product_manager": true
+    }
+  },
+  {
+    "opportunity_id": "O2",
+    "scenario": "租房小厨房做一顿家常饭",
+    "persona": [
+      {
+        "persona_id": "P1",
+        "name": "租房上班族",
+        "constraints": [
+          "厨房小",
+          "时间紧",
+          "不想洗太多"
+        ],
+        "skill_level": "novice"
+      }
+    ],
+    "action_id": "A2",
+    "action_name": "切菜",
+    "friction_id": "F2",
+    "friction_type": "physical",
+    "friction": "砧板滑动，切菜不稳",
+    "workaround": [
+      {
+        "workaround_id": "W2",
+        "description": "用湿布垫砧板",
+        "evidence_level": "derived",
+        "evidence_refs": []
+      }
+    ],
+    "product_hypothesis": "可折叠固定砧板",
+    "mechanism": "用边缘卡住水槽或台面",
+    "feature": "可折叠、底部防滑、带导水槽",
+    "why_now": "小台面用户需要稳定和安全",
+    "risk": [
+      "需要样品验证"
+    ],
+    "amazon_keywords": [
+      "collapsible cutting board",
+      "over sink cutting board"
+    ],
+    "competitor_asins": [],
+    "supplier_questions": [
+      "材料",
+      "尺寸",
+      "清洁"
+    ],
+    "patent_questions": [
+      "外观",
+      "结构"
+    ],
+    "sample_tests": [
+      "目标人物实测"
+    ],
+    "evidence_level": "derived",
+    "evidence_factor": 0.7,
+    "action_score": 58.1,
+    "opportunity_score": 40.7,
+    "decision": "EXPLORE",
+    "decision_reason": "需要完成 Amazon 需求、供应商、专利和样品验证",
+    "views": {
+      "seller": true,
+      "developer": true,
+      "product_manager": true
+    }
+  }
+]

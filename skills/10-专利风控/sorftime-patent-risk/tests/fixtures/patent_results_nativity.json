@@ -1,0 +1,28 @@
+{
+  "Code": 0,
+  "Message": "Success",
+  "fixture_note": "SYNTHETIC FIXTURE: real response shape; records constructed for nativity-scene entity filtering tests. Not a live capture.",
+  "Data": [
+    {
+      "PublicationNo": "USD111111S1",
+      "Title": "Nativity scene figurine set with wooden manger and holy family",
+      "Applicant": "HOLIDAY DECOR CO",
+      "LocClass": "A47G33/08",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "USD222222S1",
+      "Title": "Christmas nativity set statue with wise men",
+      "Applicant": "MANGER ARTS",
+      "LocClass": "A47G33/00",
+      "LegalStatus": "Active"
+    },
+    {
+      "PublicationNo": "US33333333B2",
+      "Title": "Software platform for generating nativity scene rendering",
+      "Applicant": "RENDER LAB",
+      "Abstract": "A computer program and graphical user interface for rendering a nativity scene on a display screen.",
+      "LegalStatus": "Active"
+    }
+  ]
+}

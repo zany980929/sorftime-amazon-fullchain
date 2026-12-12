@@ -1,0 +1,12 @@
+{
+  "tool": "product_reviews",
+  "params": {
+    "asin": "B0G2KJ8V5R",
+    "page": 1,
+    "review_type": "Negative",
+    "amz_site": "US"
+  },
+  "returncode": 0,
+  "stdout": "{\"data\": \"No reviews found.\", \"format\": \"raw_text\", \"hint\": \"Response is non-JSON text. Parsed as raw.\"}\n",
+  "stderr": ""
+}
